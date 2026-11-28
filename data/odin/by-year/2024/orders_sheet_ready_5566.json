@@ -21114,6 +21114,90 @@
       "剩餘尾款": "0",
       "UUID": "",
       "電話": ""
+    },
+    {
+      "訂單日期": "2024-12-10",
+      "訂單編號": "00059223",
+      "入住日期": "2024-12-29",
+      "退房日期": "2025-01-02",
+      "姓名": "",
+      "房型": "精緻雙人房",
+      "專案名稱": "2026年純訂房",
+      "訂單款項": "7700",
+      "已收金額": "2310",
+      "剩餘尾款": "5390",
+      "UUID": "",
+      "電話": ""
+    },
+    {
+      "訂單日期": "2024-12-16",
+      "訂單編號": "00059255",
+      "入住日期": "2024-12-31",
+      "退房日期": "2025-01-02",
+      "姓名": "",
+      "房型": "親子四人房",
+      "專案名稱": "2024 [Booking,C-trip會員訂房] (10%)",
+      "訂單款項": "6534",
+      "已收金額": "2970",
+      "剩餘尾款": "3564",
+      "UUID": "",
+      "電話": ""
+    },
+    {
+      "訂單日期": "2024-12-24",
+      "訂單編號": "00059300",
+      "入住日期": "2024-12-31",
+      "退房日期": "2025-01-03",
+      "姓名": "",
+      "房型": "豪華雙人房",
+      "專案名稱": "2026年純訂房",
+      "訂單款項": "6080",
+      "已收金額": "1824",
+      "剩餘尾款": "4256",
+      "UUID": "",
+      "電話": ""
+    },
+    {
+      "訂單日期": "2024-12-31",
+      "訂單編號": "00059326",
+      "入住日期": "2024-12-31",
+      "退房日期": "2025-01-02",
+      "姓名": "",
+      "房型": "豪華雙人房",
+      "專案名稱": "2024 [Booking,C-trip會員訂房] (10%)",
+      "訂單款項": "4138",
+      "已收金額": "1881",
+      "剩餘尾款": "2257",
+      "UUID": "",
+      "電話": ""
+    },
+    {
+      "訂單日期": "2024-12-31",
+      "訂單編號": "00059328",
+      "入住日期": "2024-12-31",
+      "退房日期": "2025-01-02",
+      "姓名": "",
+      "房型": "精緻雙人房",
+      "專案名稱": "2024 [agoda][Expedia][C-trip][易遊網]會員訂房(10%)",
+      "訂單款項": "3240",
+      "已收金額": "3240",
+      "剩餘尾款": "0",
+      "UUID": "",
+      "電話": ""
+    },
+    {
+      "訂單日期": "2024-12-31",
+      "訂單編號": "00059329",
+      "入住日期": "2024-12-31",
+      "退房日期": "2025-01-02",
+      "姓名": "",
+      "房型": "精緻雙人房",
+      "專案名稱": "2024 [agoda][Expedia][C-trip][易遊網]會員訂房(10%)",
+      "訂單款項": "3240",
+      "已收金額": "0",
+      "剩餘尾款": "3240",
+      "UUID": "",
+      "電話": ""
     }
   ],
   "annualCoverage": {
@@ -21149,6 +21233,11 @@
         "start": "2023-05-01",
         "end": "2023-09-01",
         "updatedAt": "2026-11-28T20:15:28.001Z"
+      },
+      {
+        "start": "2025-01-01",
+        "end": "2026-01-01",
+        "updatedAt": "2026-11-28T20:48:38.425Z"
       },
       {
         "start": "2026-01-01",
@@ -21234,7 +21323,15 @@
       "2026",
       "2027"
     ],
-    "historicalSnapshots": []
+    "historicalSnapshots": [
+      {
+        "year": "2025",
+        "capturedAt": "2026-11-28T20:48:38.425Z",
+        "rowCount": 3249,
+        "maxCheckout": "2026-01-03",
+        "stayDatesSha256": "73e598c1038b7d7c1352448b127f6196db1ba04baf0e68fc6522561124836e8c"
+      }
+    ]
   },
   "complete": false,
   "emptyVerified": false,
@@ -56313,6 +56410,144 @@
         "occupancyBindingIds": [
           "ORDER_TYPE_1"
         ]
+      },
+      "e4741c51fd948e63b40c270f13fb12855a3a29894ddd9e977aefa0ddcafe69a7": {
+        "schemaVersion": "lodging_reservation_v2",
+        "tenantKey": "greenhotel",
+        "hotelId": "5566",
+        "catalogRevision": "7ab85e95a55778f8c2f7c06b4bf8b3896c2cfbf5a4f099f70fda62e513b21bfe",
+        "source": {
+          "provider": "greenhotel_html_xls",
+          "salesUnitId": null,
+          "planId": null,
+          "originalPlanName": null,
+          "orderItemId": null,
+          "quantity": null,
+          "roomTypeKey": "精緻雙人房",
+          "originalRoomTypeLabel": "精緻雙人房"
+        },
+        "status": "resolved",
+        "reason": "CONFIGURED_ORDER_ROOM_TYPE",
+        "productId": null,
+        "candidateProductIds": [],
+        "occupancyBindingIds": [
+          "ORDER_TYPE_1"
+        ]
+      },
+      "96c563f6b76b9c49f840b5ba24164ffdbb757782b0dda071ef427bca23c16bd4": {
+        "schemaVersion": "lodging_reservation_v2",
+        "tenantKey": "greenhotel",
+        "hotelId": "5566",
+        "catalogRevision": "7ab85e95a55778f8c2f7c06b4bf8b3896c2cfbf5a4f099f70fda62e513b21bfe",
+        "source": {
+          "provider": "greenhotel_html_xls",
+          "salesUnitId": null,
+          "planId": null,
+          "originalPlanName": null,
+          "orderItemId": null,
+          "quantity": null,
+          "roomTypeKey": "親子四人房",
+          "originalRoomTypeLabel": "親子四人房"
+        },
+        "status": "resolved",
+        "reason": "CONFIGURED_ORDER_ROOM_TYPE",
+        "productId": null,
+        "candidateProductIds": [],
+        "occupancyBindingIds": [
+          "ORDER_TYPE_5"
+        ]
+      },
+      "fbd71ef5a02490286c3fd00c69fc1d79567f2d3d2ee69e035f87ea56bbe9a3f9": {
+        "schemaVersion": "lodging_reservation_v2",
+        "tenantKey": "greenhotel",
+        "hotelId": "5566",
+        "catalogRevision": "7ab85e95a55778f8c2f7c06b4bf8b3896c2cfbf5a4f099f70fda62e513b21bfe",
+        "source": {
+          "provider": "greenhotel_html_xls",
+          "salesUnitId": null,
+          "planId": null,
+          "originalPlanName": null,
+          "orderItemId": null,
+          "quantity": null,
+          "roomTypeKey": "豪華雙人房",
+          "originalRoomTypeLabel": "豪華雙人房"
+        },
+        "status": "resolved",
+        "reason": "CONFIGURED_ORDER_ROOM_TYPE",
+        "productId": null,
+        "candidateProductIds": [],
+        "occupancyBindingIds": [
+          "ORDER_TYPE_2"
+        ]
+      },
+      "763630bce714001b15b7f714db1450160ff87906cc2a53c70f2fe62df5c1f443": {
+        "schemaVersion": "lodging_reservation_v2",
+        "tenantKey": "greenhotel",
+        "hotelId": "5566",
+        "catalogRevision": "7ab85e95a55778f8c2f7c06b4bf8b3896c2cfbf5a4f099f70fda62e513b21bfe",
+        "source": {
+          "provider": "greenhotel_html_xls",
+          "salesUnitId": null,
+          "planId": null,
+          "originalPlanName": null,
+          "orderItemId": null,
+          "quantity": null,
+          "roomTypeKey": "豪華雙人房",
+          "originalRoomTypeLabel": "豪華雙人房"
+        },
+        "status": "resolved",
+        "reason": "CONFIGURED_ORDER_ROOM_TYPE",
+        "productId": null,
+        "candidateProductIds": [],
+        "occupancyBindingIds": [
+          "ORDER_TYPE_2"
+        ]
+      },
+      "9069707b269a8e40881fa2e7cbd1df9edd7ca2eab6bf2a4852f016979cd7512c": {
+        "schemaVersion": "lodging_reservation_v2",
+        "tenantKey": "greenhotel",
+        "hotelId": "5566",
+        "catalogRevision": "7ab85e95a55778f8c2f7c06b4bf8b3896c2cfbf5a4f099f70fda62e513b21bfe",
+        "source": {
+          "provider": "greenhotel_html_xls",
+          "salesUnitId": null,
+          "planId": null,
+          "originalPlanName": null,
+          "orderItemId": null,
+          "quantity": null,
+          "roomTypeKey": "精緻雙人房",
+          "originalRoomTypeLabel": "精緻雙人房"
+        },
+        "status": "resolved",
+        "reason": "CONFIGURED_ORDER_ROOM_TYPE",
+        "productId": null,
+        "candidateProductIds": [],
+        "occupancyBindingIds": [
+          "ORDER_TYPE_1"
+        ]
+      },
+      "bb93fdbf1f107181da1edde7e025b2e93f3cd2b62d275478ca03480345bfc456": {
+        "schemaVersion": "lodging_reservation_v2",
+        "tenantKey": "greenhotel",
+        "hotelId": "5566",
+        "catalogRevision": "7ab85e95a55778f8c2f7c06b4bf8b3896c2cfbf5a4f099f70fda62e513b21bfe",
+        "source": {
+          "provider": "greenhotel_html_xls",
+          "salesUnitId": null,
+          "planId": null,
+          "originalPlanName": null,
+          "orderItemId": null,
+          "quantity": null,
+          "roomTypeKey": "精緻雙人房",
+          "originalRoomTypeLabel": "精緻雙人房"
+        },
+        "status": "resolved",
+        "reason": "CONFIGURED_ORDER_ROOM_TYPE",
+        "productId": null,
+        "candidateProductIds": [],
+        "occupancyBindingIds": [
+          "ORDER_TYPE_1"
+        ]
       }
     }
   },
@@ -57918,13 +58153,14 @@
         },
         {
           "month": "2024-12",
-          "totalOrders": 0,
-          "averageLeadDays": 0,
+          "totalOrders": 6,
+          "averageLeadDays": 6.8,
           "buckets": [
             {
               "label": "0-1天",
-              "percent": 0,
-              "orders": 0
+              "percent": 50,
+              "orders": 3,
+              "rank": 1
             },
             {
               "label": "2-3天",
@@ -57933,8 +58169,9 @@
             },
             {
               "label": "4-7天",
-              "percent": 0,
-              "orders": 0
+              "percent": 16.7,
+              "orders": 1,
+              "rank": 3
             },
             {
               "label": "8-14天",
@@ -57943,8 +58180,9 @@
             },
             {
               "label": "15-30天",
-              "percent": 0,
-              "orders": 0
+              "percent": 33.3,
+              "orders": 2,
+              "rank": 2
             },
             {
               "label": "31-45天",
@@ -57982,18 +58220,54 @@
               "orders": 0
             }
           ],
-          "totalBookingRate": 0,
-          "totalSales": 0,
-          "adr": 0,
-          "revpar": 0,
-          "soldNights": 0,
-          "pricedNights": 0,
-          "adrRevenue": 0,
+          "totalBookingRate": 0.9,
+          "totalSales": 16378,
+          "adr": 2047,
+          "revpar": 19,
+          "soldNights": 8,
+          "pricedNights": 8,
+          "adrRevenue": 16378,
           "capacityConflicts": 0,
           "revenueComplete": true,
           "invalidStayCount": 0,
           "capacityNights": 868,
           "roomDetails": [
+            {
+              "roomType": "精緻雙人房",
+              "bookingRate": 1.6,
+              "avgDailyRate": 1803,
+              "orderCount": 3,
+              "soldNights": 5,
+              "pricedNights": 5,
+              "roomRevenue": 9015,
+              "capacityConflicts": 0,
+              "capacityNights": 310,
+              "capacityText": "最大 10 間 × 31 天"
+            },
+            {
+              "roomType": "豪華雙人房",
+              "bookingRate": 0.8,
+              "avgDailyRate": 2048,
+              "orderCount": 2,
+              "soldNights": 2,
+              "pricedNights": 2,
+              "roomRevenue": 4095.6666666666665,
+              "capacityConflicts": 0,
+              "capacityNights": 248,
+              "capacityText": "最大 8 間 × 31 天"
+            },
+            {
+              "roomType": "親子四人房",
+              "bookingRate": 1.6,
+              "avgDailyRate": 3267,
+              "orderCount": 1,
+              "soldNights": 1,
+              "pricedNights": 1,
+              "roomRevenue": 3267,
+              "capacityConflicts": 0,
+              "capacityNights": 62,
+              "capacityText": "最大 2 間 × 31 天"
+            },
             {
               "roomType": "六人房",
               "bookingRate": 0,
@@ -58017,45 +58291,11 @@
               "capacityConflicts": 0,
               "capacityNights": 155,
               "capacityText": "最大 5 間 × 31 天"
-            },
-            {
-              "roomType": "精緻雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 310,
-              "capacityText": "最大 10 間 × 31 天"
-            },
-            {
-              "roomType": "豪華雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 248,
-              "capacityText": "最大 8 間 × 31 天"
-            },
-            {
-              "roomType": "親子四人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 62,
-              "capacityText": "最大 2 間 × 31 天"
             }
           ],
-          "notes": []
+          "notes": [
+            "跨月入住已依實際住宿夜拆分到月份。"
+          ]
         }
       ]
     }

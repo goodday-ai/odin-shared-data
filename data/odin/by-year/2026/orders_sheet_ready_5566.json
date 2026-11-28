@@ -46421,6 +46421,11 @@
         "updatedAt": "2026-11-28T20:15:28.001Z"
       },
       {
+        "start": "2025-01-01",
+        "end": "2026-01-01",
+        "updatedAt": "2026-11-28T20:48:38.425Z"
+      },
+      {
         "start": "2026-01-01",
         "end": "2027-01-01",
         "updatedAt": "2026-09-26T03:55:06.537Z"
@@ -46504,7 +46509,15 @@
       "2026",
       "2027"
     ],
-    "historicalSnapshots": []
+    "historicalSnapshots": [
+      {
+        "year": "2025",
+        "capturedAt": "2026-11-28T20:48:38.425Z",
+        "rowCount": 3249,
+        "maxCheckout": "2026-01-03",
+        "stayDatesSha256": "73e598c1038b7d7c1352448b127f6196db1ba04baf0e68fc6522561124836e8c"
+      }
+    ]
   },
   "complete": true,
   "emptyVerified": false,
