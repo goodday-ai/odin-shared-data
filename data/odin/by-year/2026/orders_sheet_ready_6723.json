@@ -5455,10 +5455,24 @@
       "入住日期": "2026-11-30",
       "退房日期": "2026-12-04",
       "姓名": "",
-      "房型": "2F二臥室套房",
+      "房型": "3F二臥室套房",
       "專案名稱": "CTrip",
       "訂單款項": 16996,
       "已收金額": 16996,
+      "剩餘尾款": 0,
+      "UUID": "",
+      "電話": ""
+    },
+    {
+      "訂單日期": "2026-11-28",
+      "訂單編號": "OBE28550672326112801",
+      "入住日期": "2026-12-09",
+      "退房日期": "2026-12-12",
+      "姓名": "",
+      "房型": "2F二臥室套房",
+      "專案名稱": "Airbnb",
+      "訂單款項": 12822.81,
+      "已收金額": 12822.81,
       "剩餘尾款": 0,
       "UUID": "",
       "電話": ""
@@ -5590,15 +5604,8 @@
       {
         "start": "2026-01-01",
         "end": "2027-01-01",
-        "updatedAt": "2026-11-27T16:00:59.326Z",
-        "expiresAt": "2026-11-29T16:00:59.326Z"
-      },
-      {
-        "source": "scheduled_rolling",
-        "start": "2026-11-13",
-        "end": "2027-01-01",
-        "updatedAt": "2026-11-28T08:00:48.451Z",
-        "expiresAt": "2026-11-30T08:00:48.451Z"
+        "updatedAt": "2026-11-28T16:00:59.832Z",
+        "expiresAt": "2026-11-30T16:00:59.832Z"
       },
       {
         "start": "2027-01-01",
@@ -5627,12 +5634,12 @@
   "bookingCycleReport": {
     "schemaVersion": 1,
     "year": "2026",
-    "generatedAt": "2026-11-28T08:00:48.451Z",
+    "generatedAt": "2026-11-28T16:00:59.832Z",
     "brand": {
       "brandKey": "houseresidence",
       "hotelId": "6723",
       "name": "好思寓所",
-      "lastUpdated": "2026-11-28T08:00:48.451Z",
+      "lastUpdated": "2026-11-28T16:00:59.832Z",
       "months": [
         {
           "month": "2026-01",
@@ -7188,12 +7195,12 @@
           "roomDetails": [
             {
               "roomType": "2F",
-              "bookingRate": 56.7,
-              "avgDailyRate": 4072,
-              "orderCount": 10,
-              "soldNights": 17,
-              "pricedNights": 17,
-              "roomRevenue": 69220.09,
+              "bookingRate": 53.3,
+              "avgDailyRate": 4061,
+              "orderCount": 9,
+              "soldNights": 16,
+              "pricedNights": 16,
+              "roomRevenue": 64971.090000000004,
               "capacityConflicts": 0,
               "capacityNights": 30,
               "capacityText": "最大 1 間 × 30 天"
@@ -7212,12 +7219,12 @@
             },
             {
               "roomType": "3F",
-              "bookingRate": 33.3,
-              "avgDailyRate": 4906,
-              "orderCount": 5,
-              "soldNights": 10,
-              "pricedNights": 10,
-              "roomRevenue": 49064.92,
+              "bookingRate": 36.7,
+              "avgDailyRate": 4847,
+              "orderCount": 6,
+              "soldNights": 11,
+              "pricedNights": 11,
+              "roomRevenue": 53313.92,
               "capacityConflicts": 0,
               "capacityNights": 30,
               "capacityText": "最大 1 間 × 30 天"
@@ -7253,8 +7260,8 @@
         },
         {
           "month": "2026-12",
-          "totalOrders": 8,
-          "averageLeadDays": 43.6,
+          "totalOrders": 9,
+          "averageLeadDays": 40,
           "buckets": [
             {
               "label": "0-1天",
@@ -7273,8 +7280,9 @@
             },
             {
               "label": "8-14天",
-              "percent": 0,
-              "orders": 0
+              "percent": 11.1,
+              "orders": 1,
+              "rank": 3
             },
             {
               "label": "15-30天",
@@ -7283,13 +7291,13 @@
             },
             {
               "label": "31-45天",
-              "percent": 50,
+              "percent": 44.4,
               "orders": 4,
               "rank": 1
             },
             {
               "label": "46-60天",
-              "percent": 50,
+              "percent": 44.4,
               "orders": 4,
               "rank": 2
             },
@@ -7319,14 +7327,14 @@
               "orders": 0
             }
           ],
-          "totalBookingRate": 19.4,
+          "totalBookingRate": 21.8,
           "wholeHouseRate": 0,
-          "totalSales": 106940,
-          "adr": 4456,
-          "revpar": 862,
-          "soldNights": 24,
-          "pricedNights": 24,
-          "adrRevenue": 106940,
+          "totalSales": 119763,
+          "adr": 4436,
+          "revpar": 966,
+          "soldNights": 27,
+          "pricedNights": 27,
+          "adrRevenue": 119763,
           "capacityConflicts": 0,
           "revenueComplete": true,
           "invalidStayCount": 0,
@@ -7335,23 +7343,23 @@
             {
               "roomType": "2F",
               "bookingRate": 38.7,
-              "avgDailyRate": 4377,
+              "avgDailyRate": 4383,
               "orderCount": 5,
               "soldNights": 12,
               "pricedNights": 12,
-              "roomRevenue": 52522.31,
+              "roomRevenue": 52598.119999999995,
               "capacityConflicts": 0,
               "capacityNights": 31,
               "capacityText": "最大 1 間 × 31 天"
             },
             {
               "roomType": "3F",
-              "bookingRate": 22.6,
-              "avgDailyRate": 4596,
-              "orderCount": 2.5,
-              "soldNights": 7,
-              "pricedNights": 7,
-              "roomRevenue": 32168.71,
+              "bookingRate": 32.3,
+              "avgDailyRate": 4492,
+              "orderCount": 3.5,
+              "soldNights": 10,
+              "pricedNights": 10,
+              "roomRevenue": 44915.71,
               "capacityConflicts": 0,
               "capacityNights": 31,
               "capacityText": "最大 1 間 × 31 天"
