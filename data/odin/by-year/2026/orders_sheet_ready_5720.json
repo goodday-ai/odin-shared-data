@@ -872,15 +872,8 @@
       {
         "start": "2026-01-01",
         "end": "2027-01-01",
-        "updatedAt": "2026-11-28T16:00:59.832Z",
-        "expiresAt": "2026-11-30T16:00:59.832Z"
-      },
-      {
-        "source": "scheduled_rolling",
-        "start": "2026-11-14",
-        "end": "2027-01-01",
-        "updatedAt": "2026-11-29T08:00:45.715Z",
-        "expiresAt": "2026-12-01T08:00:45.715Z"
+        "updatedAt": "2026-11-29T16:00:59.283Z",
+        "expiresAt": "2026-12-01T16:00:59.283Z"
       },
       {
         "start": "2027-01-01",
@@ -933,7 +926,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_3F"
-        ]
+        ],
+        "wholeHouseAvailability": true
       },
       "3e508ac28ec5abb2aa04346d27f539a97da25c03fd49bdc47ae6daf71023e8a3": {
         "schemaVersion": "lodging_reservation_v2",
@@ -956,7 +950,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_FULL"
-        ]
+        ],
+        "wholeHouseAvailability": false
       },
       "9e888fa790278b34ac96fbe1d3cc065a60b3a85ce99c04ee36753144cade155e": {
         "schemaVersion": "lodging_reservation_v2",
@@ -979,7 +974,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_FULL"
-        ]
+        ],
+        "wholeHouseAvailability": false
       },
       "8edbfbaf6d7fac7fa9ffddf8ca0ea603dae5fbe9f789f78c7c54aa701de9bc59": {
         "schemaVersion": "lodging_reservation_v2",
@@ -1002,7 +998,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_FULL"
-        ]
+        ],
+        "wholeHouseAvailability": false
       },
       "e36b8ff1ac6d1f9f0b81cfcdfd964702cdd92d3213074ad42671e271f82b8d70": {
         "schemaVersion": "lodging_reservation_v2",
@@ -1025,7 +1022,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_FULL"
-        ]
+        ],
+        "wholeHouseAvailability": false
       },
       "be9310022c58363acf461875a8b0718ea399ac70e14235637989d5ecf4d12500": {
         "schemaVersion": "lodging_reservation_v2",
@@ -1048,7 +1046,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_FULL"
-        ]
+        ],
+        "wholeHouseAvailability": false
       },
       "b02fb687aada00c8e4aff26419f22f84a9b14c82e2dfeb70379cec6788e1aed0": {
         "schemaVersion": "lodging_reservation_v2",
@@ -1071,7 +1070,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_FULL"
-        ]
+        ],
+        "wholeHouseAvailability": false
       },
       "1afd673612413ad8ff3d5400e07c1b738572d86d129638b1cefd5f73a631109b": {
         "schemaVersion": "lodging_reservation_v2",
@@ -1094,7 +1094,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_FULL"
-        ]
+        ],
+        "wholeHouseAvailability": true
       },
       "1e119ce0f0cf091af322bd81d0bed6dc5ddcdb1fadf89629d399610f4297067b": {
         "schemaVersion": "lodging_reservation_v2",
@@ -1117,7 +1118,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_FULL"
-        ]
+        ],
+        "wholeHouseAvailability": false
       },
       "467d6edb27a1199ec63b7d8d211359dff477bbfdc59d37af2c413d81411df3ba": {
         "schemaVersion": "lodging_reservation_v2",
@@ -1140,7 +1142,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_FULL"
-        ]
+        ],
+        "wholeHouseAvailability": false
       },
       "7dd38ebe783a764d3b65e2dda091f662aa57f9197809008e8ae4473b6f9c3c78": {
         "schemaVersion": "lodging_reservation_v2",
@@ -1163,7 +1166,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_FULL"
-        ]
+        ],
+        "wholeHouseAvailability": false
       },
       "dbf1fce9f7dc6ee0e464bb3e3efe10fc76eceb2467a3f977db1f29d9e15b0223": {
         "schemaVersion": "lodging_reservation_v2",
@@ -1186,7 +1190,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_FULL"
-        ]
+        ],
+        "wholeHouseAvailability": false
       },
       "ab38dbe7ae066faa7215659f41336ec7032c37b95dc04e0eb407df676d9977bf": {
         "schemaVersion": "lodging_reservation_v2",
@@ -1209,7 +1214,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_FULL"
-        ]
+        ],
+        "wholeHouseAvailability": false
       },
       "3cfe009d9870ff042193420fcffefc1cd7b0f3701dd8dcca1199498bc8e25ee4": {
         "schemaVersion": "lodging_reservation_v2",
@@ -1232,7 +1238,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_FULL"
-        ]
+        ],
+        "wholeHouseAvailability": false
       },
       "19e7d12be69d307603ee24e08c01e5d9423598d3435f424d48751e449655cea2": {
         "schemaVersion": "lodging_reservation_v2",
@@ -1255,7 +1262,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_FULL"
-        ]
+        ],
+        "wholeHouseAvailability": false
       },
       "4b343d8ef2a3a1f50aa870e92e95d34057285ebed50a356e9be67826d681884d": {
         "schemaVersion": "lodging_reservation_v2",
@@ -1278,7 +1286,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_FULL"
-        ]
+        ],
+        "wholeHouseAvailability": false
       },
       "8dfe728a5e5bdadc70abb0c3bd4a82887d395beb00649e04759d4c1f379f4626": {
         "schemaVersion": "lodging_reservation_v2",
@@ -1301,7 +1310,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_3F"
-        ]
+        ],
+        "wholeHouseAvailability": true
       },
       "94c77a7d40a65afea00c4e16c4d893737d55559f9bf366d2912523984e6d56bd": {
         "schemaVersion": "lodging_reservation_v2",
@@ -1324,7 +1334,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_FULL"
-        ]
+        ],
+        "wholeHouseAvailability": false
       },
       "df8e29afaec6a36780b48d4a987bd22131bbd87f84dfc82d7ce67fc9f6719975": {
         "schemaVersion": "lodging_reservation_v2",
@@ -1347,7 +1358,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_FULL"
-        ]
+        ],
+        "wholeHouseAvailability": false
       },
       "2c35041dec243de8e96304f13351fe5949fd7c0d5b7b37ab626efce20ccc26db": {
         "schemaVersion": "lodging_reservation_v2",
@@ -1370,7 +1382,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_FULL"
-        ]
+        ],
+        "wholeHouseAvailability": false
       },
       "819424977f7d5d343232487ac99612a857e381255366b01017fefe882ca6a312": {
         "schemaVersion": "lodging_reservation_v2",
@@ -1393,7 +1406,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_FULL"
-        ]
+        ],
+        "wholeHouseAvailability": false
       },
       "5744f7fb3664e252b4d5c5928e71a96773a22a6831d1acbbb95b205c084bc30b": {
         "schemaVersion": "lodging_reservation_v2",
@@ -1416,7 +1430,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_FULL"
-        ]
+        ],
+        "wholeHouseAvailability": false
       },
       "4ac8b654e708c24a34cc64f6c34b907c3cfdfa617febda41dce7a4e181088f57": {
         "schemaVersion": "lodging_reservation_v2",
@@ -1439,7 +1454,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_FULL"
-        ]
+        ],
+        "wholeHouseAvailability": false
       },
       "fcf5d31183e7e3b1fd1e5e72b87f5ee8a988052515d11147e862c0245da4914f": {
         "schemaVersion": "lodging_reservation_v2",
@@ -1462,7 +1478,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_FULL"
-        ]
+        ],
+        "wholeHouseAvailability": false
       },
       "b833bd2cdcf850066e127e14777fbd19af936a47b8de4247a1abfb3c3efe090f": {
         "schemaVersion": "lodging_reservation_v2",
@@ -1485,7 +1502,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_FULL"
-        ]
+        ],
+        "wholeHouseAvailability": false
       },
       "5b7e00938dcfe17bac7bf6b0641431005ca99042fba9c3323966c11cfb92d599": {
         "schemaVersion": "lodging_reservation_v2",
@@ -1508,7 +1526,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_FULL"
-        ]
+        ],
+        "wholeHouseAvailability": false
       },
       "0c5a92c86a85b56aa2a15b7458647d897323af56fba2cfb49b961bf80d32b515": {
         "schemaVersion": "lodging_reservation_v2",
@@ -1531,7 +1550,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_FULL"
-        ]
+        ],
+        "wholeHouseAvailability": false
       },
       "d13a62af6491ab94a9c064d7355cf24a84e28f2d650ada3e0114a8015dc09045": {
         "schemaVersion": "lodging_reservation_v2",
@@ -1554,7 +1574,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_FULL"
-        ]
+        ],
+        "wholeHouseAvailability": false
       },
       "1ad76be747af363cc8f1629ca7f1a0e6f3db7b1816ba99bbfdf65a774a94f544": {
         "schemaVersion": "lodging_reservation_v2",
@@ -1577,7 +1598,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_FULL"
-        ]
+        ],
+        "wholeHouseAvailability": false
       },
       "32972d448e11245272e43bdb801eadbc653d8ae1e56a5f4886fcfebd4aa40d88": {
         "schemaVersion": "lodging_reservation_v2",
@@ -1600,7 +1622,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_FULL"
-        ]
+        ],
+        "wholeHouseAvailability": false
       },
       "52eec9ab81e27ece7d8a7c31d9a35ffc5f1cfa03389ffba2e0487e3797576a80": {
         "schemaVersion": "lodging_reservation_v2",
@@ -1623,7 +1646,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_FULL"
-        ]
+        ],
+        "wholeHouseAvailability": false
       },
       "e1a116fc86c06ae8f3431f29a84ec441c6a557dc41ebdd3364cb435bceb32a65": {
         "schemaVersion": "lodging_reservation_v2",
@@ -1646,7 +1670,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_FULL"
-        ]
+        ],
+        "wholeHouseAvailability": false
       },
       "f21c93f21ad5afe1cedbf903da4c986d0f2a0b89443abb3d8fce0d833cb02ae7": {
         "schemaVersion": "lodging_reservation_v2",
@@ -1669,7 +1694,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_FULL"
-        ]
+        ],
+        "wholeHouseAvailability": false
       },
       "dd2ca1fb063d33d48f0652be0682fc046d8a17874a36912bde9dd6221c22069a": {
         "schemaVersion": "lodging_reservation_v2",
@@ -1692,7 +1718,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_FULL"
-        ]
+        ],
+        "wholeHouseAvailability": false
       },
       "9f9d3c51f5706e98e0f33062a5a96d7ac8e5886bc6e0a4cd0f5e0c517bbc3c33": {
         "schemaVersion": "lodging_reservation_v2",
@@ -1715,7 +1742,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_FULL"
-        ]
+        ],
+        "wholeHouseAvailability": false
       },
       "cc580714b46f0507a1bd6e62314542cc1e50be942a89b40f2d0d97caace84df4": {
         "schemaVersion": "lodging_reservation_v2",
@@ -1738,7 +1766,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_FULL"
-        ]
+        ],
+        "wholeHouseAvailability": false
       },
       "4aae15622570ff97da8fbeed5b4e9706cae2cf396b767d872f1ade8163a7881e": {
         "schemaVersion": "lodging_reservation_v2",
@@ -1761,7 +1790,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_FULL"
-        ]
+        ],
+        "wholeHouseAvailability": false
       },
       "d5fd2d2641d774ca12512de34b48ab35b139bb4fff45acaccc2ae159f12adaa7": {
         "schemaVersion": "lodging_reservation_v2",
@@ -1784,7 +1814,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_FULL"
-        ]
+        ],
+        "wholeHouseAvailability": false
       },
       "c8326b4c95ab53020ec8e1cb236d388c7fb6201f68bdc4e02750e5ae80a3901d": {
         "schemaVersion": "lodging_reservation_v2",
@@ -1807,7 +1838,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_FULL"
-        ]
+        ],
+        "wholeHouseAvailability": false
       },
       "6e679efb56b674beb5dbab37d44f56a337d2a1bc8ac89b4d198752215520b21d": {
         "schemaVersion": "lodging_reservation_v2",
@@ -1830,7 +1862,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_FULL"
-        ]
+        ],
+        "wholeHouseAvailability": false
       },
       "b064fbbc47c6dfa4ae8d10bedc7df2099fc117c0c6dd655117a68f1a660f72b3": {
         "schemaVersion": "lodging_reservation_v2",
@@ -1853,7 +1886,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_3F"
-        ]
+        ],
+        "wholeHouseAvailability": true
       },
       "5cbd53b4dbcda3ba28b2d4755a6ff489e2befe0dbdad892bcd150fcab98287cb": {
         "schemaVersion": "lodging_reservation_v2",
@@ -1876,7 +1910,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_FULL"
-        ]
+        ],
+        "wholeHouseAvailability": false
       },
       "e307e384971cc3373b293b747723921c7a7b3342a501e261c1cd0328d5e642e3": {
         "schemaVersion": "lodging_reservation_v2",
@@ -1899,7 +1934,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_FULL"
-        ]
+        ],
+        "wholeHouseAvailability": false
       },
       "a1a4849ad05729149145dd342c95260dce1da333480c8a89f779b4d52d7c6e56": {
         "schemaVersion": "lodging_reservation_v2",
@@ -1922,7 +1958,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_FULL"
-        ]
+        ],
+        "wholeHouseAvailability": false
       },
       "75c5905920a3cb36dfc003f682cbc6adf49e7e520972098d29d08ba34d3d84d4": {
         "schemaVersion": "lodging_reservation_v2",
@@ -1945,7 +1982,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_FULL"
-        ]
+        ],
+        "wholeHouseAvailability": false
       },
       "dd2553dddeb583981322d8efaf6dcc7c7c5af47db826726c9c408e279aaf0a2a": {
         "schemaVersion": "lodging_reservation_v2",
@@ -1968,7 +2006,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_FULL"
-        ]
+        ],
+        "wholeHouseAvailability": false
       },
       "eb4635e8c9257425741aca06dd50bd613cbd935472e394bc11daae947edfa567": {
         "schemaVersion": "lodging_reservation_v2",
@@ -1991,7 +2030,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_FULL"
-        ]
+        ],
+        "wholeHouseAvailability": false
       },
       "36a0d6dd835c8af7d89df3ae6eaf23fd50ef173c2ac170f790e2ced3795ef322": {
         "schemaVersion": "lodging_reservation_v2",
@@ -2014,7 +2054,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_FULL"
-        ]
+        ],
+        "wholeHouseAvailability": false
       },
       "8d863af518bc0cd663ac4bea73ff95c0070b198139d4e7001f858430000e4d15": {
         "schemaVersion": "lodging_reservation_v2",
@@ -2037,7 +2078,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_FULL"
-        ]
+        ],
+        "wholeHouseAvailability": false
       },
       "320425c30c28a4053de8f2a71b961042c115acb30507e935d6cd1550f3b1d2b5": {
         "schemaVersion": "lodging_reservation_v2",
@@ -2060,7 +2102,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_FULL"
-        ]
+        ],
+        "wholeHouseAvailability": false
       },
       "a954bb2874b3ddf2aa2abff69f88fad9088a512cfcc933774e8cd307068f5870": {
         "schemaVersion": "lodging_reservation_v2",
@@ -2083,7 +2126,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_FULL"
-        ]
+        ],
+        "wholeHouseAvailability": false
       },
       "491d8740e81f081d3572d5ebd8d753d9bec3e21590bc5a76b287eac6b25a3664": {
         "schemaVersion": "lodging_reservation_v2",
@@ -2106,7 +2150,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_FULL"
-        ]
+        ],
+        "wholeHouseAvailability": false
       },
       "27c22867faa9b603f7f62a59d0ece872598e69cff004229baeccd3453cb927f3": {
         "schemaVersion": "lodging_reservation_v2",
@@ -2129,7 +2174,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_FULL"
-        ]
+        ],
+        "wholeHouseAvailability": false
       },
       "5300c7e17ac6b0591fdb4c4b8755d22cb7edaa68da73b9857d652d3ff4cf0e6f": {
         "schemaVersion": "lodging_reservation_v2",
@@ -2152,7 +2198,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_FULL"
-        ]
+        ],
+        "wholeHouseAvailability": false
       },
       "c5edf90cac5796c874159efad6ecae2514c260798a5c2484da4cbf94579ed3e4": {
         "schemaVersion": "lodging_reservation_v2",
@@ -2175,7 +2222,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_FULL"
-        ]
+        ],
+        "wholeHouseAvailability": false
       },
       "7188dd57e00594e9fc79004661e865e62258f8b958a1ec5222ab8b5876f7c4ba": {
         "schemaVersion": "lodging_reservation_v2",
@@ -2198,7 +2246,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_FULL"
-        ]
+        ],
+        "wholeHouseAvailability": false
       },
       "6c8d2b0b8238a3827050091cddb6014a7489ab28d2775332c2a0b324547f1f6f": {
         "schemaVersion": "lodging_reservation_v2",
@@ -2221,7 +2270,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_FULL"
-        ]
+        ],
+        "wholeHouseAvailability": false
       },
       "9f4a1347b147ab6eae829bd06e0ad9779a53b231f9182e98f0d76ce6749f05bd": {
         "schemaVersion": "lodging_reservation_v2",
@@ -2244,7 +2294,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_3F"
-        ]
+        ],
+        "wholeHouseAvailability": true
       },
       "892caef6f69d0aa73515d72dbbac2e40bff242647ec2b05ac97d768a6b696ec4": {
         "schemaVersion": "lodging_reservation_v2",
@@ -2267,7 +2318,8 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_FULL"
-        ]
+        ],
+        "wholeHouseAvailability": false
       },
       "237443e9309e981fd416b829762379f350d6aef3ef0feff059a6a7900e76379b": {
         "schemaVersion": "lodging_reservation_v2",
@@ -2298,12 +2350,12 @@
   "bookingCycleReport": {
     "schemaVersion": 1,
     "year": "2026",
-    "generatedAt": "2026-11-29T08:00:45.715Z",
+    "generatedAt": "2026-11-29T16:00:59.283Z",
     "brand": {
       "brandKey": "goodday",
       "hotelId": "5720",
       "name": "良辰吉日",
-      "lastUpdated": "2026-11-29T08:00:45.715Z",
+      "lastUpdated": "2026-11-29T16:00:59.283Z",
       "months": [
         {
           "month": "2026-01",
