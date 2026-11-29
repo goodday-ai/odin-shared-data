@@ -4,12 +4,12 @@
   "rangeStr": "2024-12-31~2027-06-18",
   "lastImportScope": {
     "protocol": "checkin_scope_v1",
-    "generatedAt": "2026-11-29T16:00:59.283Z",
+    "generatedAt": "2026-11-29T16:05:38.415Z",
     "maxAgeHours": 48,
     "ranges": [
       {
-        "start": "2026-01-01",
-        "end": "2027-01-01"
+        "start": "2027-01-01",
+        "end": "2028-01-01"
       }
     ]
   },
@@ -39,8 +39,8 @@
       {
         "start": "2027-01-01",
         "end": "2028-01-01",
-        "updatedAt": "2026-11-28T16:06:01.044Z",
-        "expiresAt": "2026-11-30T16:06:01.044Z"
+        "updatedAt": "2026-11-29T16:05:38.415Z",
+        "expiresAt": "2026-12-01T16:05:38.415Z"
       }
     ],
     "retainedYears": [
@@ -108911,6 +108911,20 @@
       "電話": ""
     },
     {
+      "訂單日期": "2026-11-29",
+      "訂單編號": "OBE60760312626112906",
+      "入住日期": "2027-01-10",
+      "退房日期": "2027-01-12",
+      "姓名": "",
+      "房型": "1301陽台標準雙人兩小床房",
+      "專案名稱": "CTrip",
+      "訂單款項": 3436,
+      "已收金額": 3436,
+      "剩餘尾款": 0,
+      "UUID": "",
+      "電話": ""
+    },
+    {
       "訂單日期": "2026-11-06",
       "訂單編號": "OBE24280312626110604",
       "入住日期": "2027-01-18",
@@ -109430,12 +109444,12 @@
     }
   ],
   "bookingCycleReport": {
-    "generatedAt": "2026-11-29T16:04:05.267Z",
+    "generatedAt": "2026-11-29T16:06:53.288Z",
     "brand": {
       "brandKey": "meets",
       "hotelId": "3126",
       "name": "遇見秘境",
-      "lastUpdated": "2026-11-29T16:04:05.267Z",
+      "lastUpdated": "2026-11-29T16:06:53.288Z",
       "months": [
         {
           "month": "2024-12",
@@ -113476,8 +113490,8 @@
         },
         {
           "month": "2027-01",
-          "totalOrders": 20,
-          "averageLeadDays": 81.2,
+          "totalOrders": 21,
+          "averageLeadDays": 79.3,
           "buckets": [
             {
               "label": "0-1天",
@@ -113506,8 +113520,8 @@
             },
             {
               "label": "31-45天",
-              "percent": 5,
-              "orders": 1
+              "percent": 9.5,
+              "orders": 2
             },
             {
               "label": "46-60天",
@@ -113516,24 +113530,24 @@
             },
             {
               "label": "61-75天",
-              "percent": 40,
+              "percent": 38.1,
               "orders": 8,
               "rank": 1
             },
             {
               "label": "76-90天",
-              "percent": 30,
+              "percent": 28.6,
               "orders": 6,
               "rank": 2
             },
             {
               "label": "91-105天",
-              "percent": 10,
+              "percent": 9.5,
               "orders": 2
             },
             {
               "label": "106-136天",
-              "percent": 15,
+              "percent": 14.3,
               "orders": 3,
               "rank": 3
             },
@@ -113543,18 +113557,30 @@
               "orders": 0
             }
           ],
-          "totalBookingRate": 6.3,
-          "totalSales": 194133,
-          "adr": 3131,
-          "revpar": 196,
-          "soldNights": 62,
-          "pricedNights": 62,
-          "adrRevenue": 194133,
+          "totalBookingRate": 6.5,
+          "totalSales": 197569,
+          "adr": 3087,
+          "revpar": 199,
+          "soldNights": 64,
+          "pricedNights": 64,
+          "adrRevenue": 197569,
           "capacityConflicts": 0,
           "revenueComplete": true,
           "invalidStayCount": 0,
           "capacityNights": 992,
           "roomDetails": [
+            {
+              "roomType": "陽台標準雙人兩小床房",
+              "bookingRate": 7.7,
+              "avgDailyRate": 2541,
+              "orderCount": 5.5,
+              "soldNights": 19,
+              "pricedNights": 19,
+              "roomRevenue": 48282.33333333333,
+              "capacityConflicts": 0,
+              "capacityNights": 248,
+              "capacityText": "最大 8 間 × 31 天"
+            },
             {
               "roomType": "四人家庭房",
               "bookingRate": 6.5,
@@ -113566,18 +113592,6 @@
               "capacityConflicts": 0,
               "capacityNights": 279,
               "capacityText": "最大 9 間 × 31 天"
-            },
-            {
-              "roomType": "陽台標準雙人兩小床房",
-              "bookingRate": 6.9,
-              "avgDailyRate": 2638,
-              "orderCount": 4.5,
-              "soldNights": 17,
-              "pricedNights": 17,
-              "roomRevenue": 44846.33333333333,
-              "capacityConflicts": 0,
-              "capacityNights": 248,
-              "capacityText": "最大 8 間 × 31 天"
             },
             {
               "roomType": "陽台標準雙人一大床房",
