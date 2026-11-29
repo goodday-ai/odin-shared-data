@@ -3,7 +3,7 @@
   "year": "2026",
   "generatedAt": "2026-11-28T16:00:59.832Z",
   "brand": {
-    "brandKey": "7624",
+    "brandKey": "oasis",
     "hotelId": "7624",
     "name": "綠洲旅店",
     "lastUpdated": "2026-11-28T16:00:59.832Z",
@@ -85,8 +85,11 @@
         "revenueComplete": true,
         "invalidStayCount": 0,
         "capacityNights": 0,
+        "notOperating": true,
         "roomDetails": [],
-        "notes": []
+        "notes": [
+          "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
+        ]
       },
       {
         "month": "2026-02",
@@ -165,8 +168,11 @@
         "revenueComplete": true,
         "invalidStayCount": 0,
         "capacityNights": 0,
+        "notOperating": true,
         "roomDetails": [],
-        "notes": []
+        "notes": [
+          "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
+        ]
       },
       {
         "month": "2026-03",
@@ -245,8 +251,11 @@
         "revenueComplete": true,
         "invalidStayCount": 0,
         "capacityNights": 0,
+        "notOperating": true,
         "roomDetails": [],
-        "notes": []
+        "notes": [
+          "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
+        ]
       },
       {
         "month": "2026-04",
@@ -325,8 +334,11 @@
         "revenueComplete": true,
         "invalidStayCount": 0,
         "capacityNights": 0,
+        "notOperating": true,
         "roomDetails": [],
-        "notes": []
+        "notes": [
+          "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
+        ]
       },
       {
         "month": "2026-05",
@@ -405,8 +417,11 @@
         "revenueComplete": true,
         "invalidStayCount": 0,
         "capacityNights": 0,
+        "notOperating": true,
         "roomDetails": [],
-        "notes": []
+        "notes": [
+          "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
+        ]
       },
       {
         "month": "2026-06",
@@ -485,8 +500,11 @@
         "revenueComplete": true,
         "invalidStayCount": 0,
         "capacityNights": 0,
+        "notOperating": true,
         "roomDetails": [],
-        "notes": []
+        "notes": [
+          "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
+        ]
       },
       {
         "month": "2026-07",
@@ -565,8 +583,11 @@
         "revenueComplete": true,
         "invalidStayCount": 0,
         "capacityNights": 0,
+        "notOperating": true,
         "roomDetails": [],
-        "notes": []
+        "notes": [
+          "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
+        ]
       },
       {
         "month": "2026-08",
@@ -645,8 +666,11 @@
         "revenueComplete": true,
         "invalidStayCount": 0,
         "capacityNights": 0,
+        "notOperating": true,
         "roomDetails": [],
-        "notes": []
+        "notes": [
+          "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
+        ]
       },
       {
         "month": "2026-09",
@@ -725,8 +749,11 @@
         "revenueComplete": true,
         "invalidStayCount": 0,
         "capacityNights": 0,
+        "notOperating": true,
         "roomDetails": [],
-        "notes": []
+        "notes": [
+          "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
+        ]
       },
       {
         "month": "2026-10",
@@ -805,8 +832,11 @@
         "revenueComplete": true,
         "invalidStayCount": 0,
         "capacityNights": 0,
+        "notOperating": true,
         "roomDetails": [],
-        "notes": []
+        "notes": [
+          "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
+        ]
       },
       {
         "month": "2026-11",
@@ -877,53 +907,89 @@
             "orders": 0
           }
         ],
-        "totalBookingRate": 0,
+        "totalBookingRate": 1.8,
         "totalSales": 21140,
         "adr": 2643,
-        "revpar": 0,
-        "soldNights": 0,
+        "revpar": 47,
+        "soldNights": 8,
         "pricedNights": 8,
         "adrRevenue": 21140,
         "capacityConflicts": 0,
         "revenueComplete": true,
         "invalidStayCount": 0,
-        "capacityNights": 0,
+        "capacityNights": 450,
         "roomDetails": [
           {
-            "roomType": "A201",
-            "bookingRate": 0,
-            "avgDailyRate": 2960,
-            "orderCount": 2,
-            "soldNights": 4,
-            "pricedNights": 4,
-            "roomRevenue": 11840,
+            "roomType": "豪華海景雙人房",
+            "bookingRate": 10,
+            "avgDailyRate": 2390,
+            "orderCount": 3,
+            "soldNights": 6,
+            "pricedNights": 6,
+            "roomRevenue": 14340,
             "capacityConflicts": 0,
-            "capacityNights": 0,
-            "capacityText": "容量未設定"
+            "capacityNights": 60,
+            "capacityText": "最大 2 間 × 30 天"
           },
           {
-            "roomType": "A202",
-            "bookingRate": 0,
-            "avgDailyRate": 1250,
-            "orderCount": 1,
-            "soldNights": 2,
-            "pricedNights": 2,
-            "roomRevenue": 2500,
-            "capacityConflicts": 0,
-            "capacityNights": 0,
-            "capacityText": "容量未設定"
-          },
-          {
-            "roomType": "B102",
-            "bookingRate": 0,
+            "roomType": "樓中樓四人房-附陽台",
+            "bookingRate": 3.3,
             "avgDailyRate": 3400,
             "orderCount": 1,
             "soldNights": 2,
             "pricedNights": 2,
             "roomRevenue": 6800,
             "capacityConflicts": 0,
-            "capacityNights": 0,
-            "capacityText": "容量未設定"
+            "capacityNights": 60,
+            "capacityText": "最大 2 間 × 30 天"
+          },
+          {
+            "roomType": "加大雙人床房",
+            "bookingRate": 0,
+            "avgDailyRate": 0,
+            "orderCount": 0,
+            "soldNights": 0,
+            "pricedNights": 0,
+            "roomRevenue": 0,
+            "capacityConflicts": 0,
+            "capacityNights": 180,
+            "capacityText": "最大 6 間 × 30 天"
+          },
+          {
+            "roomType": "海景樓中樓四人房",
+            "bookingRate": 0,
+            "avgDailyRate": 0,
+            "orderCount": 0,
+            "soldNights": 0,
+            "pricedNights": 0,
+            "roomRevenue": 0,
+            "capacityConflicts": 0,
+            "capacityNights": 60,
+            "capacityText": "最大 2 間 × 30 天"
+          },
+          {
+            "roomType": "豪華海景四人房",
+            "bookingRate": 0,
+            "avgDailyRate": 0,
+            "orderCount": 0,
+            "soldNights": 0,
+            "pricedNights": 0,
+            "roomRevenue": 0,
+            "capacityConflicts": 0,
+            "capacityNights": 30,
+            "capacityText": "最大 1 間 × 30 天"
+          },
+          {
+            "roomType": "豪華雙人房-附浴缸",
+            "bookingRate": 0,
+            "avgDailyRate": 0,
+            "orderCount": 0,
+            "soldNights": 0,
+            "pricedNights": 0,
+            "roomRevenue": 0,
+            "capacityConflicts": 0,
+            "capacityNights": 60,
+            "capacityText": "最大 2 間 × 30 天"
           }
         ],
         "notes": []
@@ -995,29 +1061,89 @@
             "orders": 0
           }
         ],
-        "totalBookingRate": 0,
+        "totalBookingRate": 0.2,
         "totalSales": 3280,
         "adr": 3280,
-        "revpar": 0,
-        "soldNights": 0,
+        "revpar": 7,
+        "soldNights": 1,
         "pricedNights": 1,
         "adrRevenue": 3280,
         "capacityConflicts": 0,
         "revenueComplete": true,
         "invalidStayCount": 0,
-        "capacityNights": 0,
+        "capacityNights": 465,
         "roomDetails": [
           {
-            "roomType": "A201",
-            "bookingRate": 0,
+            "roomType": "豪華海景雙人房",
+            "bookingRate": 1.6,
             "avgDailyRate": 3280,
             "orderCount": 1,
             "soldNights": 1,
             "pricedNights": 1,
             "roomRevenue": 3280,
             "capacityConflicts": 0,
-            "capacityNights": 0,
-            "capacityText": "容量未設定"
+            "capacityNights": 62,
+            "capacityText": "最大 2 間 × 31 天"
+          },
+          {
+            "roomType": "加大雙人床房",
+            "bookingRate": 0,
+            "avgDailyRate": 0,
+            "orderCount": 0,
+            "soldNights": 0,
+            "pricedNights": 0,
+            "roomRevenue": 0,
+            "capacityConflicts": 0,
+            "capacityNights": 186,
+            "capacityText": "最大 6 間 × 31 天"
+          },
+          {
+            "roomType": "海景樓中樓四人房",
+            "bookingRate": 0,
+            "avgDailyRate": 0,
+            "orderCount": 0,
+            "soldNights": 0,
+            "pricedNights": 0,
+            "roomRevenue": 0,
+            "capacityConflicts": 0,
+            "capacityNights": 62,
+            "capacityText": "最大 2 間 × 31 天"
+          },
+          {
+            "roomType": "豪華海景四人房",
+            "bookingRate": 0,
+            "avgDailyRate": 0,
+            "orderCount": 0,
+            "soldNights": 0,
+            "pricedNights": 0,
+            "roomRevenue": 0,
+            "capacityConflicts": 0,
+            "capacityNights": 31,
+            "capacityText": "最大 1 間 × 31 天"
+          },
+          {
+            "roomType": "豪華雙人房-附浴缸",
+            "bookingRate": 0,
+            "avgDailyRate": 0,
+            "orderCount": 0,
+            "soldNights": 0,
+            "pricedNights": 0,
+            "roomRevenue": 0,
+            "capacityConflicts": 0,
+            "capacityNights": 62,
+            "capacityText": "最大 2 間 × 31 天"
+          },
+          {
+            "roomType": "樓中樓四人房-附陽台",
+            "bookingRate": 0,
+            "avgDailyRate": 0,
+            "orderCount": 0,
+            "soldNights": 0,
+            "pricedNights": 0,
+            "roomRevenue": 0,
+            "capacityConflicts": 0,
+            "capacityNights": 62,
+            "capacityText": "最大 2 間 × 31 天"
           }
         ],
         "notes": []
