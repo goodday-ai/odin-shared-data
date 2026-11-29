@@ -974,6 +974,13 @@
         "expiresAt": "2026-11-30T16:00:59.832Z"
       },
       {
+        "source": "scheduled_rolling",
+        "start": "2026-11-14",
+        "end": "2027-01-01",
+        "updatedAt": "2026-11-29T00:00:43.798Z",
+        "expiresAt": "2026-12-01T00:00:43.798Z"
+      },
+      {
         "start": "2027-01-01",
         "end": "2028-01-01",
         "updatedAt": "2026-11-28T16:06:01.044Z",
@@ -999,12 +1006,12 @@
   "bookingCycleReport": {
     "schemaVersion": 1,
     "year": "2026",
-    "generatedAt": "2026-11-28T16:00:59.832Z",
+    "generatedAt": "2026-11-29T00:00:43.798Z",
     "brand": {
       "brandKey": "sunmoon",
       "hotelId": "6722",
       "name": "桑沐民宿",
-      "lastUpdated": "2026-11-28T16:00:59.832Z",
+      "lastUpdated": "2026-11-29T00:00:43.798Z",
       "months": [
         {
           "month": "2026-01",
@@ -1073,7 +1080,6 @@
             }
           ],
           "totalBookingRate": 0,
-          "wholeHouseRate": 0,
           "totalSales": 0,
           "adr": 0,
           "revpar": 0,
@@ -1083,70 +1089,12 @@
           "capacityConflicts": 0,
           "revenueComplete": true,
           "invalidStayCount": 0,
-          "capacityNights": 124,
-          "roomDetails": [
-            {
-              "roomType": "101雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "201四人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "202四人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "203四人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "包棟",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 組包棟 × 31 天"
-            }
-          ],
-          "notes": []
+          "capacityNights": 0,
+          "notOperating": true,
+          "roomDetails": [],
+          "notes": [
+            "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
+          ]
         },
         {
           "month": "2026-02",
@@ -1215,7 +1163,6 @@
             }
           ],
           "totalBookingRate": 0,
-          "wholeHouseRate": 0,
           "totalSales": 0,
           "adr": 0,
           "revpar": 0,
@@ -1225,70 +1172,12 @@
           "capacityConflicts": 0,
           "revenueComplete": true,
           "invalidStayCount": 0,
-          "capacityNights": 112,
-          "roomDetails": [
-            {
-              "roomType": "101雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 28,
-              "capacityText": "最大 1 間 × 28 天"
-            },
-            {
-              "roomType": "201四人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 28,
-              "capacityText": "最大 1 間 × 28 天"
-            },
-            {
-              "roomType": "202四人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 28,
-              "capacityText": "最大 1 間 × 28 天"
-            },
-            {
-              "roomType": "203四人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 28,
-              "capacityText": "最大 1 間 × 28 天"
-            },
-            {
-              "roomType": "包棟",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 28,
-              "capacityText": "最大 1 組包棟 × 28 天"
-            }
-          ],
-          "notes": []
+          "capacityNights": 0,
+          "notOperating": true,
+          "roomDetails": [],
+          "notes": [
+            "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
+          ]
         },
         {
           "month": "2026-03",

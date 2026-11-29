@@ -876,6 +876,13 @@
         "expiresAt": "2026-11-30T16:00:59.832Z"
       },
       {
+        "source": "scheduled_rolling",
+        "start": "2026-11-14",
+        "end": "2027-01-01",
+        "updatedAt": "2026-11-29T00:00:43.798Z",
+        "expiresAt": "2026-12-01T00:00:43.798Z"
+      },
+      {
         "start": "2027-01-01",
         "end": "2028-01-01",
         "updatedAt": "2026-11-28T16:06:01.044Z",
@@ -2283,19 +2290,20 @@
         "candidateProductIds": [],
         "occupancyBindingIds": [
           "ORDER_FULL"
-        ]
+        ],
+        "wholeHouseAvailability": false
       }
     }
   },
   "bookingCycleReport": {
     "schemaVersion": 1,
     "year": "2026",
-    "generatedAt": "2026-11-28T16:00:59.832Z",
+    "generatedAt": "2026-11-29T00:00:43.798Z",
     "brand": {
       "brandKey": "goodday",
       "hotelId": "5720",
       "name": "良辰吉日",
-      "lastUpdated": "2026-11-28T16:00:59.832Z",
+      "lastUpdated": "2026-11-29T00:00:43.798Z",
       "months": [
         {
           "month": "2026-01",

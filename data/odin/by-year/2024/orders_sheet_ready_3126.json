@@ -70,6 +70,13 @@
         "expiresAt": "2026-11-28T09:12:18.195Z"
       },
       {
+        "source": "scheduled_rolling",
+        "start": "2026-11-14",
+        "end": "2027-01-01",
+        "updatedAt": "2026-11-29T00:00:43.798Z",
+        "expiresAt": "2026-12-01T00:00:43.798Z"
+      },
+      {
         "start": "2027-01-01",
         "end": "2028-01-01",
         "updatedAt": "2026-11-28T16:06:01.044Z",
@@ -97,12 +104,12 @@
   "bookingCycleReport": {
     "schemaVersion": 1,
     "year": "2024",
-    "generatedAt": "2026-11-28T16:07:11.427Z",
+    "generatedAt": "2026-11-29T00:02:23.995Z",
     "brand": {
-      "brandKey": "3126",
+      "brandKey": "meets",
       "hotelId": "3126",
       "name": "遇見秘境",
-      "lastUpdated": "2026-11-28T16:07:11.427Z",
+      "lastUpdated": "2026-11-29T00:02:23.995Z",
       "months": [
         {
           "month": "2024-01",
@@ -181,8 +188,11 @@
           "revenueComplete": true,
           "invalidStayCount": 0,
           "capacityNights": 0,
+          "notOperating": true,
           "roomDetails": [],
-          "notes": []
+          "notes": [
+            "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
+          ]
         },
         {
           "month": "2024-02",
@@ -261,8 +271,11 @@
           "revenueComplete": true,
           "invalidStayCount": 0,
           "capacityNights": 0,
+          "notOperating": true,
           "roomDetails": [],
-          "notes": []
+          "notes": [
+            "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
+          ]
         },
         {
           "month": "2024-03",
@@ -341,8 +354,11 @@
           "revenueComplete": true,
           "invalidStayCount": 0,
           "capacityNights": 0,
+          "notOperating": true,
           "roomDetails": [],
-          "notes": []
+          "notes": [
+            "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
+          ]
         },
         {
           "month": "2024-04",
@@ -421,8 +437,11 @@
           "revenueComplete": true,
           "invalidStayCount": 0,
           "capacityNights": 0,
+          "notOperating": true,
           "roomDetails": [],
-          "notes": []
+          "notes": [
+            "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
+          ]
         },
         {
           "month": "2024-05",
@@ -501,8 +520,11 @@
           "revenueComplete": true,
           "invalidStayCount": 0,
           "capacityNights": 0,
+          "notOperating": true,
           "roomDetails": [],
-          "notes": []
+          "notes": [
+            "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
+          ]
         },
         {
           "month": "2024-06",
@@ -581,8 +603,11 @@
           "revenueComplete": true,
           "invalidStayCount": 0,
           "capacityNights": 0,
+          "notOperating": true,
           "roomDetails": [],
-          "notes": []
+          "notes": [
+            "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
+          ]
         },
         {
           "month": "2024-07",
@@ -661,8 +686,11 @@
           "revenueComplete": true,
           "invalidStayCount": 0,
           "capacityNights": 0,
+          "notOperating": true,
           "roomDetails": [],
-          "notes": []
+          "notes": [
+            "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
+          ]
         },
         {
           "month": "2024-08",
@@ -741,8 +769,11 @@
           "revenueComplete": true,
           "invalidStayCount": 0,
           "capacityNights": 0,
+          "notOperating": true,
           "roomDetails": [],
-          "notes": []
+          "notes": [
+            "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
+          ]
         },
         {
           "month": "2024-09",
@@ -821,8 +852,11 @@
           "revenueComplete": true,
           "invalidStayCount": 0,
           "capacityNights": 0,
+          "notOperating": true,
           "roomDetails": [],
-          "notes": []
+          "notes": [
+            "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
+          ]
         },
         {
           "month": "2024-10",
@@ -901,8 +935,11 @@
           "revenueComplete": true,
           "invalidStayCount": 0,
           "capacityNights": 0,
+          "notOperating": true,
           "roomDetails": [],
-          "notes": []
+          "notes": [
+            "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
+          ]
         },
         {
           "month": "2024-11",
@@ -981,8 +1018,11 @@
           "revenueComplete": true,
           "invalidStayCount": 0,
           "capacityNights": 0,
+          "notOperating": true,
           "roomDetails": [],
-          "notes": []
+          "notes": [
+            "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
+          ]
         },
         {
           "month": "2024-12",
@@ -1052,41 +1092,89 @@
               "orders": 0
             }
           ],
-          "totalBookingRate": 0,
+          "totalBookingRate": 0.2,
           "totalSales": 2120,
           "adr": 1060,
-          "revpar": 0,
-          "soldNights": 0,
+          "revpar": 2,
+          "soldNights": 2,
           "pricedNights": 2,
           "adrRevenue": 2120,
           "capacityConflicts": 0,
           "revenueComplete": true,
           "invalidStayCount": 0,
-          "capacityNights": 0,
+          "capacityNights": 992,
           "roomDetails": [
             {
-              "roomType": "2301陽台標準雙人兩小床房",
-              "bookingRate": 0,
-              "avgDailyRate": 2120,
-              "orderCount": 1,
-              "soldNights": 1,
-              "pricedNights": 1,
+              "roomType": "陽台標準雙人兩小床房",
+              "bookingRate": 0.8,
+              "avgDailyRate": 1060,
+              "orderCount": 2,
+              "soldNights": 2,
+              "pricedNights": 2,
               "roomRevenue": 2120,
               "capacityConflicts": 0,
-              "capacityNights": 0,
-              "capacityText": "容量未設定"
+              "capacityNights": 248,
+              "capacityText": "最大 8 間 × 31 天"
             },
             {
-              "roomType": "2402陽台標準雙人兩小床房",
+              "roomType": "六人家庭房",
               "bookingRate": 0,
               "avgDailyRate": 0,
-              "orderCount": 1,
-              "soldNights": 1,
-              "pricedNights": 1,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
               "roomRevenue": 0,
               "capacityConflicts": 0,
-              "capacityNights": 0,
-              "capacityText": "容量未設定"
+              "capacityNights": 124,
+              "capacityText": "最大 4 間 × 31 天"
+            },
+            {
+              "roomType": "四人家庭房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 279,
+              "capacityText": "最大 9 間 × 31 天"
+            },
+            {
+              "roomType": "單人共用衛浴房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 124,
+              "capacityText": "最大 4 間 × 31 天"
+            },
+            {
+              "roomType": "陽台標準雙人一大床房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 124,
+              "capacityText": "最大 4 間 × 31 天"
+            },
+            {
+              "roomType": "豪華陽台雙人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 93,
+              "capacityText": "最大 3 間 × 31 天"
             }
           ],
           "notes": [

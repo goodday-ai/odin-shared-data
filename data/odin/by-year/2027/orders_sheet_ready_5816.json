@@ -50,6 +50,13 @@
         "expiresAt": "2026-11-30T16:00:59.832Z"
       },
       {
+        "source": "scheduled_rolling",
+        "start": "2026-11-14",
+        "end": "2027-01-01",
+        "updatedAt": "2026-11-29T00:00:43.798Z",
+        "expiresAt": "2026-12-01T00:00:43.798Z"
+      },
+      {
         "start": "2027-01-01",
         "end": "2028-01-01",
         "updatedAt": "2026-11-28T16:06:01.044Z",
@@ -164,16 +171,40 @@
           "capacityNights": 310,
           "roomDetails": [
             {
-              "roomType": "1雙人房",
-              "bookingRate": 3.2,
+              "roomType": "雙人房",
+              "bookingRate": 0.5,
               "avgDailyRate": 1705,
               "orderCount": 1,
               "soldNights": 1,
               "pricedNights": 1,
               "roomRevenue": 1705,
               "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
+              "capacityNights": 186,
+              "capacityText": "最大 6 間 × 31 天"
+            },
+            {
+              "roomType": "大雙人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 62,
+              "capacityText": "最大 2 間 × 31 天"
+            },
+            {
+              "roomType": "大雙人房（有陽台）",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 62,
+              "capacityText": "最大 2 間 × 31 天"
             },
             {
               "roomType": "包棟",
@@ -186,114 +217,6 @@
               "capacityConflicts": 0,
               "capacityNights": 31,
               "capacityText": "最大 1 組包棟 × 31 天"
-            },
-            {
-              "roomType": "M1雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "M2大雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "M3雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "M5大雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "O雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "Z1雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "Z2大雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "Z3雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "Z5大雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
             }
           ],
           "notes": [
@@ -380,7 +303,7 @@
           "capacityNights": 280,
           "roomDetails": [
             {
-              "roomType": "1雙人房",
+              "roomType": "大雙人房",
               "bookingRate": 0,
               "avgDailyRate": 0,
               "orderCount": 0,
@@ -388,8 +311,20 @@
               "pricedNights": 0,
               "roomRevenue": 0,
               "capacityConflicts": 0,
-              "capacityNights": 28,
-              "capacityText": "最大 1 間 × 28 天"
+              "capacityNights": 56,
+              "capacityText": "最大 2 間 × 28 天"
+            },
+            {
+              "roomType": "大雙人房（有陽台）",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 56,
+              "capacityText": "最大 2 間 × 28 天"
             },
             {
               "roomType": "包棟",
@@ -404,7 +339,7 @@
               "capacityText": "最大 1 組包棟 × 28 天"
             },
             {
-              "roomType": "M1雙人房",
+              "roomType": "雙人房",
               "bookingRate": 0,
               "avgDailyRate": 0,
               "orderCount": 0,
@@ -412,104 +347,8 @@
               "pricedNights": 0,
               "roomRevenue": 0,
               "capacityConflicts": 0,
-              "capacityNights": 28,
-              "capacityText": "最大 1 間 × 28 天"
-            },
-            {
-              "roomType": "M2大雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 28,
-              "capacityText": "最大 1 間 × 28 天"
-            },
-            {
-              "roomType": "M3雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 28,
-              "capacityText": "最大 1 間 × 28 天"
-            },
-            {
-              "roomType": "M5大雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 28,
-              "capacityText": "最大 1 間 × 28 天"
-            },
-            {
-              "roomType": "O雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 28,
-              "capacityText": "最大 1 間 × 28 天"
-            },
-            {
-              "roomType": "Z1雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 28,
-              "capacityText": "最大 1 間 × 28 天"
-            },
-            {
-              "roomType": "Z2大雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 28,
-              "capacityText": "最大 1 間 × 28 天"
-            },
-            {
-              "roomType": "Z3雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 28,
-              "capacityText": "最大 1 間 × 28 天"
-            },
-            {
-              "roomType": "Z5大雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 28,
-              "capacityText": "最大 1 間 × 28 天"
+              "capacityNights": 168,
+              "capacityText": "最大 6 間 × 28 天"
             }
           ],
           "notes": []
@@ -594,7 +433,7 @@
           "capacityNights": 310,
           "roomDetails": [
             {
-              "roomType": "1雙人房",
+              "roomType": "大雙人房",
               "bookingRate": 0,
               "avgDailyRate": 0,
               "orderCount": 0,
@@ -602,8 +441,20 @@
               "pricedNights": 0,
               "roomRevenue": 0,
               "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
+              "capacityNights": 62,
+              "capacityText": "最大 2 間 × 31 天"
+            },
+            {
+              "roomType": "大雙人房（有陽台）",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 62,
+              "capacityText": "最大 2 間 × 31 天"
             },
             {
               "roomType": "包棟",
@@ -618,7 +469,7 @@
               "capacityText": "最大 1 組包棟 × 31 天"
             },
             {
-              "roomType": "M1雙人房",
+              "roomType": "雙人房",
               "bookingRate": 0,
               "avgDailyRate": 0,
               "orderCount": 0,
@@ -626,104 +477,8 @@
               "pricedNights": 0,
               "roomRevenue": 0,
               "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "M2大雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "M3雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "M5大雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "O雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "Z1雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "Z2大雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "Z3雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "Z5大雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
+              "capacityNights": 186,
+              "capacityText": "最大 6 間 × 31 天"
             }
           ],
           "notes": []
@@ -809,16 +564,42 @@
           "capacityNights": 300,
           "roomDetails": [
             {
-              "roomType": "1雙人房",
+              "roomType": "雙人房",
               "bookingRate": 6.7,
               "avgDailyRate": 2000,
               "orderCount": 1,
-              "soldNights": 2,
-              "pricedNights": 2,
-              "roomRevenue": 4000,
+              "soldNights": 12,
+              "pricedNights": 12,
+              "roomRevenue": 24000,
               "capacityConflicts": 0,
-              "capacityNights": 30,
-              "capacityText": "最大 1 間 × 30 天",
+              "capacityNights": 180,
+              "capacityText": "最大 6 間 × 30 天",
+              "wholeHouseImpact": "含包棟展開 1 筆"
+            },
+            {
+              "roomType": "大雙人房",
+              "bookingRate": 6.7,
+              "avgDailyRate": 2000,
+              "orderCount": 1,
+              "soldNights": 4,
+              "pricedNights": 4,
+              "roomRevenue": 8000,
+              "capacityConflicts": 0,
+              "capacityNights": 60,
+              "capacityText": "最大 2 間 × 30 天",
+              "wholeHouseImpact": "含包棟展開 1 筆"
+            },
+            {
+              "roomType": "大雙人房（有陽台）",
+              "bookingRate": 6.7,
+              "avgDailyRate": 2000,
+              "orderCount": 1,
+              "soldNights": 4,
+              "pricedNights": 4,
+              "roomRevenue": 8000,
+              "capacityConflicts": 0,
+              "capacityNights": 60,
+              "capacityText": "最大 2 間 × 30 天",
               "wholeHouseImpact": "含包棟展開 1 筆"
             },
             {
@@ -832,123 +613,6 @@
               "capacityConflicts": 0,
               "capacityNights": 30,
               "capacityText": "最大 1 組包棟 × 30 天"
-            },
-            {
-              "roomType": "M1雙人房",
-              "bookingRate": 6.7,
-              "avgDailyRate": 2000,
-              "orderCount": 1,
-              "soldNights": 2,
-              "pricedNights": 2,
-              "roomRevenue": 4000,
-              "capacityConflicts": 0,
-              "capacityNights": 30,
-              "capacityText": "最大 1 間 × 30 天",
-              "wholeHouseImpact": "含包棟展開 1 筆"
-            },
-            {
-              "roomType": "M2大雙人房",
-              "bookingRate": 6.7,
-              "avgDailyRate": 2000,
-              "orderCount": 1,
-              "soldNights": 2,
-              "pricedNights": 2,
-              "roomRevenue": 4000,
-              "capacityConflicts": 0,
-              "capacityNights": 30,
-              "capacityText": "最大 1 間 × 30 天",
-              "wholeHouseImpact": "含包棟展開 1 筆"
-            },
-            {
-              "roomType": "M3雙人房",
-              "bookingRate": 6.7,
-              "avgDailyRate": 2000,
-              "orderCount": 1,
-              "soldNights": 2,
-              "pricedNights": 2,
-              "roomRevenue": 4000,
-              "capacityConflicts": 0,
-              "capacityNights": 30,
-              "capacityText": "最大 1 間 × 30 天",
-              "wholeHouseImpact": "含包棟展開 1 筆"
-            },
-            {
-              "roomType": "M5大雙人房",
-              "bookingRate": 6.7,
-              "avgDailyRate": 2000,
-              "orderCount": 1,
-              "soldNights": 2,
-              "pricedNights": 2,
-              "roomRevenue": 4000,
-              "capacityConflicts": 0,
-              "capacityNights": 30,
-              "capacityText": "最大 1 間 × 30 天",
-              "wholeHouseImpact": "含包棟展開 1 筆"
-            },
-            {
-              "roomType": "O雙人房",
-              "bookingRate": 6.7,
-              "avgDailyRate": 2000,
-              "orderCount": 1,
-              "soldNights": 2,
-              "pricedNights": 2,
-              "roomRevenue": 4000,
-              "capacityConflicts": 0,
-              "capacityNights": 30,
-              "capacityText": "最大 1 間 × 30 天",
-              "wholeHouseImpact": "含包棟展開 1 筆"
-            },
-            {
-              "roomType": "Z1雙人房",
-              "bookingRate": 6.7,
-              "avgDailyRate": 2000,
-              "orderCount": 1,
-              "soldNights": 2,
-              "pricedNights": 2,
-              "roomRevenue": 4000,
-              "capacityConflicts": 0,
-              "capacityNights": 30,
-              "capacityText": "最大 1 間 × 30 天",
-              "wholeHouseImpact": "含包棟展開 1 筆"
-            },
-            {
-              "roomType": "Z2大雙人房",
-              "bookingRate": 6.7,
-              "avgDailyRate": 2000,
-              "orderCount": 1,
-              "soldNights": 2,
-              "pricedNights": 2,
-              "roomRevenue": 4000,
-              "capacityConflicts": 0,
-              "capacityNights": 30,
-              "capacityText": "最大 1 間 × 30 天",
-              "wholeHouseImpact": "含包棟展開 1 筆"
-            },
-            {
-              "roomType": "Z3雙人房",
-              "bookingRate": 6.7,
-              "avgDailyRate": 2000,
-              "orderCount": 1,
-              "soldNights": 2,
-              "pricedNights": 2,
-              "roomRevenue": 4000,
-              "capacityConflicts": 0,
-              "capacityNights": 30,
-              "capacityText": "最大 1 間 × 30 天",
-              "wholeHouseImpact": "含包棟展開 1 筆"
-            },
-            {
-              "roomType": "Z5大雙人房",
-              "bookingRate": 6.7,
-              "avgDailyRate": 2000,
-              "orderCount": 1,
-              "soldNights": 2,
-              "pricedNights": 2,
-              "roomRevenue": 4000,
-              "capacityConflicts": 0,
-              "capacityNights": 30,
-              "capacityText": "最大 1 間 × 30 天",
-              "wholeHouseImpact": "含包棟展開 1 筆"
             }
           ],
           "notes": [
@@ -1035,7 +699,7 @@
           "capacityNights": 310,
           "roomDetails": [
             {
-              "roomType": "1雙人房",
+              "roomType": "大雙人房",
               "bookingRate": 0,
               "avgDailyRate": 0,
               "orderCount": 0,
@@ -1043,8 +707,20 @@
               "pricedNights": 0,
               "roomRevenue": 0,
               "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
+              "capacityNights": 62,
+              "capacityText": "最大 2 間 × 31 天"
+            },
+            {
+              "roomType": "大雙人房（有陽台）",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 62,
+              "capacityText": "最大 2 間 × 31 天"
             },
             {
               "roomType": "包棟",
@@ -1059,7 +735,7 @@
               "capacityText": "最大 1 組包棟 × 31 天"
             },
             {
-              "roomType": "M1雙人房",
+              "roomType": "雙人房",
               "bookingRate": 0,
               "avgDailyRate": 0,
               "orderCount": 0,
@@ -1067,104 +743,8 @@
               "pricedNights": 0,
               "roomRevenue": 0,
               "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "M2大雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "M3雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "M5大雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "O雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "Z1雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "Z2大雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "Z3雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "Z5大雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
+              "capacityNights": 186,
+              "capacityText": "最大 6 間 × 31 天"
             }
           ],
           "notes": []
@@ -1249,7 +829,7 @@
           "capacityNights": 300,
           "roomDetails": [
             {
-              "roomType": "1雙人房",
+              "roomType": "大雙人房",
               "bookingRate": 0,
               "avgDailyRate": 0,
               "orderCount": 0,
@@ -1257,8 +837,20 @@
               "pricedNights": 0,
               "roomRevenue": 0,
               "capacityConflicts": 0,
-              "capacityNights": 30,
-              "capacityText": "最大 1 間 × 30 天"
+              "capacityNights": 60,
+              "capacityText": "最大 2 間 × 30 天"
+            },
+            {
+              "roomType": "大雙人房（有陽台）",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 60,
+              "capacityText": "最大 2 間 × 30 天"
             },
             {
               "roomType": "包棟",
@@ -1273,7 +865,7 @@
               "capacityText": "最大 1 組包棟 × 30 天"
             },
             {
-              "roomType": "M1雙人房",
+              "roomType": "雙人房",
               "bookingRate": 0,
               "avgDailyRate": 0,
               "orderCount": 0,
@@ -1281,104 +873,8 @@
               "pricedNights": 0,
               "roomRevenue": 0,
               "capacityConflicts": 0,
-              "capacityNights": 30,
-              "capacityText": "最大 1 間 × 30 天"
-            },
-            {
-              "roomType": "M2大雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 30,
-              "capacityText": "最大 1 間 × 30 天"
-            },
-            {
-              "roomType": "M3雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 30,
-              "capacityText": "最大 1 間 × 30 天"
-            },
-            {
-              "roomType": "M5大雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 30,
-              "capacityText": "最大 1 間 × 30 天"
-            },
-            {
-              "roomType": "O雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 30,
-              "capacityText": "最大 1 間 × 30 天"
-            },
-            {
-              "roomType": "Z1雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 30,
-              "capacityText": "最大 1 間 × 30 天"
-            },
-            {
-              "roomType": "Z2大雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 30,
-              "capacityText": "最大 1 間 × 30 天"
-            },
-            {
-              "roomType": "Z3雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 30,
-              "capacityText": "最大 1 間 × 30 天"
-            },
-            {
-              "roomType": "Z5大雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 30,
-              "capacityText": "最大 1 間 × 30 天"
+              "capacityNights": 180,
+              "capacityText": "最大 6 間 × 30 天"
             }
           ],
           "notes": []
@@ -1463,7 +959,7 @@
           "capacityNights": 310,
           "roomDetails": [
             {
-              "roomType": "1雙人房",
+              "roomType": "大雙人房",
               "bookingRate": 0,
               "avgDailyRate": 0,
               "orderCount": 0,
@@ -1471,8 +967,20 @@
               "pricedNights": 0,
               "roomRevenue": 0,
               "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
+              "capacityNights": 62,
+              "capacityText": "最大 2 間 × 31 天"
+            },
+            {
+              "roomType": "大雙人房（有陽台）",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 62,
+              "capacityText": "最大 2 間 × 31 天"
             },
             {
               "roomType": "包棟",
@@ -1487,7 +995,7 @@
               "capacityText": "最大 1 組包棟 × 31 天"
             },
             {
-              "roomType": "M1雙人房",
+              "roomType": "雙人房",
               "bookingRate": 0,
               "avgDailyRate": 0,
               "orderCount": 0,
@@ -1495,104 +1003,8 @@
               "pricedNights": 0,
               "roomRevenue": 0,
               "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "M2大雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "M3雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "M5大雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "O雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "Z1雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "Z2大雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "Z3雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "Z5大雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
+              "capacityNights": 186,
+              "capacityText": "最大 6 間 × 31 天"
             }
           ],
           "notes": []
@@ -1677,7 +1089,7 @@
           "capacityNights": 310,
           "roomDetails": [
             {
-              "roomType": "1雙人房",
+              "roomType": "大雙人房",
               "bookingRate": 0,
               "avgDailyRate": 0,
               "orderCount": 0,
@@ -1685,8 +1097,20 @@
               "pricedNights": 0,
               "roomRevenue": 0,
               "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
+              "capacityNights": 62,
+              "capacityText": "最大 2 間 × 31 天"
+            },
+            {
+              "roomType": "大雙人房（有陽台）",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 62,
+              "capacityText": "最大 2 間 × 31 天"
             },
             {
               "roomType": "包棟",
@@ -1701,7 +1125,7 @@
               "capacityText": "最大 1 組包棟 × 31 天"
             },
             {
-              "roomType": "M1雙人房",
+              "roomType": "雙人房",
               "bookingRate": 0,
               "avgDailyRate": 0,
               "orderCount": 0,
@@ -1709,104 +1133,8 @@
               "pricedNights": 0,
               "roomRevenue": 0,
               "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "M2大雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "M3雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "M5大雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "O雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "Z1雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "Z2大雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "Z3雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "Z5大雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
+              "capacityNights": 186,
+              "capacityText": "最大 6 間 × 31 天"
             }
           ],
           "notes": []
@@ -1891,7 +1219,7 @@
           "capacityNights": 300,
           "roomDetails": [
             {
-              "roomType": "1雙人房",
+              "roomType": "大雙人房",
               "bookingRate": 0,
               "avgDailyRate": 0,
               "orderCount": 0,
@@ -1899,8 +1227,20 @@
               "pricedNights": 0,
               "roomRevenue": 0,
               "capacityConflicts": 0,
-              "capacityNights": 30,
-              "capacityText": "最大 1 間 × 30 天"
+              "capacityNights": 60,
+              "capacityText": "最大 2 間 × 30 天"
+            },
+            {
+              "roomType": "大雙人房（有陽台）",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 60,
+              "capacityText": "最大 2 間 × 30 天"
             },
             {
               "roomType": "包棟",
@@ -1915,7 +1255,7 @@
               "capacityText": "最大 1 組包棟 × 30 天"
             },
             {
-              "roomType": "M1雙人房",
+              "roomType": "雙人房",
               "bookingRate": 0,
               "avgDailyRate": 0,
               "orderCount": 0,
@@ -1923,104 +1263,8 @@
               "pricedNights": 0,
               "roomRevenue": 0,
               "capacityConflicts": 0,
-              "capacityNights": 30,
-              "capacityText": "最大 1 間 × 30 天"
-            },
-            {
-              "roomType": "M2大雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 30,
-              "capacityText": "最大 1 間 × 30 天"
-            },
-            {
-              "roomType": "M3雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 30,
-              "capacityText": "最大 1 間 × 30 天"
-            },
-            {
-              "roomType": "M5大雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 30,
-              "capacityText": "最大 1 間 × 30 天"
-            },
-            {
-              "roomType": "O雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 30,
-              "capacityText": "最大 1 間 × 30 天"
-            },
-            {
-              "roomType": "Z1雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 30,
-              "capacityText": "最大 1 間 × 30 天"
-            },
-            {
-              "roomType": "Z2大雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 30,
-              "capacityText": "最大 1 間 × 30 天"
-            },
-            {
-              "roomType": "Z3雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 30,
-              "capacityText": "最大 1 間 × 30 天"
-            },
-            {
-              "roomType": "Z5大雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 30,
-              "capacityText": "最大 1 間 × 30 天"
+              "capacityNights": 180,
+              "capacityText": "最大 6 間 × 30 天"
             }
           ],
           "notes": []
@@ -2105,7 +1349,7 @@
           "capacityNights": 310,
           "roomDetails": [
             {
-              "roomType": "1雙人房",
+              "roomType": "大雙人房",
               "bookingRate": 0,
               "avgDailyRate": 0,
               "orderCount": 0,
@@ -2113,8 +1357,20 @@
               "pricedNights": 0,
               "roomRevenue": 0,
               "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
+              "capacityNights": 62,
+              "capacityText": "最大 2 間 × 31 天"
+            },
+            {
+              "roomType": "大雙人房（有陽台）",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 62,
+              "capacityText": "最大 2 間 × 31 天"
             },
             {
               "roomType": "包棟",
@@ -2129,7 +1385,7 @@
               "capacityText": "最大 1 組包棟 × 31 天"
             },
             {
-              "roomType": "M1雙人房",
+              "roomType": "雙人房",
               "bookingRate": 0,
               "avgDailyRate": 0,
               "orderCount": 0,
@@ -2137,104 +1393,8 @@
               "pricedNights": 0,
               "roomRevenue": 0,
               "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "M2大雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "M3雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "M5大雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "O雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "Z1雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "Z2大雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "Z3雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "Z5大雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
+              "capacityNights": 186,
+              "capacityText": "最大 6 間 × 31 天"
             }
           ],
           "notes": []
@@ -2319,7 +1479,7 @@
           "capacityNights": 300,
           "roomDetails": [
             {
-              "roomType": "1雙人房",
+              "roomType": "大雙人房",
               "bookingRate": 0,
               "avgDailyRate": 0,
               "orderCount": 0,
@@ -2327,8 +1487,20 @@
               "pricedNights": 0,
               "roomRevenue": 0,
               "capacityConflicts": 0,
-              "capacityNights": 30,
-              "capacityText": "最大 1 間 × 30 天"
+              "capacityNights": 60,
+              "capacityText": "最大 2 間 × 30 天"
+            },
+            {
+              "roomType": "大雙人房（有陽台）",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 60,
+              "capacityText": "最大 2 間 × 30 天"
             },
             {
               "roomType": "包棟",
@@ -2343,7 +1515,7 @@
               "capacityText": "最大 1 組包棟 × 30 天"
             },
             {
-              "roomType": "M1雙人房",
+              "roomType": "雙人房",
               "bookingRate": 0,
               "avgDailyRate": 0,
               "orderCount": 0,
@@ -2351,104 +1523,8 @@
               "pricedNights": 0,
               "roomRevenue": 0,
               "capacityConflicts": 0,
-              "capacityNights": 30,
-              "capacityText": "最大 1 間 × 30 天"
-            },
-            {
-              "roomType": "M2大雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 30,
-              "capacityText": "最大 1 間 × 30 天"
-            },
-            {
-              "roomType": "M3雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 30,
-              "capacityText": "最大 1 間 × 30 天"
-            },
-            {
-              "roomType": "M5大雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 30,
-              "capacityText": "最大 1 間 × 30 天"
-            },
-            {
-              "roomType": "O雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 30,
-              "capacityText": "最大 1 間 × 30 天"
-            },
-            {
-              "roomType": "Z1雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 30,
-              "capacityText": "最大 1 間 × 30 天"
-            },
-            {
-              "roomType": "Z2大雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 30,
-              "capacityText": "最大 1 間 × 30 天"
-            },
-            {
-              "roomType": "Z3雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 30,
-              "capacityText": "最大 1 間 × 30 天"
-            },
-            {
-              "roomType": "Z5大雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 30,
-              "capacityText": "最大 1 間 × 30 天"
+              "capacityNights": 180,
+              "capacityText": "最大 6 間 × 30 天"
             }
           ],
           "notes": []
@@ -2533,7 +1609,7 @@
           "capacityNights": 310,
           "roomDetails": [
             {
-              "roomType": "1雙人房",
+              "roomType": "大雙人房",
               "bookingRate": 0,
               "avgDailyRate": 0,
               "orderCount": 0,
@@ -2541,8 +1617,20 @@
               "pricedNights": 0,
               "roomRevenue": 0,
               "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
+              "capacityNights": 62,
+              "capacityText": "最大 2 間 × 31 天"
+            },
+            {
+              "roomType": "大雙人房（有陽台）",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 62,
+              "capacityText": "最大 2 間 × 31 天"
             },
             {
               "roomType": "包棟",
@@ -2557,7 +1645,7 @@
               "capacityText": "最大 1 組包棟 × 31 天"
             },
             {
-              "roomType": "M1雙人房",
+              "roomType": "雙人房",
               "bookingRate": 0,
               "avgDailyRate": 0,
               "orderCount": 0,
@@ -2565,104 +1653,8 @@
               "pricedNights": 0,
               "roomRevenue": 0,
               "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "M2大雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "M3雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "M5大雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "O雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "Z1雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "Z2大雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "Z3雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "Z5大雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
+              "capacityNights": 186,
+              "capacityText": "最大 6 間 × 31 天"
             }
           ],
           "notes": []

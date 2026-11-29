@@ -34,6 +34,13 @@
         "expiresAt": "2026-11-30T16:00:59.832Z"
       },
       {
+        "source": "scheduled_rolling",
+        "start": "2026-11-14",
+        "end": "2027-01-01",
+        "updatedAt": "2026-11-29T00:00:43.798Z",
+        "expiresAt": "2026-12-01T00:00:43.798Z"
+      },
+      {
         "start": "2027-01-01",
         "end": "2028-01-01",
         "updatedAt": "2026-11-28T16:06:01.044Z",
@@ -56,12 +63,12 @@
   "bookingCycleReport": {
     "schemaVersion": 1,
     "year": "2026",
-    "generatedAt": "2026-11-28T16:00:59.832Z",
+    "generatedAt": "2026-11-29T00:00:43.798Z",
     "brand": {
       "brandKey": "7664",
       "hotelId": "7664",
       "name": "觀海別墅",
-      "lastUpdated": "2026-11-28T16:00:59.832Z",
+      "lastUpdated": "2026-11-29T00:00:43.798Z",
       "months": [
         {
           "month": "2026-01",
@@ -140,8 +147,11 @@
           "revenueComplete": true,
           "invalidStayCount": 0,
           "capacityNights": 0,
+          "notOperating": true,
           "roomDetails": [],
-          "notes": []
+          "notes": [
+            "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
+          ]
         },
         {
           "month": "2026-02",
@@ -220,8 +230,11 @@
           "revenueComplete": true,
           "invalidStayCount": 0,
           "capacityNights": 0,
+          "notOperating": true,
           "roomDetails": [],
-          "notes": []
+          "notes": [
+            "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
+          ]
         },
         {
           "month": "2026-03",
@@ -300,8 +313,11 @@
           "revenueComplete": true,
           "invalidStayCount": 0,
           "capacityNights": 0,
+          "notOperating": true,
           "roomDetails": [],
-          "notes": []
+          "notes": [
+            "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
+          ]
         },
         {
           "month": "2026-04",
@@ -380,8 +396,11 @@
           "revenueComplete": true,
           "invalidStayCount": 0,
           "capacityNights": 0,
+          "notOperating": true,
           "roomDetails": [],
-          "notes": []
+          "notes": [
+            "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
+          ]
         },
         {
           "month": "2026-05",
@@ -460,8 +479,11 @@
           "revenueComplete": true,
           "invalidStayCount": 0,
           "capacityNights": 0,
+          "notOperating": true,
           "roomDetails": [],
-          "notes": []
+          "notes": [
+            "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
+          ]
         },
         {
           "month": "2026-06",
@@ -540,8 +562,11 @@
           "revenueComplete": true,
           "invalidStayCount": 0,
           "capacityNights": 0,
+          "notOperating": true,
           "roomDetails": [],
-          "notes": []
+          "notes": [
+            "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
+          ]
         },
         {
           "month": "2026-07",
@@ -620,8 +645,11 @@
           "revenueComplete": true,
           "invalidStayCount": 0,
           "capacityNights": 0,
+          "notOperating": true,
           "roomDetails": [],
-          "notes": []
+          "notes": [
+            "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
+          ]
         },
         {
           "month": "2026-08",
@@ -700,8 +728,11 @@
           "revenueComplete": true,
           "invalidStayCount": 0,
           "capacityNights": 0,
+          "notOperating": true,
           "roomDetails": [],
-          "notes": []
+          "notes": [
+            "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
+          ]
         },
         {
           "month": "2026-09",
@@ -780,8 +811,11 @@
           "revenueComplete": true,
           "invalidStayCount": 0,
           "capacityNights": 0,
+          "notOperating": true,
           "roomDetails": [],
-          "notes": []
+          "notes": [
+            "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
+          ]
         },
         {
           "month": "2026-10",
@@ -860,8 +894,11 @@
           "revenueComplete": true,
           "invalidStayCount": 0,
           "capacityNights": 0,
+          "notOperating": true,
           "roomDetails": [],
-          "notes": []
+          "notes": [
+            "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
+          ]
         },
         {
           "month": "2026-11",
@@ -940,8 +977,11 @@
           "revenueComplete": true,
           "invalidStayCount": 0,
           "capacityNights": 0,
+          "notOperating": true,
           "roomDetails": [],
-          "notes": []
+          "notes": [
+            "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
+          ]
         },
         {
           "month": "2026-12",
@@ -1020,8 +1060,11 @@
           "revenueComplete": true,
           "invalidStayCount": 0,
           "capacityNights": 0,
+          "notOperating": true,
           "roomDetails": [],
-          "notes": []
+          "notes": [
+            "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
+          ]
         }
       ]
     }

@@ -778,6 +778,13 @@
         "expiresAt": "2026-11-30T16:00:59.832Z"
       },
       {
+        "source": "scheduled_rolling",
+        "start": "2026-11-14",
+        "end": "2027-01-01",
+        "updatedAt": "2026-11-29T00:00:43.798Z",
+        "expiresAt": "2026-12-01T00:00:43.798Z"
+      },
+      {
         "start": "2027-01-01",
         "end": "2028-01-01",
         "updatedAt": "2026-11-28T16:06:01.044Z",
@@ -878,7 +885,6 @@
             }
           ],
           "totalBookingRate": 0,
-          "wholeHouseRate": 0,
           "totalSales": 0,
           "adr": 0,
           "revpar": 0,
@@ -888,70 +894,12 @@
           "capacityConflicts": 0,
           "revenueComplete": true,
           "invalidStayCount": 0,
-          "capacityNights": 124,
-          "roomDetails": [
-            {
-              "roomType": "2F",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "3F",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "4F",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "5F",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "包棟",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 組包棟 × 31 天"
-            }
-          ],
-          "notes": []
+          "capacityNights": 0,
+          "notOperating": true,
+          "roomDetails": [],
+          "notes": [
+            "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
+          ]
         },
         {
           "month": "2025-02",
@@ -1020,7 +968,6 @@
             }
           ],
           "totalBookingRate": 0,
-          "wholeHouseRate": 0,
           "totalSales": 0,
           "adr": 0,
           "revpar": 0,
@@ -1030,70 +977,12 @@
           "capacityConflicts": 0,
           "revenueComplete": true,
           "invalidStayCount": 0,
-          "capacityNights": 112,
-          "roomDetails": [
-            {
-              "roomType": "2F",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 28,
-              "capacityText": "最大 1 間 × 28 天"
-            },
-            {
-              "roomType": "3F",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 28,
-              "capacityText": "最大 1 間 × 28 天"
-            },
-            {
-              "roomType": "4F",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 28,
-              "capacityText": "最大 1 間 × 28 天"
-            },
-            {
-              "roomType": "5F",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 28,
-              "capacityText": "最大 1 間 × 28 天"
-            },
-            {
-              "roomType": "包棟",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 28,
-              "capacityText": "最大 1 組包棟 × 28 天"
-            }
-          ],
-          "notes": []
+          "capacityNights": 0,
+          "notOperating": true,
+          "roomDetails": [],
+          "notes": [
+            "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
+          ]
         },
         {
           "month": "2025-03",
@@ -1162,7 +1051,6 @@
             }
           ],
           "totalBookingRate": 0,
-          "wholeHouseRate": 0,
           "totalSales": 0,
           "adr": 0,
           "revpar": 0,
@@ -1172,70 +1060,12 @@
           "capacityConflicts": 0,
           "revenueComplete": true,
           "invalidStayCount": 0,
-          "capacityNights": 124,
-          "roomDetails": [
-            {
-              "roomType": "2F",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "3F",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "4F",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "5F",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "包棟",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 組包棟 × 31 天"
-            }
-          ],
-          "notes": []
+          "capacityNights": 0,
+          "notOperating": true,
+          "roomDetails": [],
+          "notes": [
+            "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
+          ]
         },
         {
           "month": "2025-04",
@@ -1304,7 +1134,6 @@
             }
           ],
           "totalBookingRate": 0,
-          "wholeHouseRate": 0,
           "totalSales": 0,
           "adr": 0,
           "revpar": 0,
@@ -1314,70 +1143,12 @@
           "capacityConflicts": 0,
           "revenueComplete": true,
           "invalidStayCount": 0,
-          "capacityNights": 120,
-          "roomDetails": [
-            {
-              "roomType": "2F",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 30,
-              "capacityText": "最大 1 間 × 30 天"
-            },
-            {
-              "roomType": "3F",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 30,
-              "capacityText": "最大 1 間 × 30 天"
-            },
-            {
-              "roomType": "4F",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 30,
-              "capacityText": "最大 1 間 × 30 天"
-            },
-            {
-              "roomType": "5F",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 30,
-              "capacityText": "最大 1 間 × 30 天"
-            },
-            {
-              "roomType": "包棟",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 30,
-              "capacityText": "最大 1 組包棟 × 30 天"
-            }
-          ],
-          "notes": []
+          "capacityNights": 0,
+          "notOperating": true,
+          "roomDetails": [],
+          "notes": [
+            "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
+          ]
         },
         {
           "month": "2025-05",
@@ -1446,7 +1217,6 @@
             }
           ],
           "totalBookingRate": 0,
-          "wholeHouseRate": 0,
           "totalSales": 0,
           "adr": 0,
           "revpar": 0,
@@ -1456,70 +1226,12 @@
           "capacityConflicts": 0,
           "revenueComplete": true,
           "invalidStayCount": 0,
-          "capacityNights": 124,
-          "roomDetails": [
-            {
-              "roomType": "2F",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "3F",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "4F",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "5F",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "包棟",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 組包棟 × 31 天"
-            }
-          ],
-          "notes": []
+          "capacityNights": 0,
+          "notOperating": true,
+          "roomDetails": [],
+          "notes": [
+            "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
+          ]
         },
         {
           "month": "2025-06",
@@ -1588,7 +1300,6 @@
             }
           ],
           "totalBookingRate": 0,
-          "wholeHouseRate": 0,
           "totalSales": 0,
           "adr": 0,
           "revpar": 0,
@@ -1598,70 +1309,12 @@
           "capacityConflicts": 0,
           "revenueComplete": true,
           "invalidStayCount": 0,
-          "capacityNights": 120,
-          "roomDetails": [
-            {
-              "roomType": "2F",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 30,
-              "capacityText": "最大 1 間 × 30 天"
-            },
-            {
-              "roomType": "3F",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 30,
-              "capacityText": "最大 1 間 × 30 天"
-            },
-            {
-              "roomType": "4F",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 30,
-              "capacityText": "最大 1 間 × 30 天"
-            },
-            {
-              "roomType": "5F",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 30,
-              "capacityText": "最大 1 間 × 30 天"
-            },
-            {
-              "roomType": "包棟",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 30,
-              "capacityText": "最大 1 組包棟 × 30 天"
-            }
-          ],
-          "notes": []
+          "capacityNights": 0,
+          "notOperating": true,
+          "roomDetails": [],
+          "notes": [
+            "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
+          ]
         },
         {
           "month": "2025-07",
@@ -1730,7 +1383,6 @@
             }
           ],
           "totalBookingRate": 0,
-          "wholeHouseRate": 0,
           "totalSales": 0,
           "adr": 0,
           "revpar": 0,
@@ -1740,70 +1392,12 @@
           "capacityConflicts": 0,
           "revenueComplete": true,
           "invalidStayCount": 0,
-          "capacityNights": 124,
-          "roomDetails": [
-            {
-              "roomType": "2F",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "3F",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "4F",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "5F",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "包棟",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 組包棟 × 31 天"
-            }
-          ],
-          "notes": []
+          "capacityNights": 0,
+          "notOperating": true,
+          "roomDetails": [],
+          "notes": [
+            "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
+          ]
         },
         {
           "month": "2025-08",

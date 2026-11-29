@@ -442,6 +442,13 @@
         "expiresAt": "2026-11-30T16:00:59.832Z"
       },
       {
+        "source": "scheduled_rolling",
+        "start": "2026-11-14",
+        "end": "2027-01-01",
+        "updatedAt": "2026-11-29T00:00:43.798Z",
+        "expiresAt": "2026-12-01T00:00:43.798Z"
+      },
+      {
         "start": "2027-01-01",
         "end": "2028-01-01",
         "updatedAt": "2026-11-28T16:06:01.044Z",
@@ -466,12 +473,12 @@
   "bookingCycleReport": {
     "schemaVersion": 1,
     "year": "2026",
-    "generatedAt": "2026-11-28T16:00:59.832Z",
+    "generatedAt": "2026-11-29T00:00:43.798Z",
     "brand": {
-      "brandKey": "7480",
+      "brandKey": "sunwell",
       "hotelId": "7480",
       "name": "晴井包棟民宿",
-      "lastUpdated": "2026-11-28T16:00:59.832Z",
+      "lastUpdated": "2026-11-29T00:00:43.798Z",
       "months": [
         {
           "month": "2026-01",
@@ -550,8 +557,11 @@
           "revenueComplete": true,
           "invalidStayCount": 0,
           "capacityNights": 0,
+          "notOperating": true,
           "roomDetails": [],
-          "notes": []
+          "notes": [
+            "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
+          ]
         },
         {
           "month": "2026-02",
@@ -630,8 +640,11 @@
           "revenueComplete": true,
           "invalidStayCount": 0,
           "capacityNights": 0,
+          "notOperating": true,
           "roomDetails": [],
-          "notes": []
+          "notes": [
+            "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
+          ]
         },
         {
           "month": "2026-03",
@@ -710,8 +723,11 @@
           "revenueComplete": true,
           "invalidStayCount": 0,
           "capacityNights": 0,
+          "notOperating": true,
           "roomDetails": [],
-          "notes": []
+          "notes": [
+            "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
+          ]
         },
         {
           "month": "2026-04",
@@ -790,8 +806,11 @@
           "revenueComplete": true,
           "invalidStayCount": 0,
           "capacityNights": 0,
+          "notOperating": true,
           "roomDetails": [],
-          "notes": []
+          "notes": [
+            "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
+          ]
         },
         {
           "month": "2026-05",
@@ -870,8 +889,11 @@
           "revenueComplete": true,
           "invalidStayCount": 0,
           "capacityNights": 0,
+          "notOperating": true,
           "roomDetails": [],
-          "notes": []
+          "notes": [
+            "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
+          ]
         },
         {
           "month": "2026-06",
@@ -950,8 +972,11 @@
           "revenueComplete": true,
           "invalidStayCount": 0,
           "capacityNights": 0,
+          "notOperating": true,
           "roomDetails": [],
-          "notes": []
+          "notes": [
+            "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
+          ]
         },
         {
           "month": "2026-07",
@@ -1022,29 +1047,30 @@
               "orders": 0
             }
           ],
-          "totalBookingRate": 0,
+          "totalBookingRate": 41.9,
+          "wholeHouseRate": 41.9,
           "totalSales": 94315,
           "adr": 7255,
-          "revpar": 0,
+          "revpar": 3042,
           "soldNights": 13,
           "pricedNights": 13,
           "adrRevenue": 94315,
           "capacityConflicts": 0,
           "revenueComplete": true,
           "invalidStayCount": 0,
-          "capacityNights": 0,
+          "capacityNights": 31,
           "roomDetails": [
             {
               "roomType": "包棟",
-              "bookingRate": 0,
+              "bookingRate": 41.9,
               "avgDailyRate": 7255,
               "orderCount": 6,
               "soldNights": 13,
               "pricedNights": 13,
               "roomRevenue": 94315,
               "capacityConflicts": 0,
-              "capacityNights": 0,
-              "capacityText": "容量未設定"
+              "capacityNights": 31,
+              "capacityText": "最大 1 組包棟 × 31 天"
             }
           ],
           "notes": [
@@ -1120,29 +1146,30 @@
               "orders": 0
             }
           ],
-          "totalBookingRate": 0,
+          "totalBookingRate": 87.1,
+          "wholeHouseRate": 87.1,
           "totalSales": 205398,
           "adr": 7607,
-          "revpar": 0,
+          "revpar": 6626,
           "soldNights": 27,
           "pricedNights": 27,
           "adrRevenue": 205398,
           "capacityConflicts": 0,
           "revenueComplete": true,
           "invalidStayCount": 0,
-          "capacityNights": 0,
+          "capacityNights": 31,
           "roomDetails": [
             {
               "roomType": "包棟",
-              "bookingRate": 0,
+              "bookingRate": 87.1,
               "avgDailyRate": 7607,
               "orderCount": 12,
               "soldNights": 27,
               "pricedNights": 27,
               "roomRevenue": 205398,
               "capacityConflicts": 0,
-              "capacityNights": 0,
-              "capacityText": "容量未設定"
+              "capacityNights": 31,
+              "capacityText": "最大 1 組包棟 × 31 天"
             }
           ],
           "notes": [
@@ -1218,29 +1245,30 @@
               "orders": 0
             }
           ],
-          "totalBookingRate": 0,
+          "totalBookingRate": 33.3,
+          "wholeHouseRate": 33.3,
           "totalSales": 144502,
           "adr": 14450,
-          "revpar": 0,
+          "revpar": 4817,
           "soldNights": 10,
           "pricedNights": 10,
           "adrRevenue": 144502,
           "capacityConflicts": 0,
           "revenueComplete": true,
           "invalidStayCount": 0,
-          "capacityNights": 0,
+          "capacityNights": 30,
           "roomDetails": [
             {
               "roomType": "包棟",
-              "bookingRate": 0,
+              "bookingRate": 33.3,
               "avgDailyRate": 14450,
               "orderCount": 5,
               "soldNights": 10,
               "pricedNights": 10,
               "roomRevenue": 144502,
               "capacityConflicts": 0,
-              "capacityNights": 0,
-              "capacityText": "容量未設定"
+              "capacityNights": 30,
+              "capacityText": "最大 1 組包棟 × 30 天"
             }
           ],
           "notes": [
@@ -1316,29 +1344,30 @@
               "orders": 0
             }
           ],
-          "totalBookingRate": 0,
+          "totalBookingRate": 35.5,
+          "wholeHouseRate": 35.5,
           "totalSales": 135450,
           "adr": 12314,
-          "revpar": 0,
+          "revpar": 4369,
           "soldNights": 11,
           "pricedNights": 11,
           "adrRevenue": 135450,
           "capacityConflicts": 0,
           "revenueComplete": true,
           "invalidStayCount": 0,
-          "capacityNights": 0,
+          "capacityNights": 31,
           "roomDetails": [
             {
               "roomType": "包棟",
-              "bookingRate": 0,
+              "bookingRate": 35.5,
               "avgDailyRate": 12314,
               "orderCount": 6,
               "soldNights": 11,
               "pricedNights": 11,
               "roomRevenue": 135450,
               "capacityConflicts": 0,
-              "capacityNights": 0,
-              "capacityText": "容量未設定"
+              "capacityNights": 31,
+              "capacityText": "最大 1 組包棟 × 31 天"
             }
           ],
           "notes": [
@@ -1412,6 +1441,7 @@
             }
           ],
           "totalBookingRate": 0,
+          "wholeHouseRate": 0,
           "totalSales": 0,
           "adr": 0,
           "revpar": 0,
@@ -1421,8 +1451,21 @@
           "capacityConflicts": 0,
           "revenueComplete": true,
           "invalidStayCount": 0,
-          "capacityNights": 0,
-          "roomDetails": [],
+          "capacityNights": 30,
+          "roomDetails": [
+            {
+              "roomType": "包棟",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 30,
+              "capacityText": "最大 1 組包棟 × 30 天"
+            }
+          ],
           "notes": []
         },
         {
@@ -1492,6 +1535,7 @@
             }
           ],
           "totalBookingRate": 0,
+          "wholeHouseRate": 0,
           "totalSales": 0,
           "adr": 0,
           "revpar": 0,
@@ -1501,8 +1545,21 @@
           "capacityConflicts": 0,
           "revenueComplete": true,
           "invalidStayCount": 0,
-          "capacityNights": 0,
-          "roomDetails": [],
+          "capacityNights": 31,
+          "roomDetails": [
+            {
+              "roomType": "包棟",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 31,
+              "capacityText": "最大 1 組包棟 × 31 天"
+            }
+          ],
           "notes": []
         }
       ]
