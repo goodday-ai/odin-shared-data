@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "year": "2027",
-  "generatedAt": "2026-11-29T16:05:38.415Z",
+  "generatedAt": "2026-11-30T16:05:37.315Z",
   "brand": {
     "brandKey": "theinlandisland",
     "hotelId": "7177",
     "name": "澎湖島嶼時光民宿",
-    "lastUpdated": "2026-11-29T16:05:38.415Z",
+    "lastUpdated": "2026-11-30T16:05:37.315Z",
     "months": [
       {
         "month": "2027-01",
-        "totalOrders": 0,
-        "averageLeadDays": 0,
+        "totalOrders": 1,
+        "averageLeadDays": 32,
         "buckets": [
           {
             "label": "0-1天",
@@ -40,8 +40,9 @@
           },
           {
             "label": "31-45天",
-            "percent": 0,
-            "orders": 0
+            "percent": 100,
+            "orders": 1,
+            "rank": 1
           },
           {
             "label": "46-60天",
@@ -74,33 +75,33 @@
             "orders": 0
           }
         ],
-        "totalBookingRate": 0,
+        "totalBookingRate": 0.6,
         "wholeHouseRate": 0,
-        "totalSales": 0,
-        "adr": 0,
-        "revpar": 0,
-        "soldNights": 0,
-        "pricedNights": 0,
-        "adrRevenue": 0,
+        "totalSales": 2126,
+        "adr": 1063,
+        "revpar": 7,
+        "soldNights": 2,
+        "pricedNights": 2,
+        "adrRevenue": 2126,
         "capacityConflicts": 0,
         "revenueComplete": true,
         "invalidStayCount": 0,
         "capacityNights": 310,
         "roomDetails": [
           {
-            "roomType": "101雙人房",
-            "bookingRate": 0,
-            "avgDailyRate": 0,
-            "orderCount": 0,
-            "soldNights": 0,
-            "pricedNights": 0,
-            "roomRevenue": 0,
+            "roomType": "102四人房",
+            "bookingRate": 6.5,
+            "avgDailyRate": 1063,
+            "orderCount": 1,
+            "soldNights": 2,
+            "pricedNights": 2,
+            "roomRevenue": 2126,
             "capacityConflicts": 0,
             "capacityNights": 31,
             "capacityText": "最大 1 間 × 31 天"
           },
           {
-            "roomType": "102四人房",
+            "roomType": "101雙人房",
             "bookingRate": 0,
             "avgDailyRate": 0,
             "orderCount": 0,
