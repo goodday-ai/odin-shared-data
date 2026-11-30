@@ -4,7 +4,7 @@
   "rangeStr": "2025-01-21~2027-02-22",
   "lastImportScope": {
     "protocol": "checkin_scope_v1",
-    "generatedAt": "2026-11-30T00:00:47.220Z",
+    "generatedAt": "2026-11-30T08:00:50.798Z",
     "maxAgeHours": 48,
     "ranges": [
       {
@@ -35,8 +35,8 @@
         "source": "scheduled_rolling",
         "start": "2026-11-15",
         "end": "2027-01-01",
-        "updatedAt": "2026-11-30T00:00:47.220Z",
-        "expiresAt": "2026-12-02T00:00:47.220Z"
+        "updatedAt": "2026-11-30T08:00:50.798Z",
+        "expiresAt": "2026-12-02T08:00:50.798Z"
       },
       {
         "start": "2027-01-01",
@@ -2582,6 +2582,20 @@
       "電話": ""
     },
     {
+      "訂單日期": "2026-11-30",
+      "訂單編號": "OBE60640632326113001",
+      "入住日期": "2026-12-14",
+      "退房日期": "2026-12-18",
+      "姓名": "",
+      "房型": "弎居胡同弎居胡同（安居/樂居/旅居 三臥室）",
+      "專案名稱": "官網專案",
+      "訂單款項": 26000,
+      "已收金額": 0,
+      "剩餘尾款": 26000,
+      "UUID": "",
+      "電話": ""
+    },
+    {
       "訂單日期": "2026-10-20",
       "訂單編號": "OBE42260632326102001",
       "入住日期": "2026-12-25",
@@ -2653,12 +2667,12 @@
     }
   ],
   "bookingCycleReport": {
-    "generatedAt": "2026-11-30T00:02:32.911Z",
+    "generatedAt": "2026-11-30T08:02:40.867Z",
     "brand": {
       "brandKey": "triplesuite",
       "hotelId": "6323",
       "name": "弎居胡同",
-      "lastUpdated": "2026-11-30T00:02:32.911Z",
+      "lastUpdated": "2026-11-30T08:02:40.867Z",
       "months": [
         {
           "month": "2025-01",
@@ -5851,8 +5865,8 @@
         },
         {
           "month": "2026-12",
-          "totalOrders": 2,
-          "averageLeadDays": 59.5,
+          "totalOrders": 3,
+          "averageLeadDays": 44.3,
           "buckets": [
             {
               "label": "0-1天",
@@ -5871,8 +5885,9 @@
             },
             {
               "label": "8-14天",
-              "percent": 0,
-              "orders": 0
+              "percent": 33.3,
+              "orders": 1,
+              "rank": 1
             },
             {
               "label": "15-30天",
@@ -5886,15 +5901,15 @@
             },
             {
               "label": "46-60天",
-              "percent": 50,
+              "percent": 33.3,
               "orders": 1,
-              "rank": 1
+              "rank": 2
             },
             {
               "label": "61-75天",
-              "percent": 50,
+              "percent": 33.3,
               "orders": 1,
-              "rank": 2
+              "rank": 3
             },
             {
               "label": "76-90天",
@@ -5917,14 +5932,14 @@
               "orders": 0
             }
           ],
-          "totalBookingRate": 9.7,
-          "wholeHouseRate": 9.7,
-          "totalSales": 26500,
-          "adr": 2944,
-          "revpar": 285,
-          "soldNights": 9,
-          "pricedNights": 9,
-          "adrRevenue": 26500,
+          "totalBookingRate": 22.6,
+          "wholeHouseRate": 22.6,
+          "totalSales": 52500,
+          "adr": 2500,
+          "revpar": 565,
+          "soldNights": 21,
+          "pricedNights": 21,
+          "adrRevenue": 52500,
           "capacityConflicts": 0,
           "revenueComplete": true,
           "invalidStayCount": 0,
@@ -5932,51 +5947,51 @@
           "roomDetails": [
             {
               "roomType": "201四人房",
-              "bookingRate": 9.7,
-              "avgDailyRate": 2944,
-              "orderCount": 2,
-              "soldNights": 3,
-              "pricedNights": 3,
-              "roomRevenue": 8833.426666666666,
+              "bookingRate": 22.6,
+              "avgDailyRate": 2500,
+              "orderCount": 3,
+              "soldNights": 7,
+              "pricedNights": 7,
+              "roomRevenue": 17500.09333333333,
               "capacityConflicts": 0,
               "capacityNights": 31,
               "capacityText": "最大 1 間 × 31 天",
-              "wholeHouseImpact": "含包棟展開 2 筆"
+              "wholeHouseImpact": "含包棟展開 3 筆"
             },
             {
               "roomType": "202四人房",
-              "bookingRate": 9.7,
-              "avgDailyRate": 2944,
-              "orderCount": 2,
-              "soldNights": 3,
-              "pricedNights": 3,
-              "roomRevenue": 8833.426666666666,
+              "bookingRate": 22.6,
+              "avgDailyRate": 2500,
+              "orderCount": 3,
+              "soldNights": 7,
+              "pricedNights": 7,
+              "roomRevenue": 17500.09333333333,
               "capacityConflicts": 0,
               "capacityNights": 31,
               "capacityText": "最大 1 間 × 31 天",
-              "wholeHouseImpact": "含包棟展開 2 筆"
+              "wholeHouseImpact": "含包棟展開 3 筆"
             },
             {
               "roomType": "301雙人房",
-              "bookingRate": 9.7,
-              "avgDailyRate": 2944,
-              "orderCount": 2,
-              "soldNights": 3,
-              "pricedNights": 3,
-              "roomRevenue": 8833.426666666666,
+              "bookingRate": 22.6,
+              "avgDailyRate": 2500,
+              "orderCount": 3,
+              "soldNights": 7,
+              "pricedNights": 7,
+              "roomRevenue": 17500.09333333333,
               "capacityConflicts": 0,
               "capacityNights": 31,
               "capacityText": "最大 1 間 × 31 天",
-              "wholeHouseImpact": "含包棟展開 2 筆"
+              "wholeHouseImpact": "含包棟展開 3 筆"
             },
             {
               "roomType": "包棟",
-              "bookingRate": 9.7,
-              "avgDailyRate": 8833,
-              "orderCount": 2,
-              "soldNights": 3,
-              "pricedNights": 3,
-              "roomRevenue": 26500.28,
+              "bookingRate": 22.6,
+              "avgDailyRate": 7500,
+              "orderCount": 3,
+              "soldNights": 7,
+              "pricedNights": 7,
+              "roomRevenue": 52500.28,
               "capacityConflicts": 0,
               "capacityNights": 31,
               "capacityText": "最大 1 組包棟 × 31 天"
