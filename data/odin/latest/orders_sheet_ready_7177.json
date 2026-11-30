@@ -4,12 +4,12 @@
   "rangeStr": "2026-03-15~2027-03-21",
   "lastImportScope": {
     "protocol": "checkin_scope_v1",
-    "generatedAt": "2026-11-30T16:01:07.505Z",
+    "generatedAt": "2026-11-30T16:05:37.315Z",
     "maxAgeHours": 48,
     "ranges": [
       {
-        "start": "2026-01-01",
-        "end": "2027-01-01"
+        "start": "2027-01-01",
+        "end": "2028-01-01"
       }
     ]
   },
@@ -33,8 +33,8 @@
       {
         "start": "2027-01-01",
         "end": "2028-01-01",
-        "updatedAt": "2026-11-29T16:05:38.415Z",
-        "expiresAt": "2026-12-01T16:05:38.415Z"
+        "updatedAt": "2026-11-30T16:05:37.315Z",
+        "expiresAt": "2026-12-02T16:05:37.315Z"
       }
     ],
     "retainedYears": [
@@ -8859,6 +8859,20 @@
       "電話": ""
     },
     {
+      "訂單日期": "2026-11-30",
+      "訂單編號": "OBE27020717726112902",
+      "入住日期": "2027-01-01",
+      "退房日期": "2027-01-03",
+      "姓名": "",
+      "房型": "102(四)四人房",
+      "專案名稱": "CTrip",
+      "訂單款項": 2126,
+      "已收金額": 2126,
+      "剩餘尾款": 0,
+      "UUID": "",
+      "電話": ""
+    },
+    {
       "訂單日期": "2026-10-20",
       "訂單編號": "OBE93430717726102002",
       "入住日期": "2027-02-06",
@@ -8930,12 +8944,12 @@
     }
   ],
   "bookingCycleReport": {
-    "generatedAt": "2026-11-30T16:04:15.139Z",
+    "generatedAt": "2026-11-30T16:07:09.839Z",
     "brand": {
       "brandKey": "theinlandisland",
       "hotelId": "7177",
       "name": "澎湖島嶼時光民宿",
-      "lastUpdated": "2026-11-30T16:04:15.139Z",
+      "lastUpdated": "2026-11-30T16:07:09.839Z",
       "months": [
         {
           "month": "2026-03",
@@ -11144,8 +11158,8 @@
         },
         {
           "month": "2027-01",
-          "totalOrders": 0,
-          "averageLeadDays": 0,
+          "totalOrders": 1,
+          "averageLeadDays": 32,
           "buckets": [
             {
               "label": "0-1天",
@@ -11174,8 +11188,9 @@
             },
             {
               "label": "31-45天",
-              "percent": 0,
-              "orders": 0
+              "percent": 100,
+              "orders": 1,
+              "rank": 1
             },
             {
               "label": "46-60天",
@@ -11208,19 +11223,31 @@
               "orders": 0
             }
           ],
-          "totalBookingRate": 0.6,
+          "totalBookingRate": 1.3,
           "wholeHouseRate": 0,
-          "totalSales": 1898,
-          "adr": 949,
-          "revpar": 6,
-          "soldNights": 2,
-          "pricedNights": 2,
-          "adrRevenue": 1898,
+          "totalSales": 4024,
+          "adr": 1006,
+          "revpar": 13,
+          "soldNights": 4,
+          "pricedNights": 4,
+          "adrRevenue": 4024,
           "capacityConflicts": 0,
           "revenueComplete": true,
           "invalidStayCount": 0,
           "capacityNights": 310,
           "roomDetails": [
+            {
+              "roomType": "102四人房",
+              "bookingRate": 6.5,
+              "avgDailyRate": 1063,
+              "orderCount": 1,
+              "soldNights": 2,
+              "pricedNights": 2,
+              "roomRevenue": 2126,
+              "capacityConflicts": 0,
+              "capacityNights": 31,
+              "capacityText": "最大 1 間 × 31 天"
+            },
             {
               "roomType": "201雙人房",
               "bookingRate": 3.2,
@@ -11247,18 +11274,6 @@
             },
             {
               "roomType": "101雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "102四人房",
               "bookingRate": 0,
               "avgDailyRate": 0,
               "orderCount": 0,
