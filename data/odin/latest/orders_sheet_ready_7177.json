@@ -4,15 +4,14 @@
   "rangeStr": "2026-03-15~2027-03-21",
   "lastImportScope": {
     "protocol": "checkin_scope_v1",
-    "generatedAt": "2026-11-30T08:00:50.798Z",
+    "generatedAt": "2026-11-30T16:01:07.505Z",
     "maxAgeHours": 48,
     "ranges": [
       {
-        "start": "2026-11-15",
+        "start": "2026-01-01",
         "end": "2027-01-01"
       }
-    ],
-    "rollingDay": "2026-11-30"
+    ]
   },
   "annualCoverage": {
     "version": "odin_annual_v1",
@@ -28,15 +27,8 @@
       {
         "start": "2026-01-01",
         "end": "2027-01-01",
-        "updatedAt": "2026-11-29T16:00:59.283Z",
-        "expiresAt": "2026-12-01T16:00:59.283Z"
-      },
-      {
-        "source": "scheduled_rolling",
-        "start": "2026-11-15",
-        "end": "2027-01-01",
-        "updatedAt": "2026-11-30T08:00:50.798Z",
-        "expiresAt": "2026-12-02T08:00:50.798Z"
+        "updatedAt": "2026-11-30T16:01:07.505Z",
+        "expiresAt": "2026-12-02T16:01:07.505Z"
       },
       {
         "start": "2027-01-01",
@@ -8788,7 +8780,7 @@
       "入住日期": "2026-11-30",
       "退房日期": "2026-12-02",
       "姓名": "",
-      "房型": "101(雙)雙人房",
+      "房型": "301(雙)雙人房",
       "專案名稱": "CTrip",
       "訂單款項": 1730,
       "已收金額": 1730,
@@ -8830,7 +8822,7 @@
       "入住日期": "2026-12-11",
       "退房日期": "2026-12-13",
       "姓名": "",
-      "房型": "101(雙)雙人房",
+      "房型": "201(雙)雙人房",
       "專案名稱": "CTrip",
       "訂單款項": 1987,
       "已收金額": 1987,
@@ -8858,7 +8850,7 @@
       "入住日期": "2026-12-29",
       "退房日期": "2027-01-02",
       "姓名": "",
-      "房型": "101(雙)雙人房/201(雙)雙人房",
+      "房型": "203(雙)雙人房/201(雙)雙人房",
       "專案名稱": "CTrip",
       "訂單款項": 7592,
       "已收金額": 7592,
@@ -8938,12 +8930,12 @@
     }
   ],
   "bookingCycleReport": {
-    "generatedAt": "2026-11-30T08:02:42.255Z",
+    "generatedAt": "2026-11-30T16:04:15.139Z",
     "brand": {
       "brandKey": "theinlandisland",
       "hotelId": "7177",
       "name": "澎湖島嶼時光民宿",
-      "lastUpdated": "2026-11-30T08:02:42.255Z",
+      "lastUpdated": "2026-11-30T16:04:15.139Z",
       "months": [
         {
           "month": "2026-03",
@@ -10853,12 +10845,12 @@
             },
             {
               "roomType": "301雙人房",
-              "bookingRate": 26.7,
-              "avgDailyRate": 903,
-              "orderCount": 4,
-              "soldNights": 8,
-              "pricedNights": 8,
-              "roomRevenue": 7224,
+              "bookingRate": 30,
+              "avgDailyRate": 899,
+              "orderCount": 5,
+              "soldNights": 9,
+              "pricedNights": 9,
+              "roomRevenue": 8089,
               "capacityConflicts": 0,
               "capacityNights": 30,
               "capacityText": "最大 1 間 × 30 天"
@@ -10888,18 +10880,6 @@
               "capacityText": "最大 1 間 × 30 天"
             },
             {
-              "roomType": "101雙人房",
-              "bookingRate": 13.3,
-              "avgDailyRate": 1100,
-              "orderCount": 3,
-              "soldNights": 4,
-              "pricedNights": 4,
-              "roomRevenue": 4398,
-              "capacityConflicts": 0,
-              "capacityNights": 30,
-              "capacityText": "最大 1 間 × 30 天"
-            },
-            {
               "roomType": "305三人房",
               "bookingRate": 13.3,
               "avgDailyRate": 1156,
@@ -10907,6 +10887,18 @@
               "soldNights": 4,
               "pricedNights": 4,
               "roomRevenue": 4624,
+              "capacityConflicts": 0,
+              "capacityNights": 30,
+              "capacityText": "最大 1 間 × 30 天"
+            },
+            {
+              "roomType": "101雙人房",
+              "bookingRate": 10,
+              "avgDailyRate": 1178,
+              "orderCount": 2,
+              "soldNights": 3,
+              "pricedNights": 3,
+              "roomRevenue": 3533,
               "capacityConflicts": 0,
               "capacityNights": 30,
               "capacityText": "最大 1 間 × 30 天"
@@ -11014,6 +11006,18 @@
           "roomDetails": [
             {
               "roomType": "201雙人房",
+              "bookingRate": 35.5,
+              "avgDailyRate": 954,
+              "orderCount": 2.3,
+              "soldNights": 11,
+              "pricedNights": 11,
+              "roomRevenue": 10497,
+              "capacityConflicts": 0,
+              "capacityNights": 31,
+              "capacityText": "最大 1 間 × 31 天"
+            },
+            {
+              "roomType": "203雙人房",
               "bookingRate": 29,
               "avgDailyRate": 946,
               "orderCount": 1.3,
@@ -11025,25 +11029,13 @@
               "capacityText": "最大 1 間 × 31 天"
             },
             {
-              "roomType": "101雙人房",
-              "bookingRate": 19.4,
-              "avgDailyRate": 950,
-              "orderCount": 2.5,
-              "soldNights": 6,
-              "pricedNights": 6,
-              "roomRevenue": 5699,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "203雙人房",
-              "bookingRate": 19.4,
-              "avgDailyRate": 944,
-              "orderCount": 0.8,
-              "soldNights": 6,
-              "pricedNights": 6,
-              "roomRevenue": 5663,
+              "roomType": "301雙人房",
+              "bookingRate": 12.9,
+              "avgDailyRate": 869,
+              "orderCount": 1.3,
+              "soldNights": 4,
+              "pricedNights": 4,
+              "roomRevenue": 3477,
               "capacityConflicts": 0,
               "capacityNights": 31,
               "capacityText": "最大 1 間 × 31 天"
@@ -11073,13 +11065,13 @@
               "capacityText": "最大 1 間 × 31 天"
             },
             {
-              "roomType": "301雙人房",
-              "bookingRate": 9.7,
-              "avgDailyRate": 871,
-              "orderCount": 0.3,
-              "soldNights": 3,
-              "pricedNights": 3,
-              "roomRevenue": 2612,
+              "roomType": "101雙人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
               "capacityConflicts": 0,
               "capacityNights": 31,
               "capacityText": "最大 1 間 × 31 天"
@@ -11230,7 +11222,7 @@
           "capacityNights": 310,
           "roomDetails": [
             {
-              "roomType": "101雙人房",
+              "roomType": "201雙人房",
               "bookingRate": 3.2,
               "avgDailyRate": 949,
               "orderCount": 0.5,
@@ -11242,13 +11234,25 @@
               "capacityText": "最大 1 間 × 31 天"
             },
             {
-              "roomType": "201雙人房",
+              "roomType": "203雙人房",
               "bookingRate": 3.2,
               "avgDailyRate": 949,
               "orderCount": 0.5,
               "soldNights": 1,
               "pricedNights": 1,
               "roomRevenue": 949,
+              "capacityConflicts": 0,
+              "capacityNights": 31,
+              "capacityText": "最大 1 間 × 31 天"
+            },
+            {
+              "roomType": "101雙人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
               "capacityConflicts": 0,
               "capacityNights": 31,
               "capacityText": "最大 1 間 × 31 天"
@@ -11267,18 +11271,6 @@
             },
             {
               "roomType": "202四人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "203雙人房",
               "bookingRate": 0,
               "avgDailyRate": 0,
               "orderCount": 0,

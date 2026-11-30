@@ -5478,6 +5478,20 @@
       "電話": ""
     },
     {
+      "訂單日期": "2026-11-30",
+      "訂單編號": "OBE87880672326113001",
+      "入住日期": "2026-12-12",
+      "退房日期": "2026-12-15",
+      "姓名": "",
+      "房型": "4F二臥室套房",
+      "專案名稱": "官網專案",
+      "訂單款項": 14286,
+      "已收金額": 7143,
+      "剩餘尾款": 7143,
+      "UUID": "",
+      "電話": ""
+    },
+    {
       "訂單日期": "2026-10-18",
       "訂單編號": "OBE96480672326101702",
       "入住日期": "2026-12-12",
@@ -5604,15 +5618,8 @@
       {
         "start": "2026-01-01",
         "end": "2027-01-01",
-        "updatedAt": "2026-11-29T16:00:59.283Z",
-        "expiresAt": "2026-12-01T16:00:59.283Z"
-      },
-      {
-        "source": "scheduled_rolling",
-        "start": "2026-11-15",
-        "end": "2027-01-01",
-        "updatedAt": "2026-11-30T08:00:50.798Z",
-        "expiresAt": "2026-12-02T08:00:50.798Z"
+        "updatedAt": "2026-11-30T16:01:07.505Z",
+        "expiresAt": "2026-12-02T16:01:07.505Z"
       },
       {
         "start": "2027-01-01",
@@ -5641,12 +5648,12 @@
   "bookingCycleReport": {
     "schemaVersion": 1,
     "year": "2026",
-    "generatedAt": "2026-11-30T08:00:50.798Z",
+    "generatedAt": "2026-11-30T16:01:07.505Z",
     "brand": {
       "brandKey": "houseresidence",
       "hotelId": "6723",
       "name": "好思寓所",
-      "lastUpdated": "2026-11-30T08:00:50.798Z",
+      "lastUpdated": "2026-11-30T16:01:07.505Z",
       "months": [
         {
           "month": "2026-01",
@@ -7267,8 +7274,8 @@
         },
         {
           "month": "2026-12",
-          "totalOrders": 9,
-          "averageLeadDays": 40,
+          "totalOrders": 10,
+          "averageLeadDays": 37.2,
           "buckets": [
             {
               "label": "0-1天",
@@ -7287,8 +7294,8 @@
             },
             {
               "label": "8-14天",
-              "percent": 11.1,
-              "orders": 1,
+              "percent": 20,
+              "orders": 2,
               "rank": 3
             },
             {
@@ -7298,13 +7305,13 @@
             },
             {
               "label": "31-45天",
-              "percent": 44.4,
+              "percent": 40,
               "orders": 4,
               "rank": 1
             },
             {
               "label": "46-60天",
-              "percent": 44.4,
+              "percent": 40,
               "orders": 4,
               "rank": 2
             },
@@ -7334,14 +7341,14 @@
               "orders": 0
             }
           ],
-          "totalBookingRate": 21.8,
+          "totalBookingRate": 24.2,
           "wholeHouseRate": 0,
-          "totalSales": 119763,
-          "adr": 4436,
-          "revpar": 966,
-          "soldNights": 27,
-          "pricedNights": 27,
-          "adrRevenue": 119763,
+          "totalSales": 134049,
+          "adr": 4468,
+          "revpar": 1081,
+          "soldNights": 30,
+          "pricedNights": 30,
+          "adrRevenue": 134049,
           "capacityConflicts": 0,
           "revenueComplete": true,
           "invalidStayCount": 0,
@@ -7373,12 +7380,12 @@
             },
             {
               "roomType": "4F",
-              "bookingRate": 16.1,
-              "avgDailyRate": 4450,
-              "orderCount": 1.5,
-              "soldNights": 5,
-              "pricedNights": 5,
-              "roomRevenue": 22249,
+              "bookingRate": 25.8,
+              "avgDailyRate": 4567,
+              "orderCount": 2.5,
+              "soldNights": 8,
+              "pricedNights": 8,
+              "roomRevenue": 36535,
               "capacityConflicts": 0,
               "capacityNights": 31,
               "capacityText": "最大 1 間 × 31 天"
