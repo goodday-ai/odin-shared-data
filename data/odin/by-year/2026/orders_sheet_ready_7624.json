@@ -105,6 +105,13 @@
         "expiresAt": "2026-12-01T16:00:59.283Z"
       },
       {
+        "source": "scheduled_rolling",
+        "start": "2026-11-15",
+        "end": "2027-01-01",
+        "updatedAt": "2026-11-30T00:00:47.220Z",
+        "expiresAt": "2026-12-02T00:00:47.220Z"
+      },
+      {
         "start": "2027-01-01",
         "end": "2028-01-01",
         "updatedAt": "2026-11-29T16:05:38.415Z",
@@ -130,12 +137,12 @@
   "bookingCycleReport": {
     "schemaVersion": 1,
     "year": "2026",
-    "generatedAt": "2026-11-29T16:00:59.283Z",
+    "generatedAt": "2026-11-30T00:00:47.220Z",
     "brand": {
       "brandKey": "oasis",
       "hotelId": "7624",
       "name": "綠洲旅店",
-      "lastUpdated": "2026-11-29T16:00:59.283Z",
+      "lastUpdated": "2026-11-30T00:00:47.220Z",
       "months": [
         {
           "month": "2026-01",

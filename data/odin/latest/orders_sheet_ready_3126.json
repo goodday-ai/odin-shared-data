@@ -4,14 +4,15 @@
   "rangeStr": "2024-12-31~2027-06-18",
   "lastImportScope": {
     "protocol": "checkin_scope_v1",
-    "generatedAt": "2026-11-29T16:05:38.415Z",
+    "generatedAt": "2026-11-30T00:00:47.220Z",
     "maxAgeHours": 48,
     "ranges": [
       {
-        "start": "2027-01-01",
-        "end": "2028-01-01"
+        "start": "2026-11-15",
+        "end": "2027-01-01"
       }
-    ]
+    ],
+    "rollingDay": "2026-11-30"
   },
   "annualCoverage": {
     "version": "odin_annual_v1",
@@ -35,6 +36,13 @@
         "end": "2027-01-01",
         "updatedAt": "2026-11-26T09:12:18.195Z",
         "expiresAt": "2026-11-28T09:12:18.195Z"
+      },
+      {
+        "source": "scheduled_rolling",
+        "start": "2026-11-15",
+        "end": "2027-01-01",
+        "updatedAt": "2026-11-30T00:00:47.220Z",
+        "expiresAt": "2026-12-02T00:00:47.220Z"
       },
       {
         "start": "2027-01-01",
@@ -106993,6 +107001,20 @@
       "電話": ""
     },
     {
+      "訂單日期": "2026-11-30",
+      "訂單編號": "OBE03900312626112907",
+      "入住日期": "2026-12-03",
+      "退房日期": "2026-12-04",
+      "姓名": "",
+      "房型": "1302陽台標準雙人兩小床房",
+      "專案名稱": "AsiaYo",
+      "訂單款項": 1645,
+      "已收金額": 1645,
+      "剩餘尾款": 0,
+      "UUID": "",
+      "電話": ""
+    },
+    {
       "訂單日期": "2026-11-06",
       "訂單編號": "OBE11760312626110611",
       "入住日期": "2026-12-03",
@@ -107983,6 +108005,20 @@
       "訂單款項": 680,
       "已收金額": 0,
       "剩餘尾款": 680,
+      "UUID": "",
+      "電話": ""
+    },
+    {
+      "訂單日期": "2026-11-30",
+      "訂單編號": "OBE68700312626112908",
+      "入住日期": "2026-12-15",
+      "退房日期": "2026-12-16",
+      "姓名": "",
+      "房型": "1201陽台標準雙人一大床房",
+      "專案名稱": "Expedia",
+      "訂單款項": 1644.93,
+      "已收金額": 1644.93,
+      "剩餘尾款": 0,
       "UUID": "",
       "電話": ""
     },
@@ -109444,12 +109480,12 @@
     }
   ],
   "bookingCycleReport": {
-    "generatedAt": "2026-11-29T16:06:53.288Z",
+    "generatedAt": "2026-11-30T00:02:31.543Z",
     "brand": {
       "brandKey": "meets",
       "hotelId": "3126",
       "name": "遇見秘境",
-      "lastUpdated": "2026-11-29T16:06:53.288Z",
+      "lastUpdated": "2026-11-30T00:02:31.543Z",
       "months": [
         {
           "month": "2024-12",
@@ -113330,8 +113366,8 @@
         },
         {
           "month": "2026-12",
-          "totalOrders": 143,
-          "averageLeadDays": 62.6,
+          "totalOrders": 145,
+          "averageLeadDays": 61.8,
           "buckets": [
             {
               "label": "0-1天",
@@ -113340,45 +113376,45 @@
             },
             {
               "label": "2-3天",
-              "percent": 2.1,
-              "orders": 3
+              "percent": 2.8,
+              "orders": 4
             },
             {
               "label": "4-7天",
-              "percent": 7,
+              "percent": 6.9,
               "orders": 10
             },
             {
               "label": "8-14天",
-              "percent": 9.1,
+              "percent": 9,
               "orders": 13
             },
             {
               "label": "15-30天",
-              "percent": 17.5,
-              "orders": 25,
+              "percent": 17.9,
+              "orders": 26,
               "rank": 1
             },
             {
               "label": "31-45天",
-              "percent": 17.5,
+              "percent": 17.2,
               "orders": 25,
               "rank": 2
             },
             {
               "label": "46-60天",
-              "percent": 11.2,
+              "percent": 11,
               "orders": 16,
               "rank": 3
             },
             {
               "label": "61-75天",
-              "percent": 8.4,
+              "percent": 8.3,
               "orders": 12
             },
             {
               "label": "76-90天",
-              "percent": 7,
+              "percent": 6.9,
               "orders": 10
             },
             {
@@ -113388,22 +113424,22 @@
             },
             {
               "label": "106-136天",
-              "percent": 9.1,
+              "percent": 9,
               "orders": 13
             },
             {
               "label": "137天以上",
-              "percent": 11.2,
+              "percent": 11,
               "orders": 16
             }
           ],
-          "totalBookingRate": 30.2,
-          "totalSales": 699062,
-          "adr": 2322,
-          "revpar": 705,
-          "soldNights": 300,
-          "pricedNights": 301,
-          "adrRevenue": 699062,
+          "totalBookingRate": 30.4,
+          "totalSales": 702351,
+          "adr": 2318,
+          "revpar": 708,
+          "soldNights": 302,
+          "pricedNights": 303,
+          "adrRevenue": 702351,
           "capacityConflicts": 1,
           "revenueComplete": false,
           "invalidStayCount": 0,
@@ -113411,12 +113447,12 @@
           "roomDetails": [
             {
               "roomType": "陽台標準雙人兩小床房",
-              "bookingRate": 37.5,
-              "avgDailyRate": 2170,
-              "orderCount": 40,
-              "soldNights": 93,
-              "pricedNights": 94,
-              "roomRevenue": 203937.81141945772,
+              "bookingRate": 37.9,
+              "avgDailyRate": 2164,
+              "orderCount": 41,
+              "soldNights": 94,
+              "pricedNights": 95,
+              "roomRevenue": 205582.81141945772,
               "capacityConflicts": 1,
               "capacityNights": 248,
               "capacityText": "最大 8 間 × 31 天"
@@ -113435,12 +113471,12 @@
             },
             {
               "roomType": "陽台標準雙人一大床房",
-              "bookingRate": 41.9,
-              "avgDailyRate": 2131,
-              "orderCount": 31.3,
-              "soldNights": 52,
-              "pricedNights": 52,
-              "roomRevenue": 110787.7588676236,
+              "bookingRate": 42.7,
+              "avgDailyRate": 2121,
+              "orderCount": 32.3,
+              "soldNights": 53,
+              "pricedNights": 53,
+              "roomRevenue": 112432.68886762361,
               "capacityConflicts": 0,
               "capacityNights": 124,
               "capacityText": "最大 4 間 × 31 天"
