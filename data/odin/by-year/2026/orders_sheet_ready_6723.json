@@ -5443,9 +5443,9 @@
       "姓名": "",
       "房型": "4F二臥室套房",
       "專案名稱": "官網專案",
-      "訂單款項": 9502,
-      "已收金額": 0,
-      "剩餘尾款": 9502,
+      "訂單款項": 9002,
+      "已收金額": 9002,
+      "剩餘尾款": 0,
       "UUID": "",
       "電話": ""
     },
@@ -5632,15 +5632,8 @@
       {
         "start": "2026-01-01",
         "end": "2027-01-01",
-        "updatedAt": "2026-11-30T16:01:07.505Z",
-        "expiresAt": "2026-12-02T16:01:07.505Z"
-      },
-      {
-        "source": "scheduled_rolling",
-        "start": "2026-11-16",
-        "end": "2027-01-01",
-        "updatedAt": "2026-12-01T08:00:55.697Z",
-        "expiresAt": "2026-12-03T08:00:55.697Z"
+        "updatedAt": "2026-12-01T16:01:52.312Z",
+        "expiresAt": "2026-12-03T16:01:52.312Z"
       },
       {
         "start": "2027-01-01",
@@ -5669,12 +5662,12 @@
   "bookingCycleReport": {
     "schemaVersion": 1,
     "year": "2026",
-    "generatedAt": "2026-12-01T08:00:55.697Z",
+    "generatedAt": "2026-12-01T16:01:52.312Z",
     "brand": {
       "brandKey": "houseresidence",
       "hotelId": "6723",
       "name": "好思寓所",
-      "lastUpdated": "2026-12-01T08:00:55.697Z",
+      "lastUpdated": "2026-12-01T16:01:52.312Z",
       "months": [
         {
           "month": "2026-01",
@@ -7217,12 +7210,12 @@
           ],
           "totalBookingRate": 41.7,
           "wholeHouseRate": 0,
-          "totalSales": 210997,
-          "adr": 4220,
-          "revpar": 1758,
+          "totalSales": 210497,
+          "adr": 4210,
+          "revpar": 1754,
           "soldNights": 50,
           "pricedNights": 50,
-          "adrRevenue": 210997,
+          "adrRevenue": 210497,
           "capacityConflicts": 0,
           "revenueComplete": true,
           "invalidStayCount": 0,
@@ -7243,11 +7236,11 @@
             {
               "roomType": "4F",
               "bookingRate": 46.7,
-              "avgDailyRate": 3790,
+              "avgDailyRate": 3754,
               "orderCount": 7,
               "soldNights": 14,
               "pricedNights": 14,
-              "roomRevenue": 53061.47,
+              "roomRevenue": 52561.47,
               "capacityConflicts": 0,
               "capacityNights": 30,
               "capacityText": "最大 1 間 × 30 天"
