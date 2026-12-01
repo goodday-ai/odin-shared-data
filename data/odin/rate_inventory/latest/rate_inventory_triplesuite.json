@@ -4,11 +4,11 @@
   "tenant": "triplesuite",
   "hotelId": "6323",
   "displayName": "弎居胡同",
-  "rangeStart": "2026-12-01",
-  "rangeEnd": "2027-03-30",
+  "rangeStart": "2026-12-02",
+  "rangeEnd": "2027-03-31",
   "currency": "TWD",
   "source": "owlting_admin_calendars",
-  "capturedAt": "2026-12-01T08:03:00.554Z",
+  "capturedAt": "2026-12-01T16:06:04.514Z",
   "publishPolicy": {
     "mode": "plan_id_allowlist",
     "planIds": [
@@ -28,20 +28,6 @@
     "truncated": false
   },
   "items": [
-    {
-      "date": "2026-12-01",
-      "salesUnitId": "30274",
-      "salesUnitName": "弎居胡同（安居/樂居/旅居 三臥室）",
-      "planId": "41445",
-      "planName": "官網專屬優惠",
-      "price": 11177,
-      "currency": "TWD",
-      "inventory": 1,
-      "available": true,
-      "minLos": 1,
-      "cta": false,
-      "ctd": false
-    },
     {
       "date": "2026-12-02",
       "salesUnitId": "30274",
@@ -120,8 +106,8 @@
       "planName": "官網專屬優惠",
       "price": 11177,
       "currency": "TWD",
-      "inventory": 1,
-      "available": true,
+      "inventory": 0,
+      "available": false,
       "minLos": 1,
       "cta": false,
       "ctd": false
@@ -134,8 +120,8 @@
       "planName": "官網專屬優惠",
       "price": 11177,
       "currency": "TWD",
-      "inventory": 1,
-      "available": true,
+      "inventory": 0,
+      "available": false,
       "minLos": 1,
       "cta": false,
       "ctd": false
@@ -148,8 +134,8 @@
       "planName": "官網專屬優惠",
       "price": 11177,
       "currency": "TWD",
-      "inventory": 1,
-      "available": true,
+      "inventory": 0,
+      "available": false,
       "minLos": 1,
       "cta": false,
       "ctd": false
@@ -162,8 +148,8 @@
       "planName": "官網專屬優惠",
       "price": 11177,
       "currency": "TWD",
-      "inventory": 1,
-      "available": true,
+      "inventory": 0,
+      "available": false,
       "minLos": 1,
       "cta": false,
       "ctd": false
@@ -218,8 +204,8 @@
       "planName": "官網專屬優惠",
       "price": 11177,
       "currency": "TWD",
-      "inventory": 0,
-      "available": false,
+      "inventory": 1,
+      "available": true,
       "minLos": 1,
       "cta": false,
       "ctd": false
@@ -232,8 +218,8 @@
       "planName": "官網專屬優惠",
       "price": 11177,
       "currency": "TWD",
-      "inventory": 0,
-      "available": false,
+      "inventory": 1,
+      "available": true,
       "minLos": 1,
       "cta": false,
       "ctd": false
@@ -246,8 +232,8 @@
       "planName": "官網專屬優惠",
       "price": 11177,
       "currency": "TWD",
-      "inventory": 0,
-      "available": false,
+      "inventory": 1,
+      "available": true,
       "minLos": 1,
       "cta": false,
       "ctd": false
@@ -260,8 +246,8 @@
       "planName": "官網專屬優惠",
       "price": 11177,
       "currency": "TWD",
-      "inventory": 0,
-      "available": false,
+      "inventory": 1,
+      "available": true,
       "minLos": 1,
       "cta": false,
       "ctd": false
@@ -510,7 +496,7 @@
       "salesUnitName": "弎居胡同（安居/樂居/旅居 三臥室）",
       "planId": "41445",
       "planName": "官網專屬優惠",
-      "price": 11177,
+      "price": 11521,
       "currency": "TWD",
       "inventory": 1,
       "available": true,
@@ -1696,6 +1682,20 @@
     },
     {
       "date": "2027-03-30",
+      "salesUnitId": "30274",
+      "salesUnitName": "弎居胡同（安居/樂居/旅居 三臥室）",
+      "planId": "41445",
+      "planName": "官網專屬優惠",
+      "price": 12101,
+      "currency": "TWD",
+      "inventory": 1,
+      "available": true,
+      "minLos": 1,
+      "cta": false,
+      "ctd": false
+    },
+    {
+      "date": "2027-03-31",
       "salesUnitId": "30274",
       "salesUnitName": "弎居胡同（安居/樂居/旅居 三臥室）",
       "planId": "41445",
