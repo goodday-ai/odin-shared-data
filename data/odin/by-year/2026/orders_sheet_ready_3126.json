@@ -51749,14 +51749,14 @@
     },
     {
       "訂單日期": "2026-12-01",
-      "訂單編號": "OBE57500312626113015",
+      "訂單編號": "OBE66780312626113016",
       "入住日期": "2026-12-28",
-      "退房日期": "2026-12-29",
+      "退房日期": "2026-12-30",
       "姓名": "",
       "房型": "1201陽台標準雙人一大床房",
       "專案名稱": "CTrip",
-      "訂單款項": 1645,
-      "已收金額": 1645,
+      "訂單款項": 3290,
+      "已收金額": 3290,
       "剩餘尾款": 0,
       "UUID": "",
       "電話": ""
@@ -51954,6 +51954,13 @@
         "expiresAt": "2026-11-28T09:12:18.195Z"
       },
       {
+        "source": "scheduled_rolling",
+        "start": "2026-11-16",
+        "end": "2027-01-01",
+        "updatedAt": "2026-12-01T00:00:49.092Z",
+        "expiresAt": "2026-12-03T00:00:49.092Z"
+      },
+      {
         "start": "2027-01-01",
         "end": "2028-01-01",
         "updatedAt": "2026-11-30T16:05:37.315Z",
@@ -51981,12 +51988,12 @@
   "bookingCycleReport": {
     "schemaVersion": 1,
     "year": "2026",
-    "generatedAt": "2026-11-30T16:01:07.505Z",
+    "generatedAt": "2026-12-01T00:00:49.092Z",
     "brand": {
       "brandKey": "meets",
       "hotelId": "3126",
       "name": "遇見秘境",
-      "lastUpdated": "2026-11-30T16:01:07.505Z",
+      "lastUpdated": "2026-12-01T00:00:49.092Z",
       "months": [
         {
           "month": "2026-01",
@@ -53853,13 +53860,13 @@
               "orders": 16
             }
           ],
-          "totalBookingRate": 30.8,
-          "totalSales": 713228,
-          "adr": 2323,
-          "revpar": 719,
-          "soldNights": 306,
-          "pricedNights": 307,
-          "adrRevenue": 713228,
+          "totalBookingRate": 30.9,
+          "totalSales": 714873,
+          "adr": 2321,
+          "revpar": 721,
+          "soldNights": 307,
+          "pricedNights": 308,
+          "adrRevenue": 714873,
           "capacityConflicts": 1,
           "revenueComplete": false,
           "invalidStayCount": 0,
@@ -53891,12 +53898,12 @@
             },
             {
               "roomType": "陽台標準雙人一大床房",
-              "bookingRate": 44.4,
-              "avgDailyRate": 2125,
+              "bookingRate": 45.2,
+              "avgDailyRate": 2116,
               "orderCount": 34.3,
-              "soldNights": 55,
-              "pricedNights": 55,
-              "roomRevenue": 116857.6888676236,
+              "soldNights": 56,
+              "pricedNights": 56,
+              "roomRevenue": 118502.6888676236,
               "capacityConflicts": 0,
               "capacityNights": 124,
               "capacityText": "最大 4 間 × 31 天"
