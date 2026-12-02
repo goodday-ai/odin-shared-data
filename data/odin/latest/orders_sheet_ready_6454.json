@@ -4,14 +4,15 @@
   "rangeStr": "2025-03-13~2026-09-28",
   "lastImportScope": {
     "protocol": "checkin_scope_v1",
-    "generatedAt": "2026-12-01T16:07:09.017Z",
+    "generatedAt": "2026-12-02T00:00:58.976Z",
     "maxAgeHours": 48,
     "ranges": [
       {
-        "start": "2027-01-01",
-        "end": "2028-01-01"
+        "start": "2026-11-17",
+        "end": "2027-01-01"
       }
-    ]
+    ],
+    "rollingDay": "2026-12-02"
   },
   "annualCoverage": {
     "version": "odin_annual_v1",
@@ -29,6 +30,13 @@
         "end": "2027-01-01",
         "updatedAt": "2026-12-01T16:01:52.312Z",
         "expiresAt": "2026-12-03T16:01:52.312Z"
+      },
+      {
+        "source": "scheduled_rolling",
+        "start": "2026-11-17",
+        "end": "2027-01-01",
+        "updatedAt": "2026-12-02T00:00:58.976Z",
+        "expiresAt": "2026-12-04T00:00:58.976Z"
       },
       {
         "start": "2027-01-01",
@@ -1202,12 +1210,12 @@
     }
   ],
   "bookingCycleReport": {
-    "generatedAt": "2026-12-01T16:08:52.948Z",
+    "generatedAt": "2026-12-02T00:03:00.316Z",
     "brand": {
       "brandKey": "nightph",
       "hotelId": "6454",
       "name": "伊莉莎白甜夜民宿",
-      "lastUpdated": "2026-12-01T16:08:52.948Z",
+      "lastUpdated": "2026-12-02T00:03:00.316Z",
       "months": [
         {
           "month": "2025-03",

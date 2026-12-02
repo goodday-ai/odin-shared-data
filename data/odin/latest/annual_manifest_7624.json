@@ -19,6 +19,13 @@
         "expiresAt": "2026-12-03T16:01:52.312Z"
       },
       {
+        "source": "scheduled_rolling",
+        "start": "2026-11-17",
+        "end": "2027-01-01",
+        "updatedAt": "2026-12-02T00:00:58.976Z",
+        "expiresAt": "2026-12-04T00:00:58.976Z"
+      },
+      {
         "start": "2027-01-01",
         "end": "2028-01-01",
         "updatedAt": "2026-12-01T16:07:09.017Z",
@@ -45,14 +52,14 @@
       "path": "data/odin/by-year/2025/orders_sheet_ready_7624.json",
       "rowCount": 0,
       "complete": true,
-      "sha256": "79020f2159e8c865caa70114a1e483a079e149cc364b259d763fb84ec9baf464"
+      "sha256": "dbb6af1dee66a8dad97cb6c13318afd91d4bb1e3aea9654d965d365d67021a86"
     },
     {
       "year": "2026",
       "path": "data/odin/by-year/2026/orders_sheet_ready_7624.json",
       "rowCount": 5,
       "complete": true,
-      "sha256": "9406ea44e87b5c045d1fd114d39e4112354eae17ba319f4b7ef634e3bb942ed0",
+      "sha256": "5ef713c4026ebe53a8d09fe1f79f94d6d4046b5133108ef95aa160e938f5e3ad",
       "staysCheckedOn": "2026-12-02",
       "firstOpenCheckin": "2026-12-05"
     },
@@ -61,7 +68,7 @@
       "path": "data/odin/by-year/2027/orders_sheet_ready_7624.json",
       "rowCount": 1,
       "complete": true,
-      "sha256": "e476363635d05c6fb85dd96af5fdf200c4d64444cca6f4fbc67d1cd62fbfb8d0"
+      "sha256": "219c24e4f4a7e0250403476e8aed96424fca24a35329684c782f0c94f7b5fd33"
     }
   ]
 }

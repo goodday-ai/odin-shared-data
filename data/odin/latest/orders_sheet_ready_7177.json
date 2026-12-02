@@ -4,14 +4,15 @@
   "rangeStr": "2026-03-15~2027-03-21",
   "lastImportScope": {
     "protocol": "checkin_scope_v1",
-    "generatedAt": "2026-12-01T16:07:09.017Z",
+    "generatedAt": "2026-12-02T00:00:58.976Z",
     "maxAgeHours": 48,
     "ranges": [
       {
-        "start": "2027-01-01",
-        "end": "2028-01-01"
+        "start": "2026-11-17",
+        "end": "2027-01-01"
       }
-    ]
+    ],
+    "rollingDay": "2026-12-02"
   },
   "annualCoverage": {
     "version": "odin_annual_v1",
@@ -29,6 +30,13 @@
         "end": "2027-01-01",
         "updatedAt": "2026-12-01T16:01:52.312Z",
         "expiresAt": "2026-12-03T16:01:52.312Z"
+      },
+      {
+        "source": "scheduled_rolling",
+        "start": "2026-11-17",
+        "end": "2027-01-01",
+        "updatedAt": "2026-12-02T00:00:58.976Z",
+        "expiresAt": "2026-12-04T00:00:58.976Z"
       },
       {
         "start": "2027-01-01",
@@ -8986,12 +8994,12 @@
     }
   ],
   "bookingCycleReport": {
-    "generatedAt": "2026-12-01T16:08:54.149Z",
+    "generatedAt": "2026-12-02T00:03:01.099Z",
     "brand": {
       "brandKey": "theinlandisland",
       "hotelId": "7177",
       "name": "澎湖島嶼時光民宿",
-      "lastUpdated": "2026-12-01T16:08:54.149Z",
+      "lastUpdated": "2026-12-02T00:03:01.099Z",
       "months": [
         {
           "month": "2026-03",
