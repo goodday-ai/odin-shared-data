@@ -4,15 +4,14 @@
   "rangeStr": "2026-03-15~2027-03-21",
   "lastImportScope": {
     "protocol": "checkin_scope_v1",
-    "generatedAt": "2026-12-02T08:00:51.082Z",
+    "generatedAt": "2026-12-02T16:01:17.476Z",
     "maxAgeHours": 48,
     "ranges": [
       {
-        "start": "2026-11-17",
+        "start": "2026-01-01",
         "end": "2027-01-01"
       }
-    ],
-    "rollingDay": "2026-12-02"
+    ]
   },
   "annualCoverage": {
     "version": "odin_annual_v1",
@@ -28,15 +27,8 @@
       {
         "start": "2026-01-01",
         "end": "2027-01-01",
-        "updatedAt": "2026-12-01T16:01:52.312Z",
-        "expiresAt": "2026-12-03T16:01:52.312Z"
-      },
-      {
-        "source": "scheduled_rolling",
-        "start": "2026-11-17",
-        "end": "2027-01-01",
-        "updatedAt": "2026-12-02T08:00:51.082Z",
-        "expiresAt": "2026-12-04T08:00:51.082Z"
+        "updatedAt": "2026-12-02T16:01:17.476Z",
+        "expiresAt": "2026-12-04T16:01:17.476Z"
       },
       {
         "start": "2027-01-01",
@@ -8452,7 +8444,7 @@
       "入住日期": "2026-11-06",
       "退房日期": "2026-11-10",
       "姓名": "",
-      "房型": "102(四)四人房/202(四)四人房",
+      "房型": "202(四)四人房",
       "專案名稱": "官網專案",
       "訂單款項": 5800,
       "已收金額": 0,
@@ -8522,11 +8514,11 @@
       "入住日期": "2026-11-08",
       "退房日期": "2026-11-10",
       "姓名": "",
-      "房型": "302(四)四人房",
+      "房型": "302(四)四人房/102(四)四人房",
       "專案名稱": "官網專案",
-      "訂單款項": 7030,
+      "訂單款項": 2500,
       "已收金額": 0,
-      "剩餘尾款": 7030,
+      "剩餘尾款": 2500,
       "UUID": "",
       "電話": ""
     },
@@ -8692,9 +8684,9 @@
       "姓名": "",
       "房型": "201(雙)雙人房",
       "專案名稱": "Booking",
-      "訂單款項": 2033,
+      "訂單款項": 2000,
       "已收金額": 0,
-      "剩餘尾款": 2033,
+      "剩餘尾款": 2000,
       "UUID": "",
       "電話": ""
     },
@@ -8994,12 +8986,12 @@
     }
   ],
   "bookingCycleReport": {
-    "generatedAt": "2026-12-02T08:02:29.728Z",
+    "generatedAt": "2026-12-02T16:04:31.492Z",
     "brand": {
       "brandKey": "theinlandisland",
       "hotelId": "7177",
       "name": "澎湖島嶼時光民宿",
-      "lastUpdated": "2026-12-02T08:02:29.728Z",
+      "lastUpdated": "2026-12-02T16:04:31.492Z",
       "months": [
         {
           "month": "2026-03",
@@ -10834,15 +10826,15 @@
               "orders": 0
             }
           ],
-          "totalBookingRate": 30.3,
+          "totalBookingRate": 30,
           "wholeHouseRate": 0,
-          "totalSales": 103102,
-          "adr": 1109,
-          "revpar": 344,
-          "soldNights": 91,
-          "pricedNights": 93,
-          "adrRevenue": 103102,
-          "capacityConflicts": 2,
+          "totalSales": 98539,
+          "adr": 1083,
+          "revpar": 328,
+          "soldNights": 90,
+          "pricedNights": 91,
+          "adrRevenue": 98539,
+          "capacityConflicts": 1,
           "revenueComplete": false,
           "invalidStayCount": 0,
           "capacityNights": 300,
@@ -10862,11 +10854,11 @@
             {
               "roomType": "202四人房",
               "bookingRate": 43.3,
-              "avgDailyRate": 1107,
-              "orderCount": 4,
+              "avgDailyRate": 1330,
+              "orderCount": 4.5,
               "soldNights": 13,
               "pricedNights": 13,
-              "roomRevenue": 14390,
+              "roomRevenue": 17290,
               "capacityConflicts": 0,
               "capacityNights": 30,
               "capacityText": "最大 1 間 × 30 天"
@@ -10874,11 +10866,11 @@
             {
               "roomType": "201雙人房",
               "bookingRate": 36.7,
-              "avgDailyRate": 1310,
+              "avgDailyRate": 1307,
               "orderCount": 5,
               "soldNights": 11,
               "pricedNights": 11,
-              "roomRevenue": 14410,
+              "roomRevenue": 14377,
               "capacityConflicts": 0,
               "capacityNights": 30,
               "capacityText": "最大 1 間 × 30 天"
@@ -10892,18 +10884,6 @@
               "pricedNights": 10,
               "roomRevenue": 9869.666666666666,
               "capacityConflicts": 0,
-              "capacityNights": 30,
-              "capacityText": "最大 1 間 × 30 天"
-            },
-            {
-              "roomType": "102四人房",
-              "bookingRate": 23.3,
-              "avgDailyRate": 939,
-              "orderCount": 3,
-              "soldNights": 7,
-              "pricedNights": 9,
-              "roomRevenue": 8452,
-              "capacityConflicts": 2,
               "capacityNights": 30,
               "capacityText": "最大 1 間 × 30 天"
             },
@@ -10922,12 +10902,24 @@
             {
               "roomType": "302四人房",
               "bookingRate": 26.7,
-              "avgDailyRate": 1719,
-              "orderCount": 4,
+              "avgDailyRate": 996,
+              "orderCount": 3.5,
               "soldNights": 8,
               "pricedNights": 8,
-              "roomRevenue": 13748,
+              "roomRevenue": 7968,
               "capacityConflicts": 0,
+              "capacityNights": 30,
+              "capacityText": "最大 1 間 × 30 天"
+            },
+            {
+              "roomType": "102四人房",
+              "bookingRate": 20,
+              "avgDailyRate": 972,
+              "orderCount": 3,
+              "soldNights": 6,
+              "pricedNights": 7,
+              "roomRevenue": 6802,
+              "capacityConflicts": 1,
               "capacityNights": 30,
               "capacityText": "最大 1 間 × 30 天"
             },
@@ -10983,7 +10975,7 @@
           "notes": [
             "多房型訂單已按可辨識房間數量比例分攤筆數與金額；房型夜會依房間數量完整計入。",
             "跨月入住已依實際住宿夜拆分到月份。",
-            "有 2 個重疊或超容量單位晚數，已另行標記供核對。"
+            "有 1 個重疊或超容量單位晚數，已另行標記供核對。"
           ]
         },
         {
