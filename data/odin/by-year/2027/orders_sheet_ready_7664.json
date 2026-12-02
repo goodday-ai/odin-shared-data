@@ -16,7 +16,78 @@
     "UUID",
     "電話"
   ],
-  "rows": [],
+  "rows": [
+    {
+      "訂單日期": "2026-12-02",
+      "訂單編號": "OBE32170766426120101",
+      "入住日期": "2027-02-07",
+      "退房日期": "2027-02-09",
+      "姓名": "",
+      "房型": "F202沙灘城堡 _ 露天親子4人房(171498508)",
+      "專案名稱": "Booking.com",
+      "訂單款項": 6442,
+      "已收金額": 0,
+      "剩餘尾款": 6442,
+      "UUID": "",
+      "電話": ""
+    },
+    {
+      "訂單日期": "2026-12-02",
+      "訂單編號": "OBE06240766426120203",
+      "入住日期": "2027-03-14",
+      "退房日期": "2027-03-16",
+      "姓名": "",
+      "房型": "F202沙灘城堡 _ 露天親子4人房(171498508)",
+      "專案名稱": "手動訂單",
+      "訂單款項": 7200,
+      "已收金額": 3600,
+      "剩餘尾款": 3600,
+      "UUID": "",
+      "電話": ""
+    },
+    {
+      "訂單日期": "2026-12-02",
+      "訂單編號": "OBE54020766426120208",
+      "入住日期": "2027-04-30",
+      "退房日期": "2027-05-02",
+      "姓名": "",
+      "房型": "S305沙灘城堡 _ 豪華朋友4人房 (171498509)",
+      "專案名稱": "官網訂單",
+      "訂單款項": 10800,
+      "已收金額": 5400,
+      "剩餘尾款": 5400,
+      "UUID": "",
+      "電話": ""
+    },
+    {
+      "訂單日期": "2026-12-02",
+      "訂單編號": "OBE31730766426120201",
+      "入住日期": "2027-07-29",
+      "退房日期": "2027-07-31",
+      "姓名": "",
+      "房型": "207觀海別墅 _ 經濟2人房 (171498502)",
+      "專案名稱": "Booking.com",
+      "訂單款項": 9664,
+      "已收金額": 0,
+      "剩餘尾款": 9664,
+      "UUID": "",
+      "電話": ""
+    },
+    {
+      "訂單日期": "2026-12-02",
+      "訂單編號": "OBE16970766426120207",
+      "入住日期": "2027-07-30",
+      "退房日期": "2027-08-04",
+      "姓名": "",
+      "房型": "302觀海別墅 _ 海景4人房 (171498503)",
+      "專案名稱": "官網訂單",
+      "訂單款項": 29400,
+      "已收金額": 14700,
+      "剩餘尾款": 14700,
+      "UUID": "",
+      "電話": ""
+    }
+  ],
   "annualCoverage": {
     "version": "odin_annual_v1",
     "partitionBy": "checkin",
@@ -36,11 +107,13 @@
       {
         "start": "2027-01-01",
         "end": "2028-01-01",
-        "updatedAt": "2026-12-01T16:07:09.017Z",
-        "expiresAt": "2026-12-03T16:07:09.017Z"
+        "updatedAt": "2026-12-02T16:06:06.130Z",
+        "expiresAt": "2026-12-04T16:06:06.130Z"
       }
     ],
-    "retainedYears": [],
+    "retainedYears": [
+      "2027"
+    ],
     "historicalSnapshots": [
       {
         "year": "2025",
@@ -52,16 +125,16 @@
     ]
   },
   "complete": true,
-  "emptyVerified": true,
+  "emptyVerified": false,
   "bookingCycleReport": {
     "schemaVersion": 1,
     "year": "2027",
-    "generatedAt": "2026-12-01T16:07:09.017Z",
+    "generatedAt": "2026-12-02T16:06:06.130Z",
     "brand": {
       "brandKey": "7664",
       "hotelId": "7664",
       "name": "觀海別墅",
-      "lastUpdated": "2026-12-01T16:07:09.017Z",
+      "lastUpdated": "2026-12-02T16:06:06.130Z",
       "months": [
         {
           "month": "2027-01",
@@ -148,8 +221,8 @@
         },
         {
           "month": "2027-02",
-          "totalOrders": 0,
-          "averageLeadDays": 0,
+          "totalOrders": 1,
+          "averageLeadDays": 67,
           "buckets": [
             {
               "label": "0-1天",
@@ -188,8 +261,9 @@
             },
             {
               "label": "61-75天",
-              "percent": 0,
-              "orders": 0
+              "percent": 100,
+              "orders": 1,
+              "rank": 1
             },
             {
               "label": "76-90天",
@@ -212,27 +286,136 @@
               "orders": 0
             }
           ],
-          "totalBookingRate": 0,
-          "totalSales": 0,
+          "totalBookingRate": 0.4,
+          "totalSales": 6442,
           "adr": 0,
-          "revpar": 0,
-          "soldNights": 0,
-          "pricedNights": 0,
-          "adrRevenue": 0,
-          "capacityConflicts": 0,
-          "revenueComplete": true,
+          "revpar": 14,
+          "soldNights": 2,
+          "pricedNights": 342997016,
+          "adrRevenue": 6442,
+          "capacityConflicts": 342997014,
+          "revenueComplete": false,
           "invalidStayCount": 0,
-          "capacityNights": 0,
-          "notOperating": true,
-          "roomDetails": [],
+          "capacityNights": 448,
+          "roomDetails": [
+            {
+              "roomType": "沙灘城堡 露天親子4人房",
+              "bookingRate": 7.1,
+              "avgDailyRate": 0,
+              "orderCount": 1,
+              "soldNights": 2,
+              "pricedNights": 342997016,
+              "roomRevenue": 6442,
+              "capacityConflicts": 342997014,
+              "capacityNights": 28,
+              "capacityText": "最大 1 間 × 28 天"
+            },
+            {
+              "roomType": "沙灘城堡 1樓Villa",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 56,
+              "capacityText": "最大 2 間 × 28 天"
+            },
+            {
+              "roomType": "沙灘城堡 3樓Villa",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 56,
+              "capacityText": "最大 2 間 × 28 天"
+            },
+            {
+              "roomType": "沙灘城堡 朋友4人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 28,
+              "capacityText": "最大 1 間 × 28 天"
+            },
+            {
+              "roomType": "沙灘城堡 豪華朋友4人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 28,
+              "capacityText": "最大 1 間 × 28 天"
+            },
+            {
+              "roomType": "沙灘城堡 親子4人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 28,
+              "capacityText": "最大 1 間 × 28 天"
+            },
+            {
+              "roomType": "觀海別墅 海景2人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 140,
+              "capacityText": "最大 5 間 × 28 天"
+            },
+            {
+              "roomType": "觀海別墅 海景4人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 28,
+              "capacityText": "最大 1 間 × 28 天"
+            },
+            {
+              "roomType": "觀海別墅 經濟2人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 56,
+              "capacityText": "最大 2 間 × 28 天"
+            }
+          ],
           "notes": [
-            "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
+            "多房型訂單已按可辨識房間數量比例分攤筆數與金額；房型夜會依房間數量完整計入。",
+            "有 342997014 個重疊或超容量單位晚數，已另行標記供核對。"
           ]
         },
         {
           "month": "2027-03",
-          "totalOrders": 0,
-          "averageLeadDays": 0,
+          "totalOrders": 1,
+          "averageLeadDays": 102,
           "buckets": [
             {
               "label": "0-1天",
@@ -281,8 +464,9 @@
             },
             {
               "label": "91-105天",
-              "percent": 0,
-              "orders": 0
+              "percent": 100,
+              "orders": 1,
+              "rank": 1
             },
             {
               "label": "106-136天",
@@ -295,27 +479,136 @@
               "orders": 0
             }
           ],
-          "totalBookingRate": 0,
-          "totalSales": 0,
+          "totalBookingRate": 0.4,
+          "totalSales": 7200,
           "adr": 0,
-          "revpar": 0,
-          "soldNights": 0,
-          "pricedNights": 0,
-          "adrRevenue": 0,
-          "capacityConflicts": 0,
-          "revenueComplete": true,
+          "revpar": 15,
+          "soldNights": 2,
+          "pricedNights": 342997016,
+          "adrRevenue": 7200,
+          "capacityConflicts": 342997014,
+          "revenueComplete": false,
           "invalidStayCount": 0,
-          "capacityNights": 0,
-          "notOperating": true,
-          "roomDetails": [],
+          "capacityNights": 496,
+          "roomDetails": [
+            {
+              "roomType": "沙灘城堡 露天親子4人房",
+              "bookingRate": 6.5,
+              "avgDailyRate": 0,
+              "orderCount": 1,
+              "soldNights": 2,
+              "pricedNights": 342997016,
+              "roomRevenue": 7200,
+              "capacityConflicts": 342997014,
+              "capacityNights": 31,
+              "capacityText": "最大 1 間 × 31 天"
+            },
+            {
+              "roomType": "沙灘城堡 1樓Villa",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 62,
+              "capacityText": "最大 2 間 × 31 天"
+            },
+            {
+              "roomType": "沙灘城堡 3樓Villa",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 62,
+              "capacityText": "最大 2 間 × 31 天"
+            },
+            {
+              "roomType": "沙灘城堡 朋友4人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 31,
+              "capacityText": "最大 1 間 × 31 天"
+            },
+            {
+              "roomType": "沙灘城堡 豪華朋友4人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 31,
+              "capacityText": "最大 1 間 × 31 天"
+            },
+            {
+              "roomType": "沙灘城堡 親子4人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 31,
+              "capacityText": "最大 1 間 × 31 天"
+            },
+            {
+              "roomType": "觀海別墅 海景2人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 155,
+              "capacityText": "最大 5 間 × 31 天"
+            },
+            {
+              "roomType": "觀海別墅 海景4人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 31,
+              "capacityText": "最大 1 間 × 31 天"
+            },
+            {
+              "roomType": "觀海別墅 經濟2人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 62,
+              "capacityText": "最大 2 間 × 31 天"
+            }
+          ],
           "notes": [
-            "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
+            "多房型訂單已按可辨識房間數量比例分攤筆數與金額；房型夜會依房間數量完整計入。",
+            "有 342997014 個重疊或超容量單位晚數，已另行標記供核對。"
           ]
         },
         {
           "month": "2027-04",
-          "totalOrders": 0,
-          "averageLeadDays": 0,
+          "totalOrders": 1,
+          "averageLeadDays": 149,
           "buckets": [
             {
               "label": "0-1天",
@@ -374,25 +667,136 @@
             },
             {
               "label": "137天以上",
-              "percent": 0,
-              "orders": 0
+              "percent": 100,
+              "orders": 1,
+              "rank": 1
             }
           ],
-          "totalBookingRate": 0,
-          "totalSales": 0,
+          "totalBookingRate": 0.2,
+          "totalSales": 5400,
           "adr": 0,
-          "revpar": 0,
-          "soldNights": 0,
-          "pricedNights": 0,
-          "adrRevenue": 0,
-          "capacityConflicts": 0,
-          "revenueComplete": true,
+          "revpar": 11,
+          "soldNights": 1,
+          "pricedNights": 171498509,
+          "adrRevenue": 5400,
+          "capacityConflicts": 171498508,
+          "revenueComplete": false,
           "invalidStayCount": 0,
-          "capacityNights": 0,
-          "notOperating": true,
-          "roomDetails": [],
+          "capacityNights": 480,
+          "roomDetails": [
+            {
+              "roomType": "沙灘城堡 豪華朋友4人房",
+              "bookingRate": 3.3,
+              "avgDailyRate": 0,
+              "orderCount": 1,
+              "soldNights": 1,
+              "pricedNights": 171498509,
+              "roomRevenue": 5400,
+              "capacityConflicts": 171498508,
+              "capacityNights": 30,
+              "capacityText": "最大 1 間 × 30 天"
+            },
+            {
+              "roomType": "沙灘城堡 1樓Villa",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 60,
+              "capacityText": "最大 2 間 × 30 天"
+            },
+            {
+              "roomType": "沙灘城堡 3樓Villa",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 60,
+              "capacityText": "最大 2 間 × 30 天"
+            },
+            {
+              "roomType": "沙灘城堡 朋友4人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 30,
+              "capacityText": "最大 1 間 × 30 天"
+            },
+            {
+              "roomType": "沙灘城堡 親子4人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 30,
+              "capacityText": "最大 1 間 × 30 天"
+            },
+            {
+              "roomType": "沙灘城堡 露天親子4人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 30,
+              "capacityText": "最大 1 間 × 30 天"
+            },
+            {
+              "roomType": "觀海別墅 海景2人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 150,
+              "capacityText": "最大 5 間 × 30 天"
+            },
+            {
+              "roomType": "觀海別墅 海景4人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 30,
+              "capacityText": "最大 1 間 × 30 天"
+            },
+            {
+              "roomType": "觀海別墅 經濟2人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 60,
+              "capacityText": "最大 2 間 × 30 天"
+            }
+          ],
           "notes": [
-            "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
+            "多房型訂單已按可辨識房間數量比例分攤筆數與金額；房型夜會依房間數量完整計入。",
+            "跨月入住已依實際住宿夜拆分到月份。",
+            "有 171498508 個重疊或超容量單位晚數，已另行標記供核對。"
           ]
         },
         {
@@ -461,21 +865,131 @@
               "orders": 0
             }
           ],
-          "totalBookingRate": 0,
-          "totalSales": 0,
+          "totalBookingRate": 0.2,
+          "totalSales": 5400,
           "adr": 0,
-          "revpar": 0,
-          "soldNights": 0,
-          "pricedNights": 0,
-          "adrRevenue": 0,
-          "capacityConflicts": 0,
-          "revenueComplete": true,
+          "revpar": 11,
+          "soldNights": 1,
+          "pricedNights": 171498509,
+          "adrRevenue": 5400,
+          "capacityConflicts": 171498508,
+          "revenueComplete": false,
           "invalidStayCount": 0,
-          "capacityNights": 0,
-          "notOperating": true,
-          "roomDetails": [],
+          "capacityNights": 496,
+          "roomDetails": [
+            {
+              "roomType": "沙灘城堡 豪華朋友4人房",
+              "bookingRate": 3.2,
+              "avgDailyRate": 0,
+              "orderCount": 1,
+              "soldNights": 1,
+              "pricedNights": 171498509,
+              "roomRevenue": 5400,
+              "capacityConflicts": 171498508,
+              "capacityNights": 31,
+              "capacityText": "最大 1 間 × 31 天"
+            },
+            {
+              "roomType": "沙灘城堡 1樓Villa",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 62,
+              "capacityText": "最大 2 間 × 31 天"
+            },
+            {
+              "roomType": "沙灘城堡 3樓Villa",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 62,
+              "capacityText": "最大 2 間 × 31 天"
+            },
+            {
+              "roomType": "沙灘城堡 朋友4人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 31,
+              "capacityText": "最大 1 間 × 31 天"
+            },
+            {
+              "roomType": "沙灘城堡 親子4人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 31,
+              "capacityText": "最大 1 間 × 31 天"
+            },
+            {
+              "roomType": "沙灘城堡 露天親子4人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 31,
+              "capacityText": "最大 1 間 × 31 天"
+            },
+            {
+              "roomType": "觀海別墅 海景2人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 155,
+              "capacityText": "最大 5 間 × 31 天"
+            },
+            {
+              "roomType": "觀海別墅 海景4人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 31,
+              "capacityText": "最大 1 間 × 31 天"
+            },
+            {
+              "roomType": "觀海別墅 經濟2人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 62,
+              "capacityText": "最大 2 間 × 31 天"
+            }
+          ],
           "notes": [
-            "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
+            "多房型訂單已按可辨識房間數量比例分攤筆數與金額；房型夜會依房間數量完整計入。",
+            "跨月入住已依實際住宿夜拆分到月份。",
+            "有 171498508 個重疊或超容量單位晚數，已另行標記供核對。"
           ]
         },
         {
@@ -554,17 +1068,123 @@
           "capacityConflicts": 0,
           "revenueComplete": true,
           "invalidStayCount": 0,
-          "capacityNights": 0,
-          "notOperating": true,
-          "roomDetails": [],
-          "notes": [
-            "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
-          ]
+          "capacityNights": 480,
+          "roomDetails": [
+            {
+              "roomType": "沙灘城堡 1樓Villa",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 60,
+              "capacityText": "最大 2 間 × 30 天"
+            },
+            {
+              "roomType": "沙灘城堡 3樓Villa",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 60,
+              "capacityText": "最大 2 間 × 30 天"
+            },
+            {
+              "roomType": "沙灘城堡 朋友4人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 30,
+              "capacityText": "最大 1 間 × 30 天"
+            },
+            {
+              "roomType": "沙灘城堡 豪華朋友4人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 30,
+              "capacityText": "最大 1 間 × 30 天"
+            },
+            {
+              "roomType": "沙灘城堡 親子4人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 30,
+              "capacityText": "最大 1 間 × 30 天"
+            },
+            {
+              "roomType": "沙灘城堡 露天親子4人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 30,
+              "capacityText": "最大 1 間 × 30 天"
+            },
+            {
+              "roomType": "觀海別墅 海景2人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 150,
+              "capacityText": "最大 5 間 × 30 天"
+            },
+            {
+              "roomType": "觀海別墅 海景4人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 30,
+              "capacityText": "最大 1 間 × 30 天"
+            },
+            {
+              "roomType": "觀海別墅 經濟2人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 60,
+              "capacityText": "最大 2 間 × 30 天"
+            }
+          ],
+          "notes": []
         },
         {
           "month": "2027-07",
-          "totalOrders": 0,
-          "averageLeadDays": 0,
+          "totalOrders": 2,
+          "averageLeadDays": 239.5,
           "buckets": [
             {
               "label": "0-1天",
@@ -623,25 +1243,136 @@
             },
             {
               "label": "137天以上",
-              "percent": 0,
-              "orders": 0
+              "percent": 100,
+              "orders": 2,
+              "rank": 1
             }
           ],
-          "totalBookingRate": 0,
-          "totalSales": 0,
+          "totalBookingRate": 1.2,
+          "totalSales": 21424,
           "adr": 0,
-          "revpar": 0,
-          "soldNights": 0,
-          "pricedNights": 0,
-          "adrRevenue": 0,
-          "capacityConflicts": 0,
-          "revenueComplete": true,
+          "revpar": 43,
+          "soldNights": 6,
+          "pricedNights": 685994010,
+          "adrRevenue": 21424,
+          "capacityConflicts": 685994004,
+          "revenueComplete": false,
           "invalidStayCount": 0,
-          "capacityNights": 0,
-          "notOperating": true,
-          "roomDetails": [],
+          "capacityNights": 496,
+          "roomDetails": [
+            {
+              "roomType": "觀海別墅 海景4人房",
+              "bookingRate": 6.5,
+              "avgDailyRate": 0,
+              "orderCount": 1,
+              "soldNights": 2,
+              "pricedNights": 342997006,
+              "roomRevenue": 11760,
+              "capacityConflicts": 342997004,
+              "capacityNights": 31,
+              "capacityText": "最大 1 間 × 31 天"
+            },
+            {
+              "roomType": "觀海別墅 經濟2人房",
+              "bookingRate": 6.5,
+              "avgDailyRate": 0,
+              "orderCount": 1,
+              "soldNights": 4,
+              "pricedNights": 342997004,
+              "roomRevenue": 9664,
+              "capacityConflicts": 342997000,
+              "capacityNights": 62,
+              "capacityText": "最大 2 間 × 31 天"
+            },
+            {
+              "roomType": "沙灘城堡 1樓Villa",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 62,
+              "capacityText": "最大 2 間 × 31 天"
+            },
+            {
+              "roomType": "沙灘城堡 3樓Villa",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 62,
+              "capacityText": "最大 2 間 × 31 天"
+            },
+            {
+              "roomType": "沙灘城堡 朋友4人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 31,
+              "capacityText": "最大 1 間 × 31 天"
+            },
+            {
+              "roomType": "沙灘城堡 豪華朋友4人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 31,
+              "capacityText": "最大 1 間 × 31 天"
+            },
+            {
+              "roomType": "沙灘城堡 親子4人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 31,
+              "capacityText": "最大 1 間 × 31 天"
+            },
+            {
+              "roomType": "沙灘城堡 露天親子4人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 31,
+              "capacityText": "最大 1 間 × 31 天"
+            },
+            {
+              "roomType": "觀海別墅 海景2人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 155,
+              "capacityText": "最大 5 間 × 31 天"
+            }
+          ],
           "notes": [
-            "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
+            "多房型訂單已按可辨識房間數量比例分攤筆數與金額；房型夜會依房間數量完整計入。",
+            "跨月入住已依實際住宿夜拆分到月份。",
+            "有 685994004 個重疊或超容量單位晚數，已另行標記供核對。"
           ]
         },
         {
@@ -710,21 +1441,131 @@
               "orders": 0
             }
           ],
-          "totalBookingRate": 0,
-          "totalSales": 0,
+          "totalBookingRate": 0.6,
+          "totalSales": 17640,
           "adr": 0,
-          "revpar": 0,
-          "soldNights": 0,
-          "pricedNights": 0,
-          "adrRevenue": 0,
-          "capacityConflicts": 0,
-          "revenueComplete": true,
+          "revpar": 36,
+          "soldNights": 3,
+          "pricedNights": 514495509,
+          "adrRevenue": 17640,
+          "capacityConflicts": 514495506,
+          "revenueComplete": false,
           "invalidStayCount": 0,
-          "capacityNights": 0,
-          "notOperating": true,
-          "roomDetails": [],
+          "capacityNights": 496,
+          "roomDetails": [
+            {
+              "roomType": "觀海別墅 海景4人房",
+              "bookingRate": 9.7,
+              "avgDailyRate": 0,
+              "orderCount": 1,
+              "soldNights": 3,
+              "pricedNights": 514495509,
+              "roomRevenue": 17640,
+              "capacityConflicts": 514495506,
+              "capacityNights": 31,
+              "capacityText": "最大 1 間 × 31 天"
+            },
+            {
+              "roomType": "沙灘城堡 1樓Villa",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 62,
+              "capacityText": "最大 2 間 × 31 天"
+            },
+            {
+              "roomType": "沙灘城堡 3樓Villa",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 62,
+              "capacityText": "最大 2 間 × 31 天"
+            },
+            {
+              "roomType": "沙灘城堡 朋友4人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 31,
+              "capacityText": "最大 1 間 × 31 天"
+            },
+            {
+              "roomType": "沙灘城堡 豪華朋友4人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 31,
+              "capacityText": "最大 1 間 × 31 天"
+            },
+            {
+              "roomType": "沙灘城堡 親子4人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 31,
+              "capacityText": "最大 1 間 × 31 天"
+            },
+            {
+              "roomType": "沙灘城堡 露天親子4人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 31,
+              "capacityText": "最大 1 間 × 31 天"
+            },
+            {
+              "roomType": "觀海別墅 海景2人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 155,
+              "capacityText": "最大 5 間 × 31 天"
+            },
+            {
+              "roomType": "觀海別墅 經濟2人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 62,
+              "capacityText": "最大 2 間 × 31 天"
+            }
+          ],
           "notes": [
-            "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
+            "多房型訂單已按可辨識房間數量比例分攤筆數與金額；房型夜會依房間數量完整計入。",
+            "跨月入住已依實際住宿夜拆分到月份。",
+            "有 514495506 個重疊或超容量單位晚數，已另行標記供核對。"
           ]
         },
         {
@@ -803,12 +1644,118 @@
           "capacityConflicts": 0,
           "revenueComplete": true,
           "invalidStayCount": 0,
-          "capacityNights": 0,
-          "notOperating": true,
-          "roomDetails": [],
-          "notes": [
-            "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
-          ]
+          "capacityNights": 480,
+          "roomDetails": [
+            {
+              "roomType": "沙灘城堡 1樓Villa",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 60,
+              "capacityText": "最大 2 間 × 30 天"
+            },
+            {
+              "roomType": "沙灘城堡 3樓Villa",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 60,
+              "capacityText": "最大 2 間 × 30 天"
+            },
+            {
+              "roomType": "沙灘城堡 朋友4人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 30,
+              "capacityText": "最大 1 間 × 30 天"
+            },
+            {
+              "roomType": "沙灘城堡 豪華朋友4人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 30,
+              "capacityText": "最大 1 間 × 30 天"
+            },
+            {
+              "roomType": "沙灘城堡 親子4人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 30,
+              "capacityText": "最大 1 間 × 30 天"
+            },
+            {
+              "roomType": "沙灘城堡 露天親子4人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 30,
+              "capacityText": "最大 1 間 × 30 天"
+            },
+            {
+              "roomType": "觀海別墅 海景2人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 150,
+              "capacityText": "最大 5 間 × 30 天"
+            },
+            {
+              "roomType": "觀海別墅 海景4人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 30,
+              "capacityText": "最大 1 間 × 30 天"
+            },
+            {
+              "roomType": "觀海別墅 經濟2人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 60,
+              "capacityText": "最大 2 間 × 30 天"
+            }
+          ],
+          "notes": []
         },
         {
           "month": "2027-10",
@@ -886,12 +1833,118 @@
           "capacityConflicts": 0,
           "revenueComplete": true,
           "invalidStayCount": 0,
-          "capacityNights": 0,
-          "notOperating": true,
-          "roomDetails": [],
-          "notes": [
-            "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
-          ]
+          "capacityNights": 496,
+          "roomDetails": [
+            {
+              "roomType": "沙灘城堡 1樓Villa",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 62,
+              "capacityText": "最大 2 間 × 31 天"
+            },
+            {
+              "roomType": "沙灘城堡 3樓Villa",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 62,
+              "capacityText": "最大 2 間 × 31 天"
+            },
+            {
+              "roomType": "沙灘城堡 朋友4人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 31,
+              "capacityText": "最大 1 間 × 31 天"
+            },
+            {
+              "roomType": "沙灘城堡 豪華朋友4人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 31,
+              "capacityText": "最大 1 間 × 31 天"
+            },
+            {
+              "roomType": "沙灘城堡 親子4人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 31,
+              "capacityText": "最大 1 間 × 31 天"
+            },
+            {
+              "roomType": "沙灘城堡 露天親子4人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 31,
+              "capacityText": "最大 1 間 × 31 天"
+            },
+            {
+              "roomType": "觀海別墅 海景2人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 155,
+              "capacityText": "最大 5 間 × 31 天"
+            },
+            {
+              "roomType": "觀海別墅 海景4人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 31,
+              "capacityText": "最大 1 間 × 31 天"
+            },
+            {
+              "roomType": "觀海別墅 經濟2人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 62,
+              "capacityText": "最大 2 間 × 31 天"
+            }
+          ],
+          "notes": []
         },
         {
           "month": "2027-11",
@@ -969,12 +2022,118 @@
           "capacityConflicts": 0,
           "revenueComplete": true,
           "invalidStayCount": 0,
-          "capacityNights": 0,
-          "notOperating": true,
-          "roomDetails": [],
-          "notes": [
-            "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
-          ]
+          "capacityNights": 480,
+          "roomDetails": [
+            {
+              "roomType": "沙灘城堡 1樓Villa",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 60,
+              "capacityText": "最大 2 間 × 30 天"
+            },
+            {
+              "roomType": "沙灘城堡 3樓Villa",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 60,
+              "capacityText": "最大 2 間 × 30 天"
+            },
+            {
+              "roomType": "沙灘城堡 朋友4人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 30,
+              "capacityText": "最大 1 間 × 30 天"
+            },
+            {
+              "roomType": "沙灘城堡 豪華朋友4人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 30,
+              "capacityText": "最大 1 間 × 30 天"
+            },
+            {
+              "roomType": "沙灘城堡 親子4人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 30,
+              "capacityText": "最大 1 間 × 30 天"
+            },
+            {
+              "roomType": "沙灘城堡 露天親子4人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 30,
+              "capacityText": "最大 1 間 × 30 天"
+            },
+            {
+              "roomType": "觀海別墅 海景2人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 150,
+              "capacityText": "最大 5 間 × 30 天"
+            },
+            {
+              "roomType": "觀海別墅 海景4人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 30,
+              "capacityText": "最大 1 間 × 30 天"
+            },
+            {
+              "roomType": "觀海別墅 經濟2人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 60,
+              "capacityText": "最大 2 間 × 30 天"
+            }
+          ],
+          "notes": []
         },
         {
           "month": "2027-12",
@@ -1052,12 +2211,118 @@
           "capacityConflicts": 0,
           "revenueComplete": true,
           "invalidStayCount": 0,
-          "capacityNights": 0,
-          "notOperating": true,
-          "roomDetails": [],
-          "notes": [
-            "此月份在第一筆訂單之前，視為尚未營業，不計可售容量。"
-          ]
+          "capacityNights": 496,
+          "roomDetails": [
+            {
+              "roomType": "沙灘城堡 1樓Villa",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 62,
+              "capacityText": "最大 2 間 × 31 天"
+            },
+            {
+              "roomType": "沙灘城堡 3樓Villa",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 62,
+              "capacityText": "最大 2 間 × 31 天"
+            },
+            {
+              "roomType": "沙灘城堡 朋友4人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 31,
+              "capacityText": "最大 1 間 × 31 天"
+            },
+            {
+              "roomType": "沙灘城堡 豪華朋友4人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 31,
+              "capacityText": "最大 1 間 × 31 天"
+            },
+            {
+              "roomType": "沙灘城堡 親子4人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 31,
+              "capacityText": "最大 1 間 × 31 天"
+            },
+            {
+              "roomType": "沙灘城堡 露天親子4人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 31,
+              "capacityText": "最大 1 間 × 31 天"
+            },
+            {
+              "roomType": "觀海別墅 海景2人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 155,
+              "capacityText": "最大 5 間 × 31 天"
+            },
+            {
+              "roomType": "觀海別墅 海景4人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 31,
+              "capacityText": "最大 1 間 × 31 天"
+            },
+            {
+              "roomType": "觀海別墅 經濟2人房",
+              "bookingRate": 0,
+              "avgDailyRate": 0,
+              "orderCount": 0,
+              "soldNights": 0,
+              "pricedNights": 0,
+              "roomRevenue": 0,
+              "capacityConflicts": 0,
+              "capacityNights": 62,
+              "capacityText": "最大 2 間 × 31 天"
+            }
+          ],
+          "notes": []
         }
       ]
     }

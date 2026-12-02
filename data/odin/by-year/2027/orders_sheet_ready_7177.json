@@ -46,6 +46,20 @@
       "電話": ""
     },
     {
+      "訂單日期": "2026-12-02",
+      "訂單編號": "OBE99260717726120201",
+      "入住日期": "2027-01-24",
+      "退房日期": "2027-01-27",
+      "姓名": "",
+      "房型": "201(雙)雙人房",
+      "專案名稱": "CTrip",
+      "訂單款項": 2595,
+      "已收金額": 2595,
+      "剩餘尾款": 0,
+      "UUID": "",
+      "電話": ""
+    },
+    {
       "訂單日期": "2026-10-20",
       "訂單編號": "OBE93430717726102002",
       "入住日期": "2027-02-06",
@@ -136,8 +150,8 @@
       {
         "start": "2027-01-01",
         "end": "2028-01-01",
-        "updatedAt": "2026-12-01T16:07:09.017Z",
-        "expiresAt": "2026-12-03T16:07:09.017Z"
+        "updatedAt": "2026-12-02T16:06:06.130Z",
+        "expiresAt": "2026-12-04T16:06:06.130Z"
       }
     ],
     "retainedYears": [
@@ -159,17 +173,17 @@
   "bookingCycleReport": {
     "schemaVersion": 1,
     "year": "2027",
-    "generatedAt": "2026-12-01T16:07:09.017Z",
+    "generatedAt": "2026-12-02T16:06:06.130Z",
     "brand": {
       "brandKey": "theinlandisland",
       "hotelId": "7177",
       "name": "澎湖島嶼時光民宿",
-      "lastUpdated": "2026-12-01T16:07:09.017Z",
+      "lastUpdated": "2026-12-02T16:06:06.130Z",
       "months": [
         {
           "month": "2027-01",
-          "totalOrders": 2,
-          "averageLeadDays": 31.5,
+          "totalOrders": 3,
+          "averageLeadDays": 38.7,
           "buckets": [
             {
               "label": "0-1天",
@@ -198,14 +212,15 @@
             },
             {
               "label": "31-45天",
-              "percent": 100,
+              "percent": 66.7,
               "orders": 2,
               "rank": 1
             },
             {
               "label": "46-60天",
-              "percent": 0,
-              "orders": 0
+              "percent": 33.3,
+              "orders": 1,
+              "rank": 2
             },
             {
               "label": "61-75天",
@@ -233,19 +248,31 @@
               "orders": 0
             }
           ],
-          "totalBookingRate": 1.9,
+          "totalBookingRate": 2.9,
           "wholeHouseRate": 0,
-          "totalSales": 6324,
-          "adr": 1054,
-          "revpar": 20,
-          "soldNights": 6,
-          "pricedNights": 6,
-          "adrRevenue": 6324,
+          "totalSales": 8919,
+          "adr": 991,
+          "revpar": 29,
+          "soldNights": 9,
+          "pricedNights": 9,
+          "adrRevenue": 8919,
           "capacityConflicts": 0,
           "revenueComplete": true,
           "invalidStayCount": 0,
           "capacityNights": 310,
           "roomDetails": [
+            {
+              "roomType": "201雙人房",
+              "bookingRate": 12.9,
+              "avgDailyRate": 886,
+              "orderCount": 1.5,
+              "soldNights": 4,
+              "pricedNights": 4,
+              "roomRevenue": 3544,
+              "capacityConflicts": 0,
+              "capacityNights": 31,
+              "capacityText": "最大 1 間 × 31 天"
+            },
             {
               "roomType": "102四人房",
               "bookingRate": 6.5,
@@ -266,18 +293,6 @@
               "soldNights": 2,
               "pricedNights": 2,
               "roomRevenue": 2300,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "201雙人房",
-              "bookingRate": 3.2,
-              "avgDailyRate": 949,
-              "orderCount": 0.5,
-              "soldNights": 1,
-              "pricedNights": 1,
-              "roomRevenue": 949,
               "capacityConflicts": 0,
               "capacityNights": 31,
               "capacityText": "最大 1 間 × 31 天"
