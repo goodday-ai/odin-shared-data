@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "year": "2027",
-  "generatedAt": "2026-12-01T16:07:09.017Z",
+  "generatedAt": "2026-12-02T16:06:06.130Z",
   "brand": {
     "brandKey": "houseresidence",
     "hotelId": "6723",
     "name": "好思寓所",
-    "lastUpdated": "2026-12-01T16:07:09.017Z",
+    "lastUpdated": "2026-12-02T16:06:06.130Z",
     "months": [
       {
         "month": "2027-01",
-        "totalOrders": 2,
-        "averageLeadDays": 59,
+        "totalOrders": 3,
+        "averageLeadDays": 49.3,
         "buckets": [
           {
             "label": "0-1天",
@@ -35,14 +35,15 @@
           },
           {
             "label": "15-30天",
-            "percent": 0,
-            "orders": 0
+            "percent": 33.3,
+            "orders": 1,
+            "rank": 1
           },
           {
             "label": "31-45天",
-            "percent": 50,
+            "percent": 33.3,
             "orders": 1,
-            "rank": 1
+            "rank": 2
           },
           {
             "label": "46-60天",
@@ -56,9 +57,9 @@
           },
           {
             "label": "76-90天",
-            "percent": 50,
+            "percent": 33.3,
             "orders": 1,
-            "rank": 2
+            "rank": 3
           },
           {
             "label": "91-105天",
@@ -76,14 +77,14 @@
             "orders": 0
           }
         ],
-        "totalBookingRate": 3.2,
+        "totalBookingRate": 4.8,
         "wholeHouseRate": 0,
-        "totalSales": 21402,
-        "adr": 5351,
-        "revpar": 173,
-        "soldNights": 4,
-        "pricedNights": 4,
-        "adrRevenue": 21402,
+        "totalSales": 31846,
+        "adr": 5308,
+        "revpar": 257,
+        "soldNights": 6,
+        "pricedNights": 6,
+        "adrRevenue": 31846,
         "capacityConflicts": 0,
         "revenueComplete": true,
         "invalidStayCount": 0,
@@ -115,12 +116,12 @@
           },
           {
             "roomType": "4F",
-            "bookingRate": 0,
-            "avgDailyRate": 0,
-            "orderCount": 0,
-            "soldNights": 0,
-            "pricedNights": 0,
-            "roomRevenue": 0,
+            "bookingRate": 6.5,
+            "avgDailyRate": 5222,
+            "orderCount": 1,
+            "soldNights": 2,
+            "pricedNights": 2,
+            "roomRevenue": 10444,
             "capacityConflicts": 0,
             "capacityNights": 31,
             "capacityText": "最大 1 間 × 31 天"

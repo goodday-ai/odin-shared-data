@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "year": "2027",
-  "generatedAt": "2026-12-01T16:07:09.017Z",
+  "generatedAt": "2026-12-02T16:06:06.130Z",
   "brand": {
     "brandKey": "mozhouse",
     "hotelId": "5816",
     "name": "木子寓所",
-    "lastUpdated": "2026-12-01T16:07:09.017Z",
+    "lastUpdated": "2026-12-02T16:06:06.130Z",
     "months": [
       {
         "month": "2027-01",
-        "totalOrders": 0,
-        "averageLeadDays": 0,
+        "totalOrders": 1,
+        "averageLeadDays": 51,
         "buckets": [
           {
             "label": "0-1天",
@@ -45,8 +45,9 @@
           },
           {
             "label": "46-60天",
-            "percent": 0,
-            "orders": 0
+            "percent": 100,
+            "orders": 1,
+            "rank": 1
           },
           {
             "label": "61-75天",
@@ -74,19 +75,31 @@
             "orders": 0
           }
         ],
-        "totalBookingRate": 0,
+        "totalBookingRate": 0.6,
         "wholeHouseRate": 0,
-        "totalSales": 0,
-        "adr": 0,
-        "revpar": 0,
-        "soldNights": 0,
-        "pricedNights": 0,
-        "adrRevenue": 0,
+        "totalSales": 3493,
+        "adr": 1747,
+        "revpar": 11,
+        "soldNights": 2,
+        "pricedNights": 2,
+        "adrRevenue": 3493,
         "capacityConflicts": 0,
         "revenueComplete": true,
         "invalidStayCount": 0,
         "capacityNights": 310,
         "roomDetails": [
+          {
+            "roomType": "雙人房",
+            "bookingRate": 1.1,
+            "avgDailyRate": 1747,
+            "orderCount": 1,
+            "soldNights": 2,
+            "pricedNights": 2,
+            "roomRevenue": 3493,
+            "capacityConflicts": 0,
+            "capacityNights": 186,
+            "capacityText": "最大 6 間 × 31 天"
+          },
           {
             "roomType": "大雙人房",
             "bookingRate": 0,
@@ -122,18 +135,6 @@
             "capacityConflicts": 0,
             "capacityNights": 31,
             "capacityText": "最大 1 組包棟 × 31 天"
-          },
-          {
-            "roomType": "雙人房",
-            "bookingRate": 0,
-            "avgDailyRate": 0,
-            "orderCount": 0,
-            "soldNights": 0,
-            "pricedNights": 0,
-            "roomRevenue": 0,
-            "capacityConflicts": 0,
-            "capacityNights": 186,
-            "capacityText": "最大 6 間 × 31 天"
           }
         ],
         "notes": []
