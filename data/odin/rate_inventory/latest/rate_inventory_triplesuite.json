@@ -4,11 +4,11 @@
   "tenant": "triplesuite",
   "hotelId": "6323",
   "displayName": "弎居胡同",
-  "rangeStart": "2026-12-02",
-  "rangeEnd": "2027-03-31",
+  "rangeStart": "2026-12-03",
+  "rangeEnd": "2027-04-01",
   "currency": "TWD",
   "source": "owlting_admin_calendars",
-  "capturedAt": "2026-12-02T08:03:00.228Z",
+  "capturedAt": "2026-12-02T16:05:05.795Z",
   "publishPolicy": {
     "mode": "plan_id_allowlist",
     "planIds": [
@@ -24,24 +24,10 @@
     "salesUnitCount": 1,
     "planCount": 1,
     "minPrice": 11177,
-    "maxPrice": 14309,
+    "maxPrice": 33530,
     "truncated": false
   },
   "items": [
-    {
-      "date": "2026-12-02",
-      "salesUnitId": "30274",
-      "salesUnitName": "弎居胡同（安居/樂居/旅居 三臥室）",
-      "planId": "41445",
-      "planName": "官網專屬優惠",
-      "price": 11177,
-      "currency": "TWD",
-      "inventory": 1,
-      "available": true,
-      "minLos": 1,
-      "cta": false,
-      "ctd": false
-    },
     {
       "date": "2026-12-03",
       "salesUnitId": "30274",
@@ -1704,6 +1690,20 @@
       "currency": "TWD",
       "inventory": 1,
       "available": true,
+      "minLos": 1,
+      "cta": false,
+      "ctd": false
+    },
+    {
+      "date": "2027-04-01",
+      "salesUnitId": "30274",
+      "salesUnitName": "弎居胡同（安居/樂居/旅居 三臥室）",
+      "planId": "41445",
+      "planName": "官網專屬優惠",
+      "price": 33530,
+      "currency": "TWD",
+      "inventory": 0,
+      "available": false,
       "minLos": 1,
       "cta": false,
       "ctd": false

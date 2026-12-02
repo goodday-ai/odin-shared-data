@@ -4,11 +4,11 @@
   "tenant": "sunwell",
   "hotelId": "7480",
   "displayName": "晴井包棟民宿",
-  "rangeStart": "2026-12-02",
-  "rangeEnd": "2027-03-31",
+  "rangeStart": "2026-12-03",
+  "rangeEnd": "2027-04-01",
   "currency": "TWD",
   "source": "owlting_admin_calendars",
-  "capturedAt": "2026-12-02T08:03:07.361Z",
+  "capturedAt": "2026-12-02T16:05:11.886Z",
   "publishPolicy": {
     "mode": "plan_id_allowlist",
     "planIds": [
@@ -24,24 +24,10 @@
     "salesUnitCount": 1,
     "planCount": 1,
     "minPrice": 12880,
-    "maxPrice": 13163,
+    "maxPrice": 30847,
     "truncated": false
   },
   "items": [
-    {
-      "date": "2026-12-02",
-      "salesUnitId": "36513",
-      "salesUnitName": "包棟",
-      "planId": "46311",
-      "planName": "官網專屬優惠",
-      "price": 12880,
-      "currency": "TWD",
-      "inventory": 1,
-      "available": true,
-      "minLos": 1,
-      "cta": false,
-      "ctd": false
-    },
     {
       "date": "2026-12-03",
       "salesUnitId": "36513",
@@ -1704,6 +1690,20 @@
       "currency": "TWD",
       "inventory": 1,
       "available": true,
+      "minLos": 1,
+      "cta": false,
+      "ctd": false
+    },
+    {
+      "date": "2027-04-01",
+      "salesUnitId": "36513",
+      "salesUnitName": "包棟",
+      "planId": "46311",
+      "planName": "官網專屬優惠",
+      "price": 30847,
+      "currency": "TWD",
+      "inventory": 1,
+      "available": false,
       "minLos": 1,
       "cta": false,
       "ctd": false
