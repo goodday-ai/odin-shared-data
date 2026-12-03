@@ -8782,6 +8782,20 @@
       "電話": ""
     },
     {
+      "訂單日期": "2026-12-03",
+      "訂單編號": "OBE12420717726120301",
+      "入住日期": "2026-12-07",
+      "退房日期": "2026-12-09",
+      "姓名": "",
+      "房型": "101(雙)雙人房",
+      "專案名稱": "CTrip",
+      "訂單款項": 2026,
+      "已收金額": 2026,
+      "剩餘尾款": 0,
+      "UUID": "",
+      "電話": ""
+    },
+    {
       "訂單日期": "2026-12-01",
       "訂單編號": "OBE51230717726120103",
       "入住日期": "2026-12-10",
@@ -8852,15 +8866,8 @@
       {
         "start": "2026-01-01",
         "end": "2027-01-01",
-        "updatedAt": "2026-12-02T16:01:17.476Z",
-        "expiresAt": "2026-12-04T16:01:17.476Z"
-      },
-      {
-        "source": "scheduled_rolling",
-        "start": "2026-11-18",
-        "end": "2027-01-01",
-        "updatedAt": "2026-12-03T08:00:48.745Z",
-        "expiresAt": "2026-12-05T08:00:48.745Z"
+        "updatedAt": "2026-12-03T16:01:05.128Z",
+        "expiresAt": "2026-12-05T16:01:05.128Z"
       },
       {
         "start": "2027-01-01",
@@ -8888,12 +8895,12 @@
   "bookingCycleReport": {
     "schemaVersion": 1,
     "year": "2026",
-    "generatedAt": "2026-12-03T08:00:48.745Z",
+    "generatedAt": "2026-12-03T16:01:05.128Z",
     "brand": {
       "brandKey": "theinlandisland",
       "hotelId": "7177",
       "name": "澎湖島嶼時光民宿",
-      "lastUpdated": "2026-12-03T08:00:48.745Z",
+      "lastUpdated": "2026-12-03T16:01:05.128Z",
       "months": [
         {
           "month": "2026-01",
@@ -11048,8 +11055,8 @@
         },
         {
           "month": "2026-12",
-          "totalOrders": 6,
-          "averageLeadDays": 37.2,
+          "totalOrders": 7,
+          "averageLeadDays": 32.4,
           "buckets": [
             {
               "label": "0-1天",
@@ -11058,18 +11065,19 @@
             },
             {
               "label": "2-3天",
-              "percent": 16.7,
+              "percent": 14.3,
               "orders": 1,
               "rank": 2
             },
             {
               "label": "4-7天",
-              "percent": 0,
-              "orders": 0
+              "percent": 14.3,
+              "orders": 1,
+              "rank": 3
             },
             {
               "label": "8-14天",
-              "percent": 33.3,
+              "percent": 28.6,
               "orders": 2,
               "rank": 1
             },
@@ -11085,18 +11093,17 @@
             },
             {
               "label": "46-60天",
-              "percent": 16.7,
-              "orders": 1,
-              "rank": 3
+              "percent": 14.3,
+              "orders": 1
             },
             {
               "label": "61-75天",
-              "percent": 16.7,
+              "percent": 14.3,
               "orders": 1
             },
             {
               "label": "76-90天",
-              "percent": 16.7,
+              "percent": 14.3,
               "orders": 1
             },
             {
@@ -11115,14 +11122,14 @@
               "orders": 0
             }
           ],
-          "totalBookingRate": 11.3,
+          "totalBookingRate": 11.9,
           "wholeHouseRate": 0,
-          "totalSales": 36335,
-          "adr": 1038,
-          "revpar": 117,
-          "soldNights": 35,
-          "pricedNights": 35,
-          "adrRevenue": 36335,
+          "totalSales": 38361,
+          "adr": 1037,
+          "revpar": 124,
+          "soldNights": 37,
+          "pricedNights": 37,
+          "adrRevenue": 38361,
           "capacityConflicts": 0,
           "revenueComplete": true,
           "invalidStayCount": 0,
@@ -11189,6 +11196,18 @@
               "capacityText": "最大 1 間 × 31 天"
             },
             {
+              "roomType": "101雙人房",
+              "bookingRate": 6.5,
+              "avgDailyRate": 1013,
+              "orderCount": 1,
+              "soldNights": 2,
+              "pricedNights": 2,
+              "roomRevenue": 2026,
+              "capacityConflicts": 0,
+              "capacityNights": 31,
+              "capacityText": "最大 1 間 × 31 天"
+            },
+            {
               "roomType": "302四人房",
               "bookingRate": 6.5,
               "avgDailyRate": 1500,
@@ -11196,18 +11215,6 @@
               "soldNights": 2,
               "pricedNights": 2,
               "roomRevenue": 3000,
-              "capacityConflicts": 0,
-              "capacityNights": 31,
-              "capacityText": "最大 1 間 × 31 天"
-            },
-            {
-              "roomType": "101雙人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
               "capacityConflicts": 0,
               "capacityNights": 31,
               "capacityText": "最大 1 間 × 31 天"
