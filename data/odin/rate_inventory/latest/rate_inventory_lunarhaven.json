@@ -4,11 +4,11 @@
   "tenant": "lunarhaven",
   "hotelId": "6721",
   "displayName": "泊月民宿",
-  "rangeStart": "2026-12-03",
-  "rangeEnd": "2027-04-01",
+  "rangeStart": "2026-12-04",
+  "rangeEnd": "2027-04-02",
   "currency": "TWD",
   "source": "owlting_admin_calendars",
-  "capturedAt": "2026-12-03T08:03:04.405Z",
+  "capturedAt": "2026-12-03T16:04:27.265Z",
   "publishPolicy": {
     "mode": "plan_id_allowlist",
     "planIds": [
@@ -29,34 +29,6 @@
     "truncated": false
   },
   "items": [
-    {
-      "date": "2026-12-03",
-      "salesUnitId": "32438",
-      "salesUnitName": "獨享包棟私墅",
-      "planId": "40073",
-      "planName": "官網專屬優惠",
-      "price": 6660,
-      "currency": "TWD",
-      "inventory": 1,
-      "available": true,
-      "minLos": 1,
-      "cta": false,
-      "ctd": false
-    },
-    {
-      "date": "2026-12-03",
-      "salesUnitId": "32438",
-      "salesUnitName": "獨享包棟私墅",
-      "planId": "40684",
-      "planName": "官網專屬連住優惠",
-      "price": 5994,
-      "currency": "TWD",
-      "inventory": 1,
-      "available": false,
-      "minLos": 1,
-      "cta": false,
-      "ctd": false
-    },
     {
       "date": "2026-12-04",
       "salesUnitId": "32438",
@@ -3377,6 +3349,34 @@
     },
     {
       "date": "2027-04-01",
+      "salesUnitId": "32438",
+      "salesUnitName": "獨享包棟私墅",
+      "planId": "40684",
+      "planName": "官網專屬連住優惠",
+      "price": 25648,
+      "currency": "TWD",
+      "inventory": 1,
+      "available": false,
+      "minLos": 1,
+      "cta": false,
+      "ctd": false
+    },
+    {
+      "date": "2027-04-02",
+      "salesUnitId": "32438",
+      "salesUnitName": "獨享包棟私墅",
+      "planId": "40073",
+      "planName": "官網專屬優惠",
+      "price": 28498,
+      "currency": "TWD",
+      "inventory": 1,
+      "available": true,
+      "minLos": 1,
+      "cta": false,
+      "ctd": false
+    },
+    {
+      "date": "2027-04-02",
       "salesUnitId": "32438",
       "salesUnitName": "獨享包棟私墅",
       "planId": "40684",
