@@ -86,6 +86,20 @@
       "剩餘尾款": 32166,
       "UUID": "",
       "電話": ""
+    },
+    {
+      "訂單日期": "2026-12-04",
+      "訂單編號": "OBE37560672126120301",
+      "入住日期": "2027-05-23",
+      "退房日期": "2027-05-25",
+      "姓名": "",
+      "房型": "包棟獨享包棟私墅",
+      "專案名稱": "官網專案",
+      "訂單款項": 22000,
+      "已收金額": 0,
+      "剩餘尾款": 22000,
+      "UUID": "",
+      "電話": ""
     }
   ],
   "annualCoverage": {
@@ -108,8 +122,8 @@
       {
         "start": "2027-01-01",
         "end": "2028-01-01",
-        "updatedAt": "2026-12-03T16:09:34.875Z",
-        "expiresAt": "2026-12-05T16:09:34.875Z"
+        "updatedAt": "2026-12-04T16:07:11.634Z",
+        "expiresAt": "2026-12-06T16:07:11.634Z"
       }
     ],
     "retainedYears": [
@@ -132,12 +146,12 @@
   "bookingCycleReport": {
     "schemaVersion": 1,
     "year": "2027",
-    "generatedAt": "2026-12-03T16:09:34.875Z",
+    "generatedAt": "2026-12-04T16:07:11.634Z",
     "brand": {
       "brandKey": "lunarhaven",
       "hotelId": "6721",
       "name": "泊月民宿",
-      "lastUpdated": "2026-12-03T16:09:34.875Z",
+      "lastUpdated": "2026-12-04T16:07:11.634Z",
       "months": [
         {
           "month": "2027-01",
@@ -721,8 +735,8 @@
         },
         {
           "month": "2027-05",
-          "totalOrders": 1,
-          "averageLeadDays": 254,
+          "totalOrders": 2,
+          "averageLeadDays": 212,
           "buckets": [
             {
               "label": "0-1天",
@@ -782,18 +796,18 @@
             {
               "label": "137天以上",
               "percent": 100,
-              "orders": 1,
+              "orders": 2,
               "rank": 1
             }
           ],
-          "totalBookingRate": 6.5,
-          "wholeHouseRate": 6.5,
-          "totalSales": 46166,
-          "adr": 4617,
-          "revpar": 298,
-          "soldNights": 10,
-          "pricedNights": 10,
-          "adrRevenue": 46166,
+          "totalBookingRate": 12.9,
+          "wholeHouseRate": 12.9,
+          "totalSales": 68166,
+          "adr": 3408,
+          "revpar": 440,
+          "soldNights": 20,
+          "pricedNights": 20,
+          "adrRevenue": 68166,
           "capacityConflicts": 0,
           "revenueComplete": true,
           "invalidStayCount": 0,
@@ -801,41 +815,41 @@
           "roomDetails": [
             {
               "roomType": "四人房",
-              "bookingRate": 6.5,
-              "avgDailyRate": 4617,
-              "orderCount": 1,
-              "soldNights": 8,
-              "pricedNights": 8,
-              "roomRevenue": 36932.8,
+              "bookingRate": 12.9,
+              "avgDailyRate": 3408,
+              "orderCount": 2,
+              "soldNights": 16,
+              "pricedNights": 16,
+              "roomRevenue": 54532.8,
               "capacityConflicts": 0,
               "capacityNights": 124,
               "capacityText": "最大 4 間 × 31 天",
-              "wholeHouseImpact": "含包棟展開 1 筆"
+              "wholeHouseImpact": "含包棟展開 2 筆"
             },
             {
               "roomType": "包棟",
-              "bookingRate": 6.5,
-              "avgDailyRate": 23083,
-              "orderCount": 1,
-              "soldNights": 2,
-              "pricedNights": 2,
-              "roomRevenue": 46166,
+              "bookingRate": 12.9,
+              "avgDailyRate": 17042,
+              "orderCount": 2,
+              "soldNights": 4,
+              "pricedNights": 4,
+              "roomRevenue": 68166,
               "capacityConflicts": 0,
               "capacityNights": 31,
               "capacityText": "最大 1 組包棟 × 31 天"
             },
             {
               "roomType": "雙人房",
-              "bookingRate": 6.5,
-              "avgDailyRate": 4617,
-              "orderCount": 1,
-              "soldNights": 2,
-              "pricedNights": 2,
-              "roomRevenue": 9233.2,
+              "bookingRate": 12.9,
+              "avgDailyRate": 3408,
+              "orderCount": 2,
+              "soldNights": 4,
+              "pricedNights": 4,
+              "roomRevenue": 13633.2,
               "capacityConflicts": 0,
               "capacityNights": 31,
               "capacityText": "最大 1 間 × 31 天",
-              "wholeHouseImpact": "含包棟展開 1 筆"
+              "wholeHouseImpact": "含包棟展開 2 筆"
             },
             {
               "roomType": "2F",
