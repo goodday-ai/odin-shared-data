@@ -4,15 +4,14 @@
   "rangeStr": "2026-11-04~2027-03-27",
   "lastImportScope": {
     "protocol": "checkin_scope_v1",
-    "generatedAt": "2026-12-04T08:00:53.462Z",
+    "generatedAt": "2026-12-04T16:01:45.160Z",
     "maxAgeHours": 48,
     "ranges": [
       {
-        "start": "2026-11-19",
+        "start": "2026-01-01",
         "end": "2027-01-01"
       }
-    ],
-    "rollingDay": "2026-12-04"
+    ]
   },
   "annualCoverage": {
     "version": "odin_annual_v1",
@@ -27,15 +26,8 @@
       {
         "start": "2026-01-01",
         "end": "2027-01-01",
-        "updatedAt": "2026-12-03T16:01:05.128Z",
-        "expiresAt": "2026-12-05T16:01:05.128Z"
-      },
-      {
-        "source": "scheduled_rolling",
-        "start": "2026-11-19",
-        "end": "2027-01-01",
-        "updatedAt": "2026-12-04T08:00:53.462Z",
-        "expiresAt": "2026-12-06T08:00:53.462Z"
+        "updatedAt": "2026-12-04T16:01:45.160Z",
+        "expiresAt": "2026-12-06T16:01:45.160Z"
       },
       {
         "start": "2027-01-01",
@@ -159,12 +151,12 @@
     }
   ],
   "bookingCycleReport": {
-    "generatedAt": "2026-12-04T08:02:42.652Z",
+    "generatedAt": "2026-12-04T16:04:58.553Z",
     "brand": {
       "brandKey": "oasis",
       "hotelId": "7624",
       "name": "綠洲旅店",
-      "lastUpdated": "2026-12-04T08:02:42.652Z",
+      "lastUpdated": "2026-12-04T16:04:58.553Z",
       "months": [
         {
           "month": "2026-11",
