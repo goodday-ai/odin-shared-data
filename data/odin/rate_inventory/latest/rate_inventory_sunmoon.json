@@ -4,11 +4,11 @@
   "tenant": "sunmoon",
   "hotelId": "6722",
   "displayName": "桑沐民宿",
-  "rangeStart": "2026-12-04",
-  "rangeEnd": "2027-04-02",
+  "rangeStart": "2026-12-05",
+  "rangeEnd": "2027-04-03",
   "currency": "TWD",
   "source": "owlting_admin_calendars",
-  "capturedAt": "2026-12-04T08:03:13.676Z",
+  "capturedAt": "2026-12-04T16:05:27.610Z",
   "publishPolicy": {
     "mode": "plan_id_allowlist",
     "planIds": [
@@ -21,7 +21,7 @@
     ]
   },
   "summary": {
-    "itemCount": 65,
+    "itemCount": 67,
     "dateCount": 61,
     "salesUnitCount": 1,
     "planCount": 3,
@@ -30,20 +30,6 @@
     "truncated": false
   },
   "items": [
-    {
-      "date": "2026-12-04",
-      "salesUnitId": "32439",
-      "salesUnitName": "包棟（一天只接待一組客人）",
-      "planId": "37738",
-      "planName": "官網專案",
-      "price": 22131,
-      "currency": "TWD",
-      "inventory": 1,
-      "available": true,
-      "minLos": 1,
-      "cta": false,
-      "ctd": false
-    },
     {
       "date": "2026-12-05",
       "salesUnitId": "32439",
@@ -928,6 +914,48 @@
     },
     {
       "date": "2027-04-02",
+      "salesUnitId": "32439",
+      "salesUnitName": "包棟（一天只接待一組客人）",
+      "planId": "44175",
+      "planName": "(6人包棟)早鳥優惠方案",
+      "price": 15000,
+      "currency": "TWD",
+      "inventory": 1,
+      "available": true,
+      "minLos": 2,
+      "cta": false,
+      "ctd": false
+    },
+    {
+      "date": "2027-04-03",
+      "salesUnitId": "32439",
+      "salesUnitName": "包棟（一天只接待一組客人）",
+      "planId": "37738",
+      "planName": "官網專案",
+      "price": 20000,
+      "currency": "TWD",
+      "inventory": 1,
+      "available": true,
+      "minLos": 1,
+      "cta": false,
+      "ctd": false
+    },
+    {
+      "date": "2027-04-03",
+      "salesUnitId": "32439",
+      "salesUnitName": "包棟（一天只接待一組客人）",
+      "planId": "42691",
+      "planName": "(14人包棟)早鳥優惠方案",
+      "price": 18000,
+      "currency": "TWD",
+      "inventory": 1,
+      "available": true,
+      "minLos": 2,
+      "cta": false,
+      "ctd": false
+    },
+    {
+      "date": "2027-04-03",
       "salesUnitId": "32439",
       "salesUnitName": "包棟（一天只接待一組客人）",
       "planId": "44175",

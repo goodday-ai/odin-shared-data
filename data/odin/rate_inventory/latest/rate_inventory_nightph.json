@@ -4,11 +4,11 @@
   "tenant": "nightph",
   "hotelId": "6454",
   "displayName": "伊莉莎白甜夜",
-  "rangeStart": "2026-12-04",
-  "rangeEnd": "2027-04-02",
+  "rangeStart": "2026-12-05",
+  "rangeEnd": "2027-04-03",
   "currency": "TWD",
   "source": "owlting_admin_calendars",
-  "capturedAt": "2026-12-04T08:03:11.460Z",
+  "capturedAt": "2026-12-04T16:05:25.470Z",
   "publishPolicy": {
     "mode": "plan_id_allowlist",
     "planIds": [
@@ -28,20 +28,6 @@
     "truncated": false
   },
   "items": [
-    {
-      "date": "2026-12-04",
-      "salesUnitId": "31168",
-      "salesUnitName": "包棟",
-      "planId": "35157",
-      "planName": "官網專案",
-      "price": 99999,
-      "currency": "TWD",
-      "inventory": 1,
-      "available": false,
-      "minLos": 1,
-      "cta": false,
-      "ctd": false
-    },
     {
       "date": "2026-12-05",
       "salesUnitId": "31168",
@@ -610,8 +596,8 @@
       "planName": "官網專案",
       "price": 12000,
       "currency": "TWD",
-      "inventory": 1,
-      "available": true,
+      "inventory": 0,
+      "available": false,
       "minLos": 2,
       "cta": false,
       "ctd": false
@@ -624,8 +610,8 @@
       "planName": "官網專案",
       "price": 12000,
       "currency": "TWD",
-      "inventory": 1,
-      "available": true,
+      "inventory": 0,
+      "available": false,
       "minLos": 2,
       "cta": false,
       "ctd": false
@@ -652,8 +638,8 @@
       "planName": "官網專案",
       "price": 12000,
       "currency": "TWD",
-      "inventory": 1,
-      "available": true,
+      "inventory": 0,
+      "available": false,
       "minLos": 2,
       "cta": false,
       "ctd": false
@@ -666,8 +652,8 @@
       "planName": "官網專案",
       "price": 12000,
       "currency": "TWD",
-      "inventory": 1,
-      "available": true,
+      "inventory": 0,
+      "available": false,
       "minLos": 2,
       "cta": false,
       "ctd": false
@@ -680,8 +666,8 @@
       "planName": "官網專案",
       "price": 12000,
       "currency": "TWD",
-      "inventory": 1,
-      "available": true,
+      "inventory": 0,
+      "available": false,
       "minLos": 2,
       "cta": false,
       "ctd": false
@@ -694,8 +680,8 @@
       "planName": "官網專案",
       "price": 12000,
       "currency": "TWD",
-      "inventory": 1,
-      "available": true,
+      "inventory": 0,
+      "available": false,
       "minLos": 2,
       "cta": false,
       "ctd": false
@@ -870,6 +856,20 @@
     },
     {
       "date": "2027-04-02",
+      "salesUnitId": "31168",
+      "salesUnitName": "包棟",
+      "planId": "35157",
+      "planName": "官網專案",
+      "price": 13500,
+      "currency": "TWD",
+      "inventory": 1,
+      "available": false,
+      "minLos": 2,
+      "cta": false,
+      "ctd": false
+    },
+    {
+      "date": "2027-04-03",
       "salesUnitId": "31168",
       "salesUnitName": "包棟",
       "planId": "35157",
