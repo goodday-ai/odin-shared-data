@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "year": "2027",
-  "generatedAt": "2026-12-04T16:07:11.634Z",
+  "generatedAt": "2026-12-05T16:05:26.616Z",
   "brand": {
     "brandKey": "7664",
     "hotelId": "7664",
     "name": "觀海別墅",
-    "lastUpdated": "2026-12-04T16:07:11.634Z",
+    "lastUpdated": "2026-12-05T16:05:26.616Z",
     "months": [
       {
         "month": "2027-01",
@@ -93,8 +93,8 @@
       },
       {
         "month": "2027-02",
-        "totalOrders": 1,
-        "averageLeadDays": 67,
+        "totalOrders": 2,
+        "averageLeadDays": 65.5,
         "buckets": [
           {
             "label": "0-1天",
@@ -134,7 +134,7 @@
           {
             "label": "61-75天",
             "percent": 100,
-            "orders": 1,
+            "orders": 2,
             "rank": 1
           },
           {
@@ -158,18 +158,30 @@
             "orders": 0
           }
         ],
-        "totalBookingRate": 0.4,
-        "totalSales": 6442,
-        "adr": 3221,
-        "revpar": 14,
-        "soldNights": 2,
-        "pricedNights": 2,
-        "adrRevenue": 6442,
+        "totalBookingRate": 1.1,
+        "totalSales": 19073,
+        "adr": 3815,
+        "revpar": 43,
+        "soldNights": 5,
+        "pricedNights": 5,
+        "adrRevenue": 19073,
         "capacityConflicts": 0,
         "revenueComplete": true,
         "invalidStayCount": 0,
         "capacityNights": 448,
         "roomDetails": [
+          {
+            "roomType": "觀海別墅 海景4人房",
+            "bookingRate": 10.7,
+            "avgDailyRate": 4210,
+            "orderCount": 1,
+            "soldNights": 3,
+            "pricedNights": 3,
+            "roomRevenue": 12631,
+            "capacityConflicts": 0,
+            "capacityNights": 28,
+            "capacityText": "最大 1 間 × 28 天"
+          },
           {
             "roomType": "沙灘城堡 露天親子4人房",
             "bookingRate": 7.1,
@@ -253,18 +265,6 @@
             "capacityConflicts": 0,
             "capacityNights": 140,
             "capacityText": "最大 5 間 × 28 天"
-          },
-          {
-            "roomType": "觀海別墅 海景4人房",
-            "bookingRate": 0,
-            "avgDailyRate": 0,
-            "orderCount": 0,
-            "soldNights": 0,
-            "pricedNights": 0,
-            "roomRevenue": 0,
-            "capacityConflicts": 0,
-            "capacityNights": 28,
-            "capacityText": "最大 1 間 × 28 天"
           },
           {
             "roomType": "觀海別墅 經濟2人房",

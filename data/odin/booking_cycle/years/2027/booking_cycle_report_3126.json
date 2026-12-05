@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "year": "2027",
-  "generatedAt": "2026-12-04T16:07:11.634Z",
+  "generatedAt": "2026-12-05T16:05:26.616Z",
   "brand": {
     "brandKey": "meets",
     "hotelId": "3126",
     "name": "遇見秘境",
-    "lastUpdated": "2026-12-04T16:07:11.634Z",
+    "lastUpdated": "2026-12-05T16:05:26.616Z",
     "months": [
       {
         "month": "2027-01",
-        "totalOrders": 28,
-        "averageLeadDays": 70.8,
+        "totalOrders": 31,
+        "averageLeadDays": 67.5,
         "buckets": [
           {
             "label": "0-1天",
@@ -35,40 +35,40 @@
           },
           {
             "label": "15-30天",
-            "percent": 3.6,
-            "orders": 1
+            "percent": 6.5,
+            "orders": 2
           },
           {
             "label": "31-45天",
-            "percent": 10.7,
-            "orders": 3
+            "percent": 12.9,
+            "orders": 4
           },
           {
             "label": "46-60天",
-            "percent": 17.9,
-            "orders": 5,
-            "rank": 3
+            "percent": 19.4,
+            "orders": 6,
+            "rank": 2
           },
           {
             "label": "61-75天",
-            "percent": 28.6,
+            "percent": 25.8,
             "orders": 8,
             "rank": 1
           },
           {
             "label": "76-90天",
-            "percent": 21.4,
+            "percent": 19.4,
             "orders": 6,
-            "rank": 2
+            "rank": 3
           },
           {
             "label": "91-105天",
-            "percent": 7.1,
+            "percent": 6.5,
             "orders": 2
           },
           {
             "label": "106-136天",
-            "percent": 10.7,
+            "percent": 9.7,
             "orders": 3
           },
           {
@@ -77,13 +77,13 @@
             "orders": 0
           }
         ],
-        "totalBookingRate": 7.7,
-        "totalSales": 229851,
-        "adr": 3024,
-        "revpar": 232,
-        "soldNights": 76,
-        "pricedNights": 76,
-        "adrRevenue": 229851,
+        "totalBookingRate": 8,
+        "totalSales": 234544,
+        "adr": 2969,
+        "revpar": 236,
+        "soldNights": 79,
+        "pricedNights": 79,
+        "adrRevenue": 234544,
         "capacityConflicts": 0,
         "revenueComplete": true,
         "invalidStayCount": 0,
@@ -126,6 +126,18 @@
             "capacityText": "最大 4 間 × 31 天"
           },
           {
+            "roomType": "豪華陽台雙人房",
+            "bookingRate": 8.6,
+            "avgDailyRate": 3031,
+            "orderCount": 4.4,
+            "soldNights": 8,
+            "pricedNights": 8,
+            "roomRevenue": 24250.355555555554,
+            "capacityConflicts": 0,
+            "capacityNights": 93,
+            "capacityText": "最大 3 間 × 31 天"
+          },
+          {
             "roomType": "六人家庭房",
             "bookingRate": 5.6,
             "avgDailyRate": 4795,
@@ -138,25 +150,13 @@
             "capacityText": "最大 4 間 × 31 天"
           },
           {
-            "roomType": "豪華陽台雙人房",
-            "bookingRate": 7.5,
-            "avgDailyRate": 3075,
-            "orderCount": 3.4,
-            "soldNights": 7,
-            "pricedNights": 7,
-            "roomRevenue": 21527.355555555554,
-            "capacityConflicts": 0,
-            "capacityNights": 93,
-            "capacityText": "最大 3 間 × 31 天"
-          },
-          {
             "roomType": "單人共用衛浴房",
-            "bookingRate": 1.6,
-            "avgDailyRate": 884,
-            "orderCount": 2,
-            "soldNights": 2,
-            "pricedNights": 2,
-            "roomRevenue": 1768,
+            "bookingRate": 3.2,
+            "avgDailyRate": 935,
+            "orderCount": 4,
+            "soldNights": 4,
+            "pricedNights": 4,
+            "roomRevenue": 3738,
             "capacityConflicts": 0,
             "capacityNights": 124,
             "capacityText": "最大 4 間 × 31 天"
@@ -169,8 +169,8 @@
       },
       {
         "month": "2027-02",
-        "totalOrders": 25,
-        "averageLeadDays": 93.6,
+        "totalOrders": 27,
+        "averageLeadDays": 90.8,
         "buckets": [
           {
             "label": "0-1天",
@@ -209,40 +209,40 @@
           },
           {
             "label": "61-75天",
-            "percent": 28,
+            "percent": 37,
+            "orders": 10,
+            "rank": 1
+          },
+          {
+            "label": "76-90天",
+            "percent": 25.9,
             "orders": 7,
             "rank": 2
           },
           {
-            "label": "76-90天",
-            "percent": 32,
-            "orders": 8,
-            "rank": 1
-          },
-          {
             "label": "91-105天",
-            "percent": 20,
+            "percent": 18.5,
             "orders": 5,
             "rank": 3
           },
           {
             "label": "106-136天",
-            "percent": 12,
+            "percent": 11.1,
             "orders": 3
           },
           {
             "label": "137天以上",
-            "percent": 8,
+            "percent": 7.4,
             "orders": 2
           }
         ],
-        "totalBookingRate": 6.1,
-        "totalSales": 223223,
-        "adr": 4059,
-        "revpar": 249,
-        "soldNights": 55,
-        "pricedNights": 55,
-        "adrRevenue": 223223,
+        "totalBookingRate": 6.5,
+        "totalSales": 243535,
+        "adr": 4199,
+        "revpar": 272,
+        "soldNights": 58,
+        "pricedNights": 58,
+        "adrRevenue": 243535,
         "capacityConflicts": 0,
         "revenueComplete": true,
         "invalidStayCount": 0,
@@ -250,12 +250,12 @@
         "roomDetails": [
           {
             "roomType": "四人家庭房",
-            "bookingRate": 8.7,
-            "avgDailyRate": 4810,
+            "bookingRate": 8.3,
+            "avgDailyRate": 4772,
             "orderCount": 8.9,
-            "soldNights": 22,
-            "pricedNights": 22,
-            "roomRevenue": 105814.33333333333,
+            "soldNights": 21,
+            "pricedNights": 21,
+            "roomRevenue": 100214.33333333333,
             "capacityConflicts": 0,
             "capacityNights": 252,
             "capacityText": "最大 9 間 × 28 天"
@@ -274,12 +274,12 @@
           },
           {
             "roomType": "六人家庭房",
-            "bookingRate": 5.4,
-            "avgDailyRate": 6788,
-            "orderCount": 5,
-            "soldNights": 6,
-            "pricedNights": 6,
-            "roomRevenue": 40727.4,
+            "bookingRate": 8,
+            "avgDailyRate": 6973,
+            "orderCount": 6,
+            "soldNights": 9,
+            "pricedNights": 9,
+            "roomRevenue": 62759.4,
             "capacityConflicts": 0,
             "capacityNights": 112,
             "capacityText": "最大 4 間 × 28 天"
@@ -297,6 +297,18 @@
             "capacityText": "最大 4 間 × 28 天"
           },
           {
+            "roomType": "陽台標準雙人兩小床房",
+            "bookingRate": 2.7,
+            "avgDailyRate": 3490,
+            "orderCount": 3.8,
+            "soldNights": 6,
+            "pricedNights": 6,
+            "roomRevenue": 20937,
+            "capacityConflicts": 0,
+            "capacityNights": 224,
+            "capacityText": "最大 8 間 × 28 天"
+          },
+          {
             "roomType": "豪華陽台雙人房",
             "bookingRate": 7.1,
             "avgDailyRate": 3297,
@@ -307,18 +319,6 @@
             "capacityConflicts": 0,
             "capacityNights": 84,
             "capacityText": "最大 3 間 × 28 天"
-          },
-          {
-            "roomType": "陽台標準雙人兩小床房",
-            "bookingRate": 2.2,
-            "avgDailyRate": 3411,
-            "orderCount": 2.8,
-            "soldNights": 5,
-            "pricedNights": 5,
-            "roomRevenue": 17057,
-            "capacityConflicts": 0,
-            "capacityNights": 224,
-            "capacityText": "最大 8 間 × 28 天"
           }
         ],
         "notes": [
