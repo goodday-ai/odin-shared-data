@@ -4,14 +4,15 @@
   "rangeStr": "2024-12-31~2027-06-18",
   "lastImportScope": {
     "protocol": "checkin_scope_v1",
-    "generatedAt": "2026-12-04T16:07:11.634Z",
+    "generatedAt": "2026-12-05T00:00:54.154Z",
     "maxAgeHours": 48,
     "ranges": [
       {
-        "start": "2027-01-01",
-        "end": "2028-01-01"
+        "start": "2026-11-20",
+        "end": "2027-01-01"
       }
-    ]
+    ],
+    "rollingDay": "2026-12-05"
   },
   "annualCoverage": {
     "version": "odin_annual_v1",
@@ -35,6 +36,13 @@
         "end": "2027-01-01",
         "updatedAt": "2026-11-26T09:12:18.195Z",
         "expiresAt": "2026-11-28T09:12:18.195Z"
+      },
+      {
+        "source": "scheduled_rolling",
+        "start": "2026-11-20",
+        "end": "2027-01-01",
+        "updatedAt": "2026-12-05T00:00:54.154Z",
+        "expiresAt": "2026-12-07T00:00:54.154Z"
       },
       {
         "start": "2027-01-01",
@@ -110284,12 +110292,12 @@
     }
   ],
   "bookingCycleReport": {
-    "generatedAt": "2026-12-04T16:08:53.011Z",
+    "generatedAt": "2026-12-05T00:02:32.761Z",
     "brand": {
       "brandKey": "meets",
       "hotelId": "3126",
       "name": "遇見秘境",
-      "lastUpdated": "2026-12-04T16:08:53.011Z",
+      "lastUpdated": "2026-12-05T00:02:32.761Z",
       "months": [
         {
           "month": "2024-12",
