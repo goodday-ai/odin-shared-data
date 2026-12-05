@@ -18,6 +18,20 @@
   ],
   "rows": [
     {
+      "訂單日期": "2026-12-05",
+      "訂單編號": "OBE31870766426120501",
+      "入住日期": "2027-02-07",
+      "退房日期": "2027-02-10",
+      "姓名": "",
+      "房型": "302海景四人房｜觀海別墅",
+      "專案名稱": "Booking.com",
+      "訂單款項": 12631,
+      "已收金額": 0,
+      "剩餘尾款": 12631,
+      "UUID": "",
+      "電話": ""
+    },
+    {
       "訂單日期": "2026-12-02",
       "訂單編號": "OBE32170766426120101",
       "入住日期": "2027-02-07",
@@ -107,8 +121,8 @@
       {
         "start": "2027-01-01",
         "end": "2028-01-01",
-        "updatedAt": "2026-12-04T16:07:11.634Z",
-        "expiresAt": "2026-12-06T16:07:11.634Z"
+        "updatedAt": "2026-12-05T16:05:26.616Z",
+        "expiresAt": "2026-12-07T16:05:26.616Z"
       }
     ],
     "retainedYears": [
@@ -129,12 +143,12 @@
   "bookingCycleReport": {
     "schemaVersion": 1,
     "year": "2027",
-    "generatedAt": "2026-12-04T16:07:11.634Z",
+    "generatedAt": "2026-12-05T16:05:26.616Z",
     "brand": {
       "brandKey": "7664",
       "hotelId": "7664",
       "name": "觀海別墅",
-      "lastUpdated": "2026-12-04T16:07:11.634Z",
+      "lastUpdated": "2026-12-05T16:05:26.616Z",
       "months": [
         {
           "month": "2027-01",
@@ -221,8 +235,8 @@
         },
         {
           "month": "2027-02",
-          "totalOrders": 1,
-          "averageLeadDays": 67,
+          "totalOrders": 2,
+          "averageLeadDays": 65.5,
           "buckets": [
             {
               "label": "0-1天",
@@ -262,7 +276,7 @@
             {
               "label": "61-75天",
               "percent": 100,
-              "orders": 1,
+              "orders": 2,
               "rank": 1
             },
             {
@@ -286,18 +300,30 @@
               "orders": 0
             }
           ],
-          "totalBookingRate": 0.4,
-          "totalSales": 6442,
-          "adr": 3221,
-          "revpar": 14,
-          "soldNights": 2,
-          "pricedNights": 2,
-          "adrRevenue": 6442,
+          "totalBookingRate": 1.1,
+          "totalSales": 19073,
+          "adr": 3815,
+          "revpar": 43,
+          "soldNights": 5,
+          "pricedNights": 5,
+          "adrRevenue": 19073,
           "capacityConflicts": 0,
           "revenueComplete": true,
           "invalidStayCount": 0,
           "capacityNights": 448,
           "roomDetails": [
+            {
+              "roomType": "觀海別墅 海景4人房",
+              "bookingRate": 10.7,
+              "avgDailyRate": 4210,
+              "orderCount": 1,
+              "soldNights": 3,
+              "pricedNights": 3,
+              "roomRevenue": 12631,
+              "capacityConflicts": 0,
+              "capacityNights": 28,
+              "capacityText": "最大 1 間 × 28 天"
+            },
             {
               "roomType": "沙灘城堡 露天親子4人房",
               "bookingRate": 7.1,
@@ -381,18 +407,6 @@
               "capacityConflicts": 0,
               "capacityNights": 140,
               "capacityText": "最大 5 間 × 28 天"
-            },
-            {
-              "roomType": "觀海別墅 海景4人房",
-              "bookingRate": 0,
-              "avgDailyRate": 0,
-              "orderCount": 0,
-              "soldNights": 0,
-              "pricedNights": 0,
-              "roomRevenue": 0,
-              "capacityConflicts": 0,
-              "capacityNights": 28,
-              "capacityText": "最大 1 間 × 28 天"
             },
             {
               "roomType": "觀海別墅 經濟2人房",
